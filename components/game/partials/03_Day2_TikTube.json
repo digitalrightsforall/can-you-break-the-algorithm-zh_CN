@@ -1,0 +1,655 @@
+{
+  "year": 12,
+  "conditions": [{
+      "var": "dataAccess",
+      "max": 0
+    }],
+  "texts": [
+    {
+      "character": "colleague",
+      "text@en": "How did it go at ECAT?",
+      "text@es": "¿Cómo fue con ECAT?",
+      "text@de": "Wie lief's mit dem Europäischen Transparenzzentrum?",
+      "text@zh": "你在ECAT的情况怎么样？"
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "They have no clue.",
+      "text@es": "No tienen ni idea.",
+      "text@de": "Ich bin genauso schlau wie vorher.",
+      "text@zh": "他们一无所知。",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "ECAT has no clue about TikTube.",
+          "text@es": "ECAT no tiene ni idea de TikTube.",
+          "text@de": "Die wissen da nichts über TikTube.",
+          "text@zh": "ECAT对TikTube一无所知。"
+        },
+        {
+          "character": "colleague",
+          "text@en": "Well, at least you tried.",
+          "text@es": "Bueno, al menos lo intentaste.",
+          "text@de": "Einen Versuch war's wert.",
+          "text@zh": "好吧，至少你尝试了。"
+        }
+      ]
+    },
+    {
+      "text@en": "I couldn't get their spokesperson to talk.",
+      "text@es": "No pude conseguir que su portavoz hablara.",
+      "text@de": "Ich wollte mit der Pressesprecherin reden, aber da war nichts zu machen.",
+      "text@zh": "我无法让他们的发言人说话。",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "I asked questions, but got nothing.",
+          "text@es": "Hice preguntas, pero no obtuve nada.",
+          "text@de": "Ich habe keine Antworten auf meine Fragen bekommen.",
+          "text@zh": "我问了问题，但什么也没得到。"
+        },
+        {
+          "character": "colleague",
+          "text@en": "Stonewalling is the actual job of many spokespersons.",
+          "text@es": "Responder con evasivas es el verdadero trabajo de muchos portavoces.",
+          "text@de": "Presseabteilungen sind meistens dazu da, nichts zu sagen. ",
+          "text@zh": "回避问题是许多发言人的实际工作。"
+        },
+        {
+          "character": "colleague",
+          "text@en": "Don't let them wear you down.",
+          "text@es": "No dejes que te desgaste.",
+          "text@de": "Mach dir nichts draus.",
+          "text@zh": "不要让他们让你气馁。"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 12,
+  "conditions": [{
+      "var": "dataAccess",
+      "min": 1
+    }],
+  "texts": [
+    {
+      "character": "colleague",
+      "text@en": "How did it go at ECAT?",
+      "text@es": "¿Cómo fue en ECAT?",
+      "text@de": "Wie lief's mit dem Europäischen Transparenzzentrum?",
+      "text@zh": "你在ECAT的情况怎么样？"
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "They have no clue.",
+      "text@es": "No tienen idea.",
+      "text@de": "Ich bin genauso schlau wie vorher.",
+      "text@zh": "他们一无所知。",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "I'm afraid ECAT has no clue about TikTube.",
+          "text@es": "Me temo que ECAT no tiene idea de TikTube.",
+          "text@de": "Ich fürchte, das Transparenzzentrum weiß nichts über TikTube.",
+          "text@zh": "恐怕ECAT对TikTube一无所知。"
+        },
+        {
+          "character": "colleague",
+          "text@en": "Well, at least you tried.",
+          "text@es": "Bueno, al menos lo intentaste.",
+          "text@de": "Einen Versuch war's wert.",
+          "text@zh": "好吧，至少你尝试了。"
+        }
+      ]
+    },
+    {
+      "text@en": "We should do a request for data access.",
+      "text@es": "Deberíamos hacer una solicitud de derecho de acceso.",
+      "text@de": "Wir sollten einen Zugriffsantrag stellen, um an die Daten zu kommen.",
+      "text@zh": "我们应该申请数据访问权限。",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "We should try to make a request for data access.",
+          "text@es": "Deberíamos intentar hacer una solicitud de derecho de acceso.",
+          "text@de": "Wir sollten versuchen, einen Zugriffsantrag zu stellen, um an die Daten zu kommen.",
+          "text@zh": "我们应该尝试申请数据访问权限。"
+        },
+        {
+          "character": "colleague",
+          "text@en": "That mechanism will only start in mid-2024.",
+          "text@es": "Ese mecanismo solo comenzará a mediados de 2024.",
+          "text@de": "Das ist erst ab Mitte 2024 möglich.",
+          "text@zh": "那个机制要到2024年中期才会启动。"
+        },
+        {
+          "character": "colleague",
+          "text@en": "And I highly doubt the boss will wait that long.",
+          "text@es": "Y dudo mucho que la jefa espere tanto.",
+          "text@de": "So lange will Jeannette wahrscheinlich nicht warten.",
+          "text@zh": "而且我非常怀疑老板会等那么久。"
+        },
+        {
+          "character": "you",
+          "text@en": "What can I do, then?",
+          "text@es": "¿Qué puedo hacer, entonces?",
+          "text@de": "Was soll ich stattdessen machen?",
+          "text@zh": "那我该怎么办？"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 12,
+  "helper":[
+    {
+      "character": "colleague",
+      "text@en": "[revolvingDoor|revolvingDoor].",
+      "text@zh": "[revolvingDoor|revolvingDoor]."
+    }
+  ],
+  "texts": [
+    {
+      "character": "colleague",
+      "text@en": "You should try to contact TikTube directly.",
+      "text@es": "Deberías intentar contactar con TikTube directamente.",
+      "text@de": "Frag direkt bei TikTube nach.",
+      "text@zh": "你应该直接联系TikTube。"
+    },
+    {
+      "character": "colleague",
+      "text@en": "Be careful about their press officer.",
+      "text@es": "Ten cuidado con su jefe de prensa.",
+      "text@de": "Aber Vorsicht vor dem Pressesprecher.",
+      "text@zh": "小心他们的新闻官。"
+    },
+    {
+      "character": "colleague",
+      "text@en": "He's a former journalist, I know him well.",
+      "text@es": "Es un ex periodista, lo conozco bien.",
+      "text@de": "Er war früher Journalist, ich kenne ihn ziemlich gut.",
+      "text@zh": "他是前记者，我很了解他。"
+    },
+    {
+      "character": "colleague",
+      "text@en": "Compared to him, Émeline Bonfils at ECAT gives scoops.",
+      "text@es": "En comparación con él, Émeline Bonfils en ECAT da primicias.",
+      "text@de": "Im Vergleich zu ihm ist Émeline Bonfils vom ECAT eine wahre Nachrichtenschleuder.",
+      "text@zh": "与他相比，ECAT的埃梅琳·邦菲尔斯会提供独家新闻。"
+    },
+    {
+      "character": "colleague",
+      "text@en": "I sent you an email with some tips, [check your inbox|revolvingDoor].",
+      "text@es": "Te envié un correo electrónico con algunos consejos, [consulta tu bandeja de entrada|revolvingDoor].",
+      "text@de": "Ich hab dir eine [Mail|revolvingDoor] mit ein paar Tipps geschrieben, schau mal rein.",
+      "text@zh": "我给你发了一封带有一些提示的邮件，[查看你的收件箱|revolvingDoor]。"
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "Thanks",
+      "text@es": "Gracias",
+      "text@de": "Danke",
+      "text@zh": "谢谢",
+      "var_changes": {
+        "time_left": -4
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Thanks, your help is precious.",
+          "text@es": "¡Gracias por tu ayuda! Me está resultando fundamental.",
+          "text@de": "Vielen Dank für die großartige Hilfe!",
+          "text@zh": "谢谢，你的帮助很宝贵。"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 13,
+  "texts": [
+    {
+      "character": "tt-spox",
+      "text@en": "Hi there! 👋🏼",
+      "text@es": "¡Hola! 👋🏼",
+      "text@de": "Hi! 👋🏼",
+      "text@zh": "你好！👋🏼"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "I'm Otmar.",
+      "text@es": "Yo soy Otmar.",
+      "text@de": "Ich bin Otmar.",
+      "text@zh": "我是奥马尔。"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "Call me Oti.",
+      "text@es": "Llámame Oti",
+      "text@de": "Du kannst mich Oti nennen.",
+      "text@zh": "叫我奥蒂。"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "I'm a good friend of your colleague Lisbet's!",
+      "text@es": "¡Soy un buen amigo de tu compañera Lisbet!",
+      "text@de": "Ich bin ein Freund von Lisbet.",
+      "text@zh": "我是你同事莉斯贝特的好朋友！"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "We used to work together.",
+      "text@es": "Solíamos trabajar juntos.",
+      "text@de": "Wir haben früher zusammengearbeitet.",
+      "text@zh": "我们曾经一起工作。"
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "I'm trying to figure out how TikTube's algorithm works.",
+      "text@es": "Estoy tratando de descubrir cómo funciona el algoritmo de TikTube.",
+      "text@de": "Ich versuche herauszufinden, wie der TikTube-Algorithmus funktioniert.",
+      "text@zh": "我正在试图弄清楚TikTube的算法是如何工作的。",
+      "var_changes": {
+        "tt-spox-explains-algorithm": 1,
+        "sources_contacted": 1
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "I'm trying to figure out how TikTube's algorithm works.",
+          "text@es": "Estoy tratando de descubrir cómo funciona el algoritmo de TikTube.",
+          "text@de": "Ich versuche herauszufinden, wie der TikTube-Algorithmus funktioniert.",
+          "text@zh": "我正在试图弄清楚TikTube的算法是如何工作的。"
+        },
+        {
+          "character": "you",
+          "text@en": "Can you help me?",
+          "text@es": "¿Me puedes ayudar?",
+          "text@de": "Bin ich dafür hier richtig?",
+          "text@zh": "你能帮我吗？"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Of course!",
+          "text@es": "¡Por supuesto!",
+          "text@de": "Absolut!",
+          "text@zh": "当然！"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Our feed is personalized for each user.",
+          "text@es": "Nuestro contenido se personaliza para cada usuario.",
+          "text@de": "Unser Feed ist für alle personalisiert.",
+          "text@zh": "我们的信息流是为每个用户个性化的。"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "The recommendations depend on a number of factors.",
+          "text@es": "Las recomendaciones dependen de una serie de factores.",
+          "text@de": "Es hängt von verschiedenen Faktoren ab, welche Empfehlungen im Feed landen.",
+          "text@zh": "推荐取决于多个因素。"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "For instance, the content the user liked or commented on.",
+          "text@es": "Por ejemplo, el contenido que al usuario le gustó o comentó.",
+          "text@de": "Zum Beispiel die Inhalte, die die einzelnen Nutzer geliket oder kommentiert haben.",
+          "text@zh": "例如，用户喜欢或评论过的内容。"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Or language preference, country setting, and device type.",
+          "text@es": "O preferencia de idioma, configuración de país y tipo de dispositivo.",
+          "text@de": "Oder auch der Gerätetyp oder die Sprach- und Ländereinstellungen.",
+          "text@zh": "或者语言偏好、国家设置和设备类型。"
+        }
+      ]
+    },
+    {
+      "text@en": "Does TikTube impact the mental health of its users?",
+      "text@es": "¿Afecta el uso de TikTube a la salud mental de los usuarios?",
+      "text@de": "Wirkt es sich negativ auf die geistige Gesundheit aus, TikTube zu benutzen?",
+      "text@zh": "TikTube会影响其用户的心理健康吗？",
+      "var_changes": {
+        "tt-spox-mental-health": 1,
+        "sources_contacted": 1
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Some people say TikTube is making teenagers sad.",
+          "text@es": "Algunas personas dicen que TikTube hace que los adolescentes se entristezcan.",
+          "text@de": "Es gibt dieses Gerücht, dass TikTube Teenager depressiv macht.",
+          "text@zh": "有人说TikTube让青少年感到悲伤。"
+        },
+        {
+          "character": "you",
+          "text@en": "Does TikTube impact the mental health of its users?",
+          "text@es": "¿Afecta el uso de TikTube a la salud mental de los usuarios?",
+          "text@de": "Wirkt es sich negativ auf die geistige Gesundheit aus, TikTube zu benutzen?",
+          "text@zh": "TikTube会影响其用户的心理健康吗？"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "TikTube lets users create authentic content and entertain audiences far and wide.",
+          "text@es": "TikTube permite a los usuarios crear contenido auténtico y entretener al público de todas partes.",
+          "text@de": "TikTube ermöglicht es seinen Nutzern, authentische Inhalte für ein großes Publikum zu kreieren.",
+          "text@zh": "TikTube让用户创建真实的内容并娱乐广泛的受众。"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "When we come across content that may not be appropriate for the general public, we do our best to remove it from our recommendation system.",
+          "text@es": "Cuando nos encontramos con contenido que puede no ser apropiado para el público en general, hacemos todo lo posible para eliminarlo de nuestro sistema de recomendación.",
+          "text@de": "Wenn wir Inhalte entdecken, die nicht für die Öffentlichkeit geeignet sind, tun wir unser Möglichstes, um sie aus unseren Empfehlungen zu entfernen.",
+          "text@zh": "当我们遇到可能不适合公众的内容时，我们会尽力将其从我们的推荐系统中移除。"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 13,
+  "conditions": [{
+      "var": "tt-spox-explains-algorithm",
+      "min": 1
+    }],
+  "choices": [
+    {
+      "text@en": "Thanks!",
+      "text@es": "¡Gracias!",
+      "text@de": "Danke!",
+      "text@zh": "谢谢！",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Thanks Oti, that's helpful!",
+          "text@es": "Gracias, Oti, ¡muy útil!",
+          "text@de": "Danke, Otis, das war sehr hilfreich.",
+          "text@zh": "谢谢奥蒂，这很有帮助！"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Anytime ☺️",
+          "text@es": "Cuando quieras ☺️",
+          "text@de": "Gern geschehen und jederzeit wieder ☺️",
+          "text@zh": "随时可以 ☺️"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "And say hi to Lisbet for me!",
+          "text@es": "¡Y saluda a Lisbet de mi parte!",
+          "text@de": "Grüß Lisbet von mir!",
+          "text@zh": "代我向莉斯贝特问好！"
+        }
+      ]
+    },
+    {
+      "text@en": "Can you be more precise?",
+      "text@es": "¿Puedes ser más preciso?",
+      "text@de": "Ginge es etwas genauer?",
+      "text@zh": "你能更精确一点吗？",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Can you be more precise?",
+          "text@es": "¿Podrías precisar eso un poco más?",
+          "text@de": "Ginge es etwas genauer?",
+          "text@zh": "你能更精确一点吗？"
+        },
+        {
+          "character": "you",
+          "text@en": "For instance, are recommendations <i>entirely</i> personalized?",
+          "text@es": "Por ejemplo, ¿se pesonalizan las recomendaciones al completo?",
+          "text@de": "Ich würde zum Beispiel gern wissen, ob die Empfehlungen <i>komplett</i> personalisiert sind.",
+          "text@zh": "例如，推荐是<i>完全</i>个性化的吗？"
+        },
+        {
+          "character": "you",
+          "text@en": "Or does the algorithm also use general parameters that apply to <i>everyone</i>?",
+          "text@es": "¿O el algoritmo también usa parámetros generales que se aplican a <i> todos </i>?",
+          "text@de": "Oder greift der Algorithmus auch auf allgemeine Parameter zurück, die sich auf <i>alle</i> anwenden lassen?",
+          "text@zh": "或者算法是否也使用适用于<i>所有人</i>的通用参数？"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "TikTube’s recommendation system drops in diverse types of content along with those we already know you love.",
+          "text@es": "El sistema de recomendación de TikTube ofrece diversos tipos de contenido junto con aquellos que ya sabemos que te encantan.",
+          "text@de": "TikTubes Empfehlungssystem schlägt auch neue Inhalte vor, nicht nur die, die die Nutzer schon kennen und lieben.",
+          "text@zh": "TikTube的推荐系统会在你已经喜欢的内容中加入各种类型的内容。"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "That way you can enjoy your favorite videos and explore new topics.",
+          "text@es": "De esa manera, puedes disfrutar de sus videos favoritos y explorar nuevos temas.",
+          "text@de": "So sehen sie ihre Lieblingsvideos und können gleichzeitig neue Themen entdecken.",
+          "text@zh": "这样你可以欣赏你喜欢的视频并探索新主题。"
+        },
+        {
+          "character": "you",
+          "text@en": "Could this feature push too much depressing content, and make users sad?",
+          "text@es": "¿Podría esta característica llegar a ofrecer demasiado contenido deprimente y entristecer a los usuarios?",
+          "text@de": "Könnte es passieren, dass so Inhalte in den Feed geraten, die Depressionen triggern?",
+          "text@zh": "这个功能会不会推送太多令人沮丧的内容，让用户感到悲伤？"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "If a user sees something that's not to their liking, they can click on 'not interested' to indicate that it does not suit their taste or interest.",
+          "text@es": "Si un usuario ve algo que no es de su agrado, puede hacer clic en 'No interesado/a' para indicar que no se adapta a su gusto o interés.",
+          "text@de": "Wenn die Nutzer etwas sehen, das sie nicht mögen, können sie uns mit einem Klick verraten, dass sie den Inhalt nicht mögen, und dann wird er nicht mehr angezeigt.",
+          "text@zh": "如果用户看到不喜欢的内容，他们可以点击'不感兴趣'来表明它不符合他们的口味或兴趣。"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Thanks for your call ☺️",
+          "text@es": "Gracias por tu llamada ☺️",
+          "text@de": "Danke für das Gespräch ☺️",
+          "text@zh": "谢谢你的来电 ☺️"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "And say hi to Lisbet for me!",
+          "text@es": "¡Y saluda a Lisbet por mí!",
+          "text@de": "Grüß Lisbet von mir!",
+          "text@zh": "代我向莉斯贝特问好！"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 13,
+  "conditions": [{
+      "var": "tt-spox-mental-health",
+      "min": 1
+    }],
+  "choices": [
+    {
+      "text@en": "You haven't answered my question.",
+      "text@es": "No has respondido a mi pregunta.",
+      "text@de": "Das beantwortet meine Frage nicht.",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "You haven't answered my question.",
+          "text@es": "No has respondido a mi pregunta.",
+          "text@de": "Das beantwortet meine Frage nicht."
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "I'll be happy to answer any additional request you send me ☺️",
+          "text@es": "Estaré encantado de responder cualquier solicitud adicional que me envíes ☺️",
+          "text@de": "Ich beantworte gerne alle weiteren Fragen ☺️"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "You have my number!",
+          "text@es": "¡Tienes mi numero!",
+          "text@de": "Meine Nummer hast du ja."
+        }
+      ]
+    },
+    {
+      "text@en": "Have you conducted an audit of your algorithm?",
+      "text@es": "¿Habeis realizado una auditoría de vuestro algoritmo?",
+      "text@de": "Wurde der Algorithmus geprüft?",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Has TikTube conducted an audit of its algorithm?",
+          "text@es": "¿TikTube ha realizado una auditoría de su algoritmo?",
+          "text@de": "Hat TikTube den Algorithmus geprüft?"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "We collaborate regularly with researchers.",
+          "text@es": "Colaboramos regularmente con investigadores.",
+          "text@de": "Wir stehen in ständigem Austausch mit Experten."
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Professor <b>Alois Manchego</b> will soon release a study which you will find interesting.",
+          "text@es": "El profesor <b> Alois Manchego </b> lanzará pronto un estudio que te resultará interesante.",
+          "text@de": "Professor <b>Alois Manchego</b> wird dazu demnächst eine Studie veröffentlichen, die dich interessieren dürfte."
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "Thanks for your interest ☺️",
+          "text@es": "Gracias por tu interés ☺️",
+          "text@de": "Vielen Dank für das Interesse ☺️"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "And say hi to Lisbet for me!",
+          "text@es": "¡Y saluda a Lisbet por mí!",
+          "text@de": "Grüß Lisbet von mir!"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 14,
+  "texts": [
+    {
+      "character": "editor",
+      "text@en": "So, what have you got for me?",
+      "text@es": "Vale, ¿qué tienes para mí?",
+      "text@de": "Also, was gibt's Neues?"
+    },
+    {
+      "character": "editor",
+      "text@en": "Are you ready to publish?",
+      "text@es": "¿Estás lista para publicar?",
+      "text@de": "Können wir die Story jetzt bringen?"
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "I need more time.",
+      "text@es": "Necesito más tiempo.",
+      "text@de": "Ich brauche noch etwas Zeit.",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Not yet. I need more time.",
+          "text@es": "Aún no. Necesito más tiempo.",
+          "text@de": "Noch nicht, ich brauche noch etwas Zeit."
+        },
+        {
+          "character": "editor",
+          "text@en": "I'll give you one more day.",
+          "text@es": "Te daré un día más.",
+          "text@de": "Ich gebe dir noch einen Tag."
+        },
+        {
+          "character": "editor",
+          "text@en": "Now go get to work.",
+          "text@es": "Ahora ve a trabajar.",
+          "text@de": "Dann mal an die Arbeit."
+        }
+      ]
+    },
+    {
+      "text@en": "Yes. The headline: « Details of TikTube's algorithm REVEALED »",
+      "text@es": "Sí. El titular: «REVELADOS detalles del algoritmo de TikTube»",
+      "text@de": "Sie ist so gut wie fertig. Überschrift: „SO funktioniert der TikTube-Algorithmus!“",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Yes.",
+          "text@es": "Sí.",
+          "text@de": "Ich bin so weit fertig."
+        },
+        {
+          "character": "you",
+          "text@en": "I think the headline should be <b>Details of TikTube's algorithm REVEALED</b>.",
+          "text@es": "Creo que el titular debe ser <b> REVELADOS detalles del algoritmo de TikTube </b>.",
+          "text@de": "Ich fände die Überschrift: <b>SO funktioniert der TikTube-Algorithmus!</b> gut."
+        },
+        {
+          "character": "editor",
+          "text@en": "What's your source for the revelations?",
+          "text@es": "¿Cuál es tu fuente?",
+          "text@de": "Welche Quellen hast du benutzt?"
+        },
+        {
+          "character": "you",
+          "text@en": "Oti... I mean Otmar Kadlec, TikTube's spokesperson.",
+          "text@es": "Oti ... Me refiero a Otmar Kadlec, portavoz de TikTube.",
+          "text@de": "Ich habe mit Oti... ich meine Otmar Kadlec gesprochen, dem TikTube-Pressesprecher."
+        },
+        {
+          "character": "editor",
+          "text@en": "Did you double-check what he said?",
+          "text@es": "¿Verificaste lo que dijo?",
+          "text@de": "Gibt es noch eine zweite Quelle?"
+        },
+        {
+          "character": "you",
+          "text@en": "I'm afraid I haven't.",
+          "text@es": "Me temo que no lo he hecho.",
+          "text@de": "Nein."
+        },
+        {
+          "character": "editor",
+          "text@en": "🙄",
+          "text@es": "🙄",
+          "text@de": "🙄"
+        },
+        {
+          "character": "editor",
+          "text@en": "I give you one more day, now go back to work!",
+          "text@es": "Te doy un día más, ¡ahora vuelve al trabajo!",
+          "text@de": "Einen Tag hast du noch. An die Arbeit!"
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 14,
+  "choices": [
+    {
+      "text@en": "Thank you boss.",
+      "text@es": "Gracias jefa.",
+      "text@de": "Danke, mach ich.",
+      "var_changes": {
+        "time_left": 5
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Thank you, boss.",
+          "text@es": "Gracias jefa.",
+          "text@de": "Danke, mach ich."
+        }
+      ]
+    }
+  ]
+},

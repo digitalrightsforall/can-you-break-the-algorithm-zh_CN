@@ -1,0 +1,51 @@
+{
+  "app": {
+    "title": "",
+    "url": "",
+    "description": "",
+    "image": "",
+    "share": {
+      "tweet": {
+        "via": "",
+        "text": "!"
+      }
+    }
+  },
+  "main": {
+    "back": "",
+    "intro": {
+      "heading": "",
+      "meta": "",
+      "description": "",
+      "new-game": "",
+      "continue": "e"
+    },
+    "steps": {
+      "undo": "",
+      "over": {
+        "undo": "",
+        "again": "",
+        "share": ">"
+      }
+    },
+    "toolbar": {
+      "heading": "",
+      "links": {
+        "chats": "",
+        "hints": "",
+        "indicators": "",
+        "about": "t"
+      },
+      "share": {
+        "label": "",
+        "whatsapp": "",
+        "linkedin": "",
+        "mastodon": "n"
+      }
+    },
+    "hints": {
+      "none": "",
+      "description": "."
+    }
+  }
+}
