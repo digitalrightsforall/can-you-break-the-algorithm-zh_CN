@@ -1,0 +1,424 @@
+{
+  "vars": {
+    "sources_contacted": {
+      "value": 0,
+      "private": false,
+      "category": "player",
+      "chart": false,
+      "label@en": "Sources contacted",
+      "label@es": "Fuentes contactadas",
+      "label@de":"Kontaktierte Quellen",
+      "label@zh": "已联系的消息源"
+    },
+    "time_left": {
+      "value": 0,
+      "private": false,
+      "icon": "hourglass",
+      "category": "risk",
+      "label@en": "Time left",
+      "label@es": "Tiempo restante",
+      "label@de":"Verbleibende Zeit",
+      "label@zh": "剩余时间"
+    },
+    "dataAccess": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "tt-spox-explains-algorithm": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "tt-spox-mental-health": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "teen-nephew": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "teen3_spoke": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "teens_spoke": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "teens_didnt_speak": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "more_time_teens": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "leaker_yes": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "leaker_prove": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "leaker_verify": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "manchego": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "brandt": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "experiment": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "ready_to_publish": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "more_time": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "doing_experiment": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "stopped_experiment": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "continued_experiment": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "finances_AIlab": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "finances_AIlab_push": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "brandt_continue": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "ending_teens_happy": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "game_over": {
+      "value": 0,
+      "private": true,
+      "category": "choice"
+    },
+    "game_over_final": {
+      "value": 0,
+      "private": true,
+      "category": "risk"
+    },
+    "game_over_win": {
+      "value": 0,
+      "private": true,
+      "category": "risk"
+    }
+  },
+  "characters": {
+    "editor": {
+      "name@en": "Jeannette Wehunt",
+      "name@es": "Jeannette Wehunt",
+      "name@de":"Jeannette Wehunt",
+      "name@zh": "珍妮特·韦亨特",
+      "title@en": "Editor-in-chief",
+      "title@es": "Editora jefa",
+      "title@de":"Chefredakteurin",
+      "title@zh": "主编",
+      "avatar": "./images/avatars/editor.png"
+    },
+    "colleague": {
+      "name@en": "Lisbet Swango",
+      "name@es": "Lisbet Swango",
+      "name@de":"Lisbet Swango",
+      "name@zh": "莉斯贝特·斯旺戈",
+      "title@en": "Senior reporter",
+      "title@es": "Tu compañera",
+      "title@de":"Chefreporterin",
+      "title@zh": "资深记者",
+      "avatar": "./images/avatars/colleague.png"
+    },
+    "ECATspox": {
+      "name@en": "Émeline Bonfils",
+      "name@es": "Émeline Bonfils",
+      "name@de":"Émeline Bonfils",
+      "name@zh": "埃梅琳·邦菲尔斯",
+      "title@en": "ECAT spokesperson",
+      "title@es": "Portavoz de ECAT",
+      "title@de":"Pressesprecherin ECAT",
+      "title@zh": "ECAT发言人",
+      "avatar": "./images/avatars/ecat-spox.png"
+    },
+    "tt-spox": {
+      "name@en": "Otmar Kadlec",
+      "name@es": "Otmar Kadlec",
+      "name@de":"Otmar Kadlec",
+      "name@zh": "奥马尔·卡德莱克",
+      "title@en": "TikTube press officer",
+      "title@es": "Jefe de prensa de TikTube",
+      "title@de":"TikTube-Pressesprecher",
+      "title@zh": "TikTube新闻官",
+      "avatar": "./images/avatars/tt-spox.png"
+    },
+    "nephew": {
+      "name@en": "Noah",
+      "name@es": "Noah",
+      "name@de":"Noah",
+      "name@zh": "诺亚",
+      "title@en": "Your nephew",
+      "title@es": "Tu sobrino",
+      "title@de":"Dein Neffe",
+      "title@zh": "你的侄子",
+      "avatar": "./images/avatars/teen0.png"
+    },
+    "teen1": {
+      "name@en": "Jean",
+      "name@es": "Jean",
+      "name@de":"Jean",
+      "name@zh": "让",
+      "title@en": "Student at T.G. high school",
+      "title@es": "Estudiante en el instituto T.G.",
+      "title@de":"Schüler am T.G.-Gymnasium",
+      "title@zh": "T.G.高中学生",
+      "avatar": "./images/avatars/teen1.png"
+    },
+    "teen2": {
+      "name@en": "Camille",
+      "name@es": "Camille",
+      "name@de":"Camille",
+      "name@zh": "卡米尔",
+      "title@en": "Student at T.G. high school",
+      "title@es": "Estudiante en el instituto T.G.",
+      "title@de":"Schülerin am T.G.-Gymnasium",
+      "title@zh": "T.G.高中学生",
+      "avatar": "./images/avatars/teen2.png"
+    },
+    "teen3": {
+      "name@en": "Mo",
+      "name@es": "Mo",
+      "name@de":"Mo",
+      "name@zh": "莫",
+      "title@en": "Student at T.G. high school",
+      "title@es": "Estudiante en el instituto T.G.",
+      "title@de":"Schüler am T.G.-Gymnasium",
+      "title@zh": "T.G.高中学生",
+      "avatar": "./images/avatars/teen3.png"
+    },
+    "leaker": {
+      "name@en": "Jane Doe",
+      "name@es": "Jane Doe",
+      "name@de":"Erika Mustermann",
+      "name@zh": "简·多伊",
+      "title@en": "Former TikTube employee",
+      "title@es": "Ex empleado de TikTube",
+      "title@de":"Frühere TikTube-Mitarbeiterin",
+      "title@zh": "前TikTube员工",
+      "avatar": "./images/avatars/janedoe.png"
+    },
+    "leaker-colleague": {
+      "name@en": "Dany Mohren",
+      "name@es": "Dany Mohren",
+      "name@de":"Dany Mohren",
+      "name@zh": "丹尼·莫伦",
+      "title@en": "TikTube employee",
+      "title@es": "Empleado de TikTube",
+      "title@de":"TikTube-Mitarbeiter",
+      "title@zh": "TikTube员工",
+      "avatar": "./images/avatars/tt-employee.png"
+    },
+    "manchego": {
+      "name@en": "Alois Manchego",
+      "name@es": "Alois Manchego",
+      "name@de":"Alois Manchego",
+      "name@zh": "阿洛伊斯·曼切戈",
+      "title@en": "Professor, head of the AI accountability lab",
+      "title@es": "Profesor, jefe del Laboratorio de Responsabilidad de AI",
+      "title@de":"Professor, Leiter des KI-Rechenschaftszentrums",
+      "title@zh": "教授，AI问责实验室主任",
+      "avatar": "./images/avatars/manchego.png"
+    },
+    "brandt": {
+      "name@en": "Hiltrud Brandt",
+      "name@es": "Hiltrud Brandt",
+      "name@de":"Hiltrud Brandt",
+      "name@zh": "希尔特鲁德·勃兰特",
+      "title@en": "Anthropologist",
+      "title@es": "Antropóloga",
+      "title@de":"Anthropologin",
+      "title@zh": "人类学家",
+      "avatar": "./images/avatars/brandt.png"
+    },
+    "dev": {
+      "name@en": "Ant1G4F4m",
+      "name@es": "Ant1G4F4m",
+      "name@de":"Ant1G4F4m",
+      "name@zh": "Ant1G4F4m",
+      "title@en": "Computer developer",
+      "title@es": "Programadora informática",
+      "title@de":"Entwicklerin",
+      "title@zh": "计算机开发者",
+      "avatar": "./images/avatars/dev.png"
+    },
+    "you": {
+      "name@en": "You",
+      "name@es": "Tú",
+      "name@de": "Du",
+      "name@zh": "你",
+      "title@en": "Reporter",
+      "title@es": "Reportera",
+      "title@de":"Reporterin",
+      "title@zh": "记者",
+      "avatar": null
+    }
+  },
+  "years": {
+    "10": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "An assignment",
+      "title@es": "Un trabajo",
+      "title@de":"Ein Auftrag",
+      "title@zh": "一项任务"
+    },
+    "11": {
+      "picture": "images/years/ecat.jpg",
+      "title@en": "Day 1: ECAT",
+      "title@es": "Día 1: ECAT",
+      "title@de":"Tag 1: Europäisches Zentrum für algorithmische Transparenz",
+      "title@zh": "第1天：ECAT"
+    },
+    "12": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "Day 2, 9am",
+      "title@es": "Día 2, 09:00",
+      "title@de":"Tag 2: 9 Uhr morgens",
+      "title@zh": "第2天，上午9点"
+    },
+    "13": {
+      "picture": "images/years/tt.jpg",
+      "title@en": "Day 2: TikTube",
+      "title@es": "Día 2: TikTube",
+      "title@de":"Tag 2: TikTube",
+      "title@zh": "第2天：TikTube"
+    },
+    "14": {
+      "picture": "images/years/newsroom-late.jpg",
+      "title@en": "Day 2, 4pm",
+      "title@es": "Día 2, 16:00",
+      "title@de":"Tag 2: 4 Uhr nachmittags",
+      "title@zh": "第2天，下午4点"
+    },
+    "15": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "Day 3, 9am",
+      "title@es": "Día 3, 09:00",
+      "title@de":"Tag 3: 9 Uhr morgens",
+      "title@zh": "第3天，上午9点"
+    },
+    "16": {
+      "picture": "images/years/teenagers.jpg",
+      "title@en": "Day 3: Asking users",
+      "title@es": "Día 3: Preguntar a los usuarios",
+      "title@de":"Tag 3: Befragung von Nutzer*innen",
+      "title@zh": "第3天：询问用户"
+    },
+    "17": {
+      "picture": "images/years/newsroom-late.jpg",
+      "title@en": "Day 3, 4pm",
+      "title@es": "Día 3, 16:00",
+      "title@de":"Tag 3: 4 Uhr nachmittags",
+      "title@zh": "第3天，下午4点"
+    },
+    "18": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "Day 4: A surprise",
+      "title@es": "Día 4: Una sorpresa",
+      "title@de":"Tag 4: Eine Überraschung",
+      "title@zh": "第4天：一个惊喜"
+    },
+    "19": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "Day 5, 9am",
+      "title@es": "Día 5, 09:00",
+      "title@de":"Tag 5: 9 Uhr morgens",
+      "title@zh": "第5天，上午9点"
+    },
+    "20": {
+      "picture": "images/years/campus.jpg",
+      "title@en": "Day 5: On campus",
+      "title@es": "Día 5: En el campus",
+      "title@de":"Tag 5: Auf dem Campus",
+      "title@zh": "第5天：在校园"
+    },
+    "21": {
+      "picture": "images/years/newsroom-late.jpg",
+      "title@en": "Day 5, 4pm",
+      "title@es": "Día 5, 16:00",
+      "title@de":"Tag 5: 4 Uhr nachmittags",
+      "title@zh": "第5天，下午4点"
+    },
+    "22": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "Day 6, 9am",
+      "title@es": "Día 6, 09:00",
+      "title@de":"Tag 6: 9 Uhr morgens",
+      "title@zh": "第6天，上午9点"
+    },
+    "23": {
+      "picture": "images/years/experiment.jpg",
+      "title@en": "Day 6: The experiment",
+      "title@es": "Día 6: El experimento",
+      "title@de":"Tag 6: Das Experiment",
+      "title@zh": "第6天：实验"
+    },
+    "24": {
+      "picture": "images/years/tt.jpg",
+      "title@en": "Day 9: Problems",
+      "title@es": "Día 9: Problemas",
+      "title@de":"Tag 6: Probleme",
+      "title@zh": "第9天：问题"
+    },
+    "25": {
+      "picture": "images/years/newsroom-early.jpg",
+      "title@en": "Day 12",
+      "title@es": "Día 12",
+      "title@de":"Tag 12",
+      "title@zh": "第12天"
+    }
+  },  
+  "steps": [

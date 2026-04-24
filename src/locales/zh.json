@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "你能破解算法吗？",
+    "url": "https://algorithmwatch.github.io/can-you-break-the-algorithm/",
+    "description": "你是一名记者。一款新应用正在损害青少年的心理健康。查明它的算法是如何运作的。",
+    "image": "https://algorithmwatch.github.io/can-you-break-the-algorithm/images/share-en.png",
+    "share": {
+      "tweet": {
+        "via": "AlgorithmWatch",
+        "text": "你能破解TikTube的算法吗？来试试吧！"
+      }
+    }
+  },
+  "main": {
+    "back": "返回游戏",
+    "intro": {
+      "heading": "你能破解算法吗？",
+      "meta": "— 由 <a href='http://algorithmwatch.org' target='_blank'>AlgorithmWatch</a> 制作",
+      "description": "<p>你是一名记者。一款新应用正在损害青少年的心理健康。查明它的算法是如何运作的。</p><p>游戏中的每个例子都基于真实案例。</p>",
+      "new-game": "开始新游戏",
+      "continue": "继续游戏"
+    },
+    "steps": {
+      "undo": "撤销 <span class='hidden-xs-down'>上一步操作</span>",
+      "promo": "由 <a href='http://algorithmwatch.org' target='_blank'>AlgorithmWatch</a> 制作",
+      "over": {
+        "undo": "撤销上一步操作",
+        "again": "再玩一次",
+        "share": "你刚刚体验了问责大型科技公司的难度。<br/><br/>在AlgorithmWatch，我们努力做到这一点。就像你在游戏中所做的那样，我们在现实中针对TikTok、Instagram、LinkedIn和谷歌采取行动，有时迫使大型科技公司实施变革，经常感受到他们律师的压力。<br/><br/>如果你想支持我们的工作，你可以：<ul><li>与你的网络分享这款游戏，</li><li><a href='https://algorithmwatch.org/en/donate/' target='_blank'>捐款</a> — 即使1欧元也有帮助！</li><li>订阅 <a href='https://automatedsociety.algorithmwatch.org/#/en' target='_blank'>自动化社会通讯</a>，这可能是欧洲关于自动化决策的最佳双周简报。</li></ul>"
+      }
+    },
+    "toolbar": {
+      "heading": "你能破解<br />算法吗？",
+      "links": {
+        "chats": "聊天",
+        "hints": "收件箱",
+        "indicators": "指标",
+        "about": "关于"
+      },
+      "share": {
+        "label": "Share",
+        "whatsapp": "通过邮件分享",
+        "linkedin": "在LinkedIn上分享",
+        "mastodon": "在Mastodon上分享"
+      }
+    },
+    "hints": {
+      "none": "暂无邮件",
+      "description": "游戏过程中你会收到邮件。"
+    }
+  }
+}

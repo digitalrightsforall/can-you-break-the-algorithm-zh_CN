@@ -1,0 +1,1181 @@
+file,location,key,en,zh,has_zh
+02_Day1_ECAT.json,[0].texts[0],text,"Hi there, welcome to the newsroom!",你好，欢迎来到新闻编辑部！,YES
+02_Day1_ECAT.json,[0].texts[1],text,I hear you're the new algorithmic accountability reporter.,我听说你是新来的算法问责记者。,YES
+02_Day1_ECAT.json,[0].texts[2],text,Whatever that means.,不管那是什么意思。,YES
+02_Day1_ECAT.json,[0].texts[3],text,I've got a tip for you.,我有个线索给你。,YES
+02_Day1_ECAT.json,[0].texts[4],text,Ever heard of TikTube?,你听说过TikTube吗？,YES
+02_Day1_ECAT.json,[0].choices[0],text,Of course.,当然。,YES
+02_Day1_ECAT.json,[0].choices[0].feedback[0],text,"Of course, it's the social app all teenagers are on.",当然，那是所有青少年都在用的社交应用。,YES
+02_Day1_ECAT.json,[0].choices[0].feedback[1],text,You're not as clueless as I thought.,你不像我想象的那么无知。,YES
+02_Day1_ECAT.json,[0].choices[1],text,What's that?,那是什么？,YES
+02_Day1_ECAT.json,[0].choices[1].feedback[0],text,I'm afraid I haven't.,恐怕我没有听说过。,YES
+02_Day1_ECAT.json,[0].choices[1].feedback[1],text,TikTube is the social media platform all teenagers are on.,TikTube是所有青少年都在用的社交媒体平台。,YES
+02_Day1_ECAT.json,[0].choices[1].feedback[2],text,Everyone in this newsroom knows that.,这个编辑部里的每个人都知道这一点。,YES
+02_Day1_ECAT.json,[1].texts[0],text,I've heard that TikTube's algorithm is making teenagers sad.,我听说TikTube的算法让青少年感到悲伤。,YES
+02_Day1_ECAT.json,[1].texts[1],text,Find out if that's true.,查明这是否属实。,YES
+02_Day1_ECAT.json,[1].choices[0],text,"Sure, boss.",好的，老板。,YES
+02_Day1_ECAT.json,[1].choices[0].feedback[0],text,"Thank you, I'll do my best.",谢谢，我会尽力而为。,YES
+02_Day1_ECAT.json,[1].choices[0].feedback[1],text,You have 2 days.,你有两天时间。,YES
+02_Day1_ECAT.json,[1].choices[0].feedback[2],text,"Because you're new, I'm pairing you with our senior reporter on Artificial Intelligence.",因为你是新人，我会让你和我们的人工智能资深记者搭档。,YES
+02_Day1_ECAT.json,[2].helper[0],text,[ECAT|ECAT].,[ECAT|ECAT].,YES
+02_Day1_ECAT.json,[2].texts[0],text,Hello colleague.,你好，同事。,YES
+02_Day1_ECAT.json,[2].texts[1],text,"The editor-in-chief is tough, but she's fair...",主编很严厉，但她很公平...,YES
+02_Day1_ECAT.json,[2].texts[2],text,"To people who give her good stories, at least.",至少对那些给她好故事的人是这样。,YES
+02_Day1_ECAT.json,[2].texts[3],text,You should start by asking the European Center for Algorithmic Transparency.,你应该先咨询欧洲算法透明度中心。,YES
+02_Day1_ECAT.json,[2].texts[4],text,The European center for what?,欧洲什么中心？,YES
+02_Day1_ECAT.json,[2].texts[5],text,"Wait, let me write you an e-mail.",等等，让我给你写封邮件。,YES
+02_Day1_ECAT.json,[2].texts[6],text,That's nice of you.,你真好。,YES
+02_Day1_ECAT.json,[2].texts[7],text,It'll be faster for me.,这样对我来说更快。,YES
+02_Day1_ECAT.json,[2].texts[8],text,You might want to [check your inbox|ECAT] before you call.,你在打电话前可能想先[查看收件箱|ECAT]。,YES
+02_Day1_ECAT.json,[2].choices[0],text,Thanks,谢谢,YES
+02_Day1_ECAT.json,[2].choices[0].feedback[0],text,"Thanks, I'll read it attentively.",谢谢，我会仔细阅读的。,YES
+02_Day1_ECAT.json,[2].choices[0].feedback[1],text,"In the meantime, I'll tell some people about your investigation.",同时，我会告诉一些人关于你的调查。,YES
+02_Day1_ECAT.json,[2].choices[0].feedback[2],text,Maybe someone will come forward with information.,也许有人会站出来提供信息。,YES
+02_Day1_ECAT.json,[3].texts[0],text,"Hello, what can I do for you?",你好，我能为您做什么？,YES
+02_Day1_ECAT.json,[3].choices[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+02_Day1_ECAT.json,[3].choices[0].feedback[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+02_Day1_ECAT.json,[3].choices[1],text,Does TikTube's algorithm make teenagers sad?,TikTube的算法会让青少年感到悲伤吗？,YES
+02_Day1_ECAT.json,[3].choices[1].feedback[0],text,Does TikTube's algorithm make teenagers sad?,TikTube的算法会让青少年感到悲伤吗？,YES
+02_Day1_ECAT.json,[4].texts[0],text,"According to the Digital Services Act, ECAT is committed to shedding light on algorithms that impact European citizens.",根据《数字服务法案》，ECAT致力于揭示影响欧洲公民的算法。,YES
+02_Day1_ECAT.json,[4].texts[1],text,We are building a team of many specialists for this task.,我们正在为此任务组建一个由多位专家组成的团队。,YES
+02_Day1_ECAT.json,[4].texts[2],text,But I can't comment on specific cases.,但我不能对具体案例发表评论。,YES
+02_Day1_ECAT.json,[4].texts[3],text,"However, you can ask TikTube for data access.",不过，您可以向TikTube申请数据访问权限。,YES
+02_Day1_ECAT.json,[4].choices[0],text,You didn't answer my question.,您没有回答我的问题。,YES
+02_Day1_ECAT.json,[4].choices[0].feedback[0],text,You didn't answer my question.,您没有回答我的问题。,YES
+02_Day1_ECAT.json,[4].choices[0].feedback[1],text,"According to the Regulation 1049/2001, you can make a request for more information.",根据1049/2001号条例，您可以请求更多信息。,YES
+02_Day1_ECAT.json,[4].choices[0].feedback[2],text,Thanks for contacting ECAT.,感谢您联系ECAT。,YES
+02_Day1_ECAT.json,[4].choices[0].feedback[3],text,We wish you good luck in your reporting.,我们祝您在报道中好运。,YES
+02_Day1_ECAT.json,[4].choices[1],text,How can I ask for access?,我如何申请访问权限？,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[0],text,How can I ask for access?,我如何申请访问权限？,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[1],text,"According to the Digital Services Act, you simply need to team up with a researcher at a university.",根据《数字服务法案》，您只需与大学的研究人员合作即可。,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[2],text,Then make a request to your national Digital Services Coordinator.,然后向您国家的数字服务协调员提出请求。,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[3],text,"They will forward it to the Irish Digital Services Coordinator, because TikTube is based in Ireland.",他们会将其转发给爱尔兰数字服务协调员，因为TikTube的总部在爱尔兰。,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[4],text,"If the Irish agree, you'll be able to request the data from TikTube.",如果爱尔兰方面同意，您将能够向TikTube请求数据。,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[5],text,Thanks for contacting ECAT.,感谢您联系ECAT。,YES
+02_Day1_ECAT.json,[4].choices[1].feedback[6],text,We wish you good luck in your reporting.,我们祝您在报道中好运。,YES
+03_Day2_TikTube.json,[0].texts[0],text,How did it go at ECAT?,你在ECAT的情况怎么样？,YES
+03_Day2_TikTube.json,[0].choices[0],text,They have no clue.,他们一无所知。,YES
+03_Day2_TikTube.json,[0].choices[0].feedback[0],text,ECAT has no clue about TikTube.,ECAT对TikTube一无所知。,YES
+03_Day2_TikTube.json,[0].choices[0].feedback[1],text,"Well, at least you tried.",好吧，至少你尝试了。,YES
+03_Day2_TikTube.json,[0].choices[1],text,I couldn't get their spokesperson to talk.,我无法让他们的发言人说话。,YES
+03_Day2_TikTube.json,[0].choices[1].feedback[0],text,"I asked questions, but got nothing.",我问了问题，但什么也没得到。,YES
+03_Day2_TikTube.json,[0].choices[1].feedback[1],text,Stonewalling is the actual job of many spokespersons.,回避问题是许多发言人的实际工作。,YES
+03_Day2_TikTube.json,[0].choices[1].feedback[2],text,Don't let them wear you down.,不要让他们让你气馁。,YES
+03_Day2_TikTube.json,[1].texts[0],text,How did it go at ECAT?,你在ECAT的情况怎么样？,YES
+03_Day2_TikTube.json,[1].choices[0],text,They have no clue.,他们一无所知。,YES
+03_Day2_TikTube.json,[1].choices[0].feedback[0],text,I'm afraid ECAT has no clue about TikTube.,恐怕ECAT对TikTube一无所知。,YES
+03_Day2_TikTube.json,[1].choices[0].feedback[1],text,"Well, at least you tried.",好吧，至少你尝试了。,YES
+03_Day2_TikTube.json,[1].choices[1],text,We should do a request for data access.,我们应该申请数据访问权限。,YES
+03_Day2_TikTube.json,[1].choices[1].feedback[0],text,We should try to make a request for data access.,我们应该尝试申请数据访问权限。,YES
+03_Day2_TikTube.json,[1].choices[1].feedback[1],text,That mechanism will only start in mid-2024.,那个机制要到2024年中期才会启动。,YES
+03_Day2_TikTube.json,[1].choices[1].feedback[2],text,And I highly doubt the boss will wait that long.,而且我非常怀疑老板会等那么久。,YES
+03_Day2_TikTube.json,[1].choices[1].feedback[3],text,"What can I do, then?",那我该怎么办？,YES
+03_Day2_TikTube.json,[2].helper[0],text,[revolvingDoor|revolvingDoor].,[revolvingDoor|revolvingDoor].,YES
+03_Day2_TikTube.json,[2].texts[0],text,You should try to contact TikTube directly.,你应该直接联系TikTube。,YES
+03_Day2_TikTube.json,[2].texts[1],text,Be careful about their press officer.,小心他们的新闻官。,YES
+03_Day2_TikTube.json,[2].texts[2],text,"He's a former journalist, I know him well.",他是前记者，我很了解他。,YES
+03_Day2_TikTube.json,[2].texts[3],text,"Compared to him, Émeline Bonfils at ECAT gives scoops.",与他相比，ECAT的埃梅琳·邦菲尔斯会提供独家新闻。,YES
+03_Day2_TikTube.json,[2].texts[4],text,"I sent you an email with some tips, [check your inbox|revolvingDoor].",我给你发了一封带有一些提示的邮件，[查看你的收件箱|revolvingDoor]。,YES
+03_Day2_TikTube.json,[2].choices[0],text,Thanks,谢谢,YES
+03_Day2_TikTube.json,[2].choices[0].feedback[0],text,"Thanks, your help is precious.",谢谢，你的帮助很宝贵。,YES
+03_Day2_TikTube.json,[3].texts[0],text,Hi there! 👋🏼,你好！👋🏼,YES
+03_Day2_TikTube.json,[3].texts[1],text,I'm Otmar.,我是奥马尔。,YES
+03_Day2_TikTube.json,[3].texts[2],text,Call me Oti.,叫我奥蒂。,YES
+03_Day2_TikTube.json,[3].texts[3],text,I'm a good friend of your colleague Lisbet's!,我是你同事莉斯贝特的好朋友！,YES
+03_Day2_TikTube.json,[3].texts[4],text,We used to work together.,我们曾经一起工作。,YES
+03_Day2_TikTube.json,[3].choices[0],text,I'm trying to figure out how TikTube's algorithm works.,我正在试图弄清楚TikTube的算法是如何工作的。,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[0],text,I'm trying to figure out how TikTube's algorithm works.,我正在试图弄清楚TikTube的算法是如何工作的。,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[1],text,Can you help me?,你能帮我吗？,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[2],text,Of course!,当然！,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[3],text,Our feed is personalized for each user.,我们的信息流是为每个用户个性化的。,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[4],text,The recommendations depend on a number of factors.,推荐取决于多个因素。,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[5],text,"For instance, the content the user liked or commented on.",例如，用户喜欢或评论过的内容。,YES
+03_Day2_TikTube.json,[3].choices[0].feedback[6],text,"Or language preference, country setting, and device type.",或者语言偏好、国家设置和设备类型。,YES
+03_Day2_TikTube.json,[3].choices[1],text,Does TikTube impact the mental health of its users?,TikTube会影响其用户的心理健康吗？,YES
+03_Day2_TikTube.json,[3].choices[1].feedback[0],text,Some people say TikTube is making teenagers sad.,有人说TikTube让青少年感到悲伤。,YES
+03_Day2_TikTube.json,[3].choices[1].feedback[1],text,Does TikTube impact the mental health of its users?,TikTube会影响其用户的心理健康吗？,YES
+03_Day2_TikTube.json,[3].choices[1].feedback[2],text,TikTube lets users create authentic content and entertain audiences far and wide.,TikTube让用户创建真实的内容并娱乐广泛的受众。,YES
+03_Day2_TikTube.json,[3].choices[1].feedback[3],text,"When we come across content that may not be appropriate for the general public, we do our best to remove it from our recommendation system.",当我们遇到可能不适合公众的内容时，我们会尽力将其从我们的推荐系统中移除。,YES
+03_Day2_TikTube.json,[4].choices[0],text,Thanks!,谢谢！,YES
+03_Day2_TikTube.json,[4].choices[0].feedback[0],text,"Thanks Oti, that's helpful!",谢谢奥蒂，这很有帮助！,YES
+03_Day2_TikTube.json,[4].choices[0].feedback[1],text,Anytime ☺️,随时可以 ☺️,YES
+03_Day2_TikTube.json,[4].choices[0].feedback[2],text,And say hi to Lisbet for me!,代我向莉斯贝特问好！,YES
+03_Day2_TikTube.json,[4].choices[1],text,Can you be more precise?,你能更精确一点吗？,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[0],text,Can you be more precise?,你能更精确一点吗？,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[1],text,"For instance, are recommendations <i>entirely</i> personalized?",例如，推荐是<i>完全</i>个性化的吗？,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[2],text,Or does the algorithm also use general parameters that apply to <i>everyone</i>?,或者算法是否也使用适用于<i>所有人</i>的通用参数？,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[3],text,TikTube’s recommendation system drops in diverse types of content along with those we already know you love.,TikTube的推荐系统会在你已经喜欢的内容中加入各种类型的内容。,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[4],text,That way you can enjoy your favorite videos and explore new topics.,这样你可以欣赏你喜欢的视频并探索新主题。,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[5],text,"Could this feature push too much depressing content, and make users sad?",这个功能会不会推送太多令人沮丧的内容，让用户感到悲伤？,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[6],text,"If a user sees something that's not to their liking, they can click on 'not interested' to indicate that it does not suit their taste or interest.",如果用户看到不喜欢的内容，他们可以点击'不感兴趣'来表明它不符合他们的口味或兴趣。,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[7],text,Thanks for your call ☺️,谢谢你的来电 ☺️,YES
+03_Day2_TikTube.json,[4].choices[1].feedback[8],text,And say hi to Lisbet for me!,代我向莉斯贝特问好！,YES
+03_Day2_TikTube.json,[5].choices[0],text,You haven't answered my question.,你没有回答我的问题。,YES
+03_Day2_TikTube.json,[5].choices[0].feedback[0],text,You haven't answered my question.,你没有回答我的问题。,YES
+03_Day2_TikTube.json,[5].choices[0].feedback[1],text,I'll be happy to answer any additional request you send me ☺️,我很乐意回答您发送给我的任何其他请求 ☺️,YES
+03_Day2_TikTube.json,[5].choices[0].feedback[2],text,You have my number!,你有我的电话号码！,YES
+03_Day2_TikTube.json,[5].choices[1],text,Have you conducted an audit of your algorithm?,你们对算法进行过审计吗？,YES
+03_Day2_TikTube.json,[5].choices[1].feedback[0],text,Has TikTube conducted an audit of its algorithm?,TikTube对其算法进行过审计吗？,YES
+03_Day2_TikTube.json,[5].choices[1].feedback[1],text,We collaborate regularly with researchers.,我们定期与研究人员合作。,YES
+03_Day2_TikTube.json,[5].choices[1].feedback[2],text,Professor <b>Alois Manchego</b> will soon release a study which you will find interesting.,<b>Alois Manchego</b>教授即将发布一项你会感兴趣的研究。,YES
+03_Day2_TikTube.json,[5].choices[1].feedback[3],text,Thanks for your interest ☺️,感谢您的关注 ☺️,YES
+03_Day2_TikTube.json,[5].choices[1].feedback[4],text,And say hi to Lisbet for me!,代我向莉斯贝特问好！,YES
+03_Day2_TikTube.json,[6].texts[0],text,"So, what have you got for me?",那么，你有什么给我的？,YES
+03_Day2_TikTube.json,[6].texts[1],text,Are you ready to publish?,你准备好发表了吗？,YES
+03_Day2_TikTube.json,[6].choices[0],text,I need more time.,我需要更多时间。,YES
+03_Day2_TikTube.json,[6].choices[0].feedback[0],text,Not yet. I need more time.,还没有。我需要更多时间。,YES
+03_Day2_TikTube.json,[6].choices[0].feedback[1],text,I'll give you one more day.,我再给你一天时间。,YES
+03_Day2_TikTube.json,[6].choices[0].feedback[2],text,Now go get to work.,现在去工作吧。,YES
+03_Day2_TikTube.json,[6].choices[1],text,Yes. The headline: « Details of TikTube's algorithm REVEALED »,是的。标题：« TikTube算法的详细信息揭晓 »,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[0],text,Yes.,是的。,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[1],text,I think the headline should be <b>Details of TikTube's algorithm REVEALED</b>.,我认为标题应该是<b>TikTube算法的详细信息揭晓</b>。,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[2],text,What's your source for the revelations?,你的爆料来源是什么？,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[3],text,"Oti... I mean Otmar Kadlec, TikTube's spokesperson.",奥蒂...我是说奥马尔·卡德莱克，TikTube的发言人。,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[4],text,Did you double-check what he said?,你核实过他说的话吗？,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[5],text,I'm afraid I haven't.,恐怕我没有。,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[6],text,🙄,🙄,YES
+03_Day2_TikTube.json,[6].choices[1].feedback[7],text,"I give you one more day, now go back to work!",我再给你一天时间，现在回去工作！,YES
+03_Day2_TikTube.json,[7].choices[0],text,Thank you boss.,谢谢老板。,YES
+03_Day2_TikTube.json,[7].choices[0].feedback[0],text,"Thank you, boss.",谢谢老板。,YES
+04_Day3_Teens.json,[0].helper[0],text,[AlgorithmicImaginaries|AlgorithmicImaginaries].,[算法想象|AlgorithmicImaginaries]。,YES
+04_Day3_Teens.json,[0].texts[0],text,"Tell me, Lisbet, how do I check what Oti told me?",告诉我，莉丝贝特，我该如何验证奥蒂告诉我的事情？,YES
+04_Day3_Teens.json,[0].texts[1],text,You should ask people who use TikTube.,你应该去问问使用TikTube的人。,YES
+04_Day3_Teens.json,[0].texts[2],text,What do they know about the algorithm?,他们对算法了解多少？,YES
+04_Day3_Teens.json,[0].texts[3],text,"Nothing, and many things.",一无所知，却又知之甚多。,YES
+04_Day3_Teens.json,[0].texts[4],text,Can you be more precise?,你能说得更具体些吗？,YES
+04_Day3_Teens.json,[0].texts[5],text,"I wrote something about it a while ago, I'll send it to you over e-mail.",我之前写过一些关于这个的内容，我会通过邮件发给你。,YES
+04_Day3_Teens.json,[0].texts[6],text,Make sure to check [your inbox|AlgorithmicImaginaries].,记得查看[你的收件箱|AlgorithmicImaginaries]。,YES
+04_Day3_Teens.json,[0].texts[7],text,Do you know any teenagers?,你认识青少年吗？,YES
+04_Day3_Teens.json,[0].choices[0],text,My nephew.,我的侄子。,YES
+04_Day3_Teens.json,[0].choices[0].feedback[0],text,"Yes, I'll ask my nephew.",是的，我会去问我的侄子。,YES
+04_Day3_Teens.json,[0].choices[1],text,No.,不认识。,YES
+04_Day3_Teens.json,[0].choices[1].feedback[0],text,No.,不认识。,YES
+04_Day3_Teens.json,[0].choices[1].feedback[1],text,Then just go to a high school and ask around.,那你就去高中转转，到处问问。,YES
+04_Day3_Teens.json,[1].texts[0],text,What do you want?,你想干嘛？,YES
+04_Day3_Teens.json,[1].texts[1],text,Do you use TikTube?,你用TikTube吗？,YES
+04_Day3_Teens.json,[1].texts[2],text,Is water wet?,这不是废话吗？,YES
+04_Day3_Teens.json,[1].texts[3],text,I'll take that as a yes.,我就当你是说用了。,YES
+04_Day3_Teens.json,[1].texts[4],text,Does TikTube make you sad? People say it does.,TikTube会让你感到难过吗？人们都说会。,YES
+04_Day3_Teens.json,[1].texts[5],text,"Who says that? TikTube is just an app, it's funny.",谁这么说？TikTube就是个应用而已，很好玩的。,YES
+04_Day3_Teens.json,[1].texts[6],text,It's not making anyone sad.,它又不会让任何人难过。,YES
+04_Day3_Teens.json,[1].choices[0],text,It never shows you depressing videos?,它从来不给你推荐让人难过的视频吗？,YES
+04_Day3_Teens.json,[1].choices[0].feedback[0],text,It never shows you depressing videos?,它从来不给你推荐让人难过的视频吗？,YES
+04_Day3_Teens.json,[1].choices[0].feedback[1],text,Videos that you might not want to watch?,那些你可能不想看的视频？,YES
+04_Day3_Teens.json,[1].choices[0].feedback[2],text,Sometimes.,有时候会。,YES
+04_Day3_Teens.json,[1].choices[0].feedback[3],text,I just swipe them away.,我就直接划走。,YES
+04_Day3_Teens.json,[1].choices[1],text,Has TikTube ever surprised you?,TikTube有过让你意外的情况吗？,YES
+04_Day3_Teens.json,[1].choices[1].feedback[0],text,Does TikTube's algorithm ever surprise you?,TikTube的算法有过让你意外的情况吗？,YES
+04_Day3_Teens.json,[1].choices[1].feedback[1],text,What would be the point if it did not?,如果没有，那还有什么意思？,YES
+04_Day3_Teens.json,[1].choices[1].feedback[2],text,I thought journalists asked better questions.,我还以为记者会问更好的问题呢。,YES
+04_Day3_Teens.json,[2].choices[0],text,Thanks,谢谢,YES
+04_Day3_Teens.json,[2].choices[0].feedback[0],text,Well... thanks anyway.,嗯...不管怎样，谢谢你。,YES
+04_Day3_Teens.json,[2].choices[0].feedback[1],text,"I'll leave you alone now, you seem busy.",我现在不打扰你了，你看起来很忙。,YES
+04_Day3_Teens.json,[3].texts[0],text,Who's this?,这是谁？,YES
+04_Day3_Teens.json,[3].texts[1],text,Creeeepy...,好诡异...,YES
+04_Day3_Teens.json,[3].texts[2],text,What do you want?,你想干嘛？,YES
+04_Day3_Teens.json,[3].choices[0],text,Do you use TikTube?,你们用TikTube吗？,YES
+04_Day3_Teens.json,[3].choices[0].feedback[0],text,Does any of you use TikTube?,你们有人用TikTube吗？,YES
+04_Day3_Teens.json,[3].choices[0].feedback[1],text,Does fire burn?,这不是废话吗？,YES
+04_Day3_Teens.json,[3].choices[0].feedback[2],text,Is the sky blue?,这问题问得真傻。,YES
+04_Day3_Teens.json,[3].choices[0].feedback[3],text,"Ciao, bye.",再见，拜拜。,YES
+04_Day3_Teens.json,[3].choices[1],text,I'm a journalist researching TikTube.,我是一名记者，正在研究TikTube。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[0],text,I'm a journalist researching TikTube.,我是一名记者，正在研究TikTube。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[1],text,I'm trying to understand how the algorithm works.,我想了解算法是如何工作的。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[2],text,What's your experience with it?,你们用它的体验如何？,YES
+04_Day3_Teens.json,[3].choices[1].feedback[3],text,TikTube is just a lot of fun.,TikTube就是很有趣而已。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[4],text,Nothing more.,没别的了。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[5],text,The algorithm is SO EASY to crack.,破解这个算法超级容易。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[6],text,"Oh, really?",哦，真的吗？,YES
+04_Day3_Teens.json,[3].choices[1].feedback[7],text,I'm in this Telegram group.,我在一个Telegram群里。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[8],text,We like each other's posts.,我们互相点赞彼此的帖子。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[9],text,So the algorithm thinks we're viral and pushes our videos even more.,这样算法就会认为我们很火，然后更大力地推荐我们的视频。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[10],text,🤓,🤓,YES
+04_Day3_Teens.json,[3].choices[1].feedback[11],text,Sometimes I feel the algorithm knows me too well.,有时候我觉得算法太了解我了。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[12],text,It makes me uncomfortable.,这让我很不舒服。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[13],text,Can you tell me more?,你能告诉我更多吗？,YES
+04_Day3_Teens.json,[3].choices[1].feedback[14],text,If you promise not to write my name.,如果你保证不写我的名字。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[15],text,Sure.,当然。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[16],text,I promise.,我保证。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[17],text,It's like TikTube knows when I'm sad.,感觉TikTube知道我什么时候难过。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[18],text,And then pushes videos that make me sadder.,然后它就给我推荐更让我难过的视频。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[19],text,Even when I tell the app to stop.,就算我让应用停止推荐也没用。,YES
+04_Day3_Teens.json,[3].choices[1].feedback[20],text,It doesn't.,根本没用。,YES
+04_Day3_Teens.json,[4].texts[0],text,"So, what have you got for me?",那么，你有什么发现？,YES
+04_Day3_Teens.json,[4].choices[0],text,I need more time.,我需要更多时间。,YES
+04_Day3_Teens.json,[4].choices[0].feedback[0],text,"Not much, I need more time.",没什么发现，我需要更多时间。,YES
+04_Day3_Teens.json,[5].texts[0],text,"So, what have you got for me?",那么，你有什么发现？,YES
+04_Day3_Teens.json,[5].choices[0],text,I need more time.,我需要更多时间。,YES
+04_Day3_Teens.json,[5].choices[0].feedback[0],text,"Not much, I need more time.",没什么发现，我需要更多时间。,YES
+04_Day3_Teens.json,[5].choices[1],text,I'm ready to publish. The headline: « TikTube can harm teens »,我准备好发表了。标题：《TikTube可能伤害青少年》,YES
+04_Day3_Teens.json,[5].choices[1].feedback[0],text,I'm ready to publish.,我准备好发表了。,YES
+04_Day3_Teens.json,[5].choices[1].feedback[1],text,The headline: <b>TikTube can harm teens</b>.,标题：<b>TikTube可能伤害青少年</b>。,YES
+04_Day3_Teens.json,[5].choices[1].feedback[2],text,You have the front page.,你上了头版。,YES
+04_Day3_Teens.json,[5].choices[1].feedback[3],text," <video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-teens.mp4' type='video/mp4'>OK, published!</video> ", <video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-teens.mp4' type='video/mp4'>好的，发表了！</video> ,YES
+04_Day3_Teens.json,[5].choices[1].feedback[4],text,Just one source.,只有一个消息来源。,YES
+04_Day3_Teens.json,[5].choices[1].feedback[5],text,That's not very serious journalism.,这不是很严肃的新闻报道。,YES
+04_Day3_Teens.json,[5].choices[1].feedback[6],text,Your piece is ridiculous. 😑,你的文章太可笑了。😑,YES
+04_Day3_Teens.json,[5].choices[1].feedback[7],text,If that teen you mention contacted you on TikTube...,如果你提到的那个青少年是通过TikTube联系你的...,YES
+04_Day3_Teens.json,[5].choices[1].feedback[8],text,I'll find them. 😈,我会找到他们的。😈,YES
+04_Day3_Teens.json,[5].choices[2],text,I'm ready to publish. The headline: « Teens can crack TikTube's algorithm »,我准备好发表了。标题：《青少年可以破解TikTube的算法》,YES
+04_Day3_Teens.json,[5].choices[2].feedback[0],text,I'm ready to publish.,我准备好发表了。,YES
+04_Day3_Teens.json,[5].choices[2].feedback[1],text,The headline: <b>Teens can crack TikTube's algorithm</b>.,标题：<b>青少年可以破解TikTube的算法</b>。,YES
+04_Day3_Teens.json,[5].choices[2].feedback[2],text,You have the front page.,你上了头版。,YES
+04_Day3_Teens.json,[5].choices[2].feedback[3],text,"<video width='320' height='320' autoplay><source src='images/endings/teens-can-crack-tiktubes-algorithm.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/teens-can-crack-tiktubes-algorithm.mp4' type='video/mp4'>好的，发表了！</video> ,YES
+04_Day3_Teens.json,[5].choices[2].feedback[4],text,Just one source.,只有一个消息来源。,YES
+04_Day3_Teens.json,[5].choices[2].feedback[5],text,That's not very serious journalism.,这不是很严肃的新闻报道。,YES
+04_Day3_Teens.json,[5].choices[2].feedback[6],text,I like your piece a lot. 👏🏼,我很喜欢你的文章。👏🏼,YES
+04_Day3_Teens.json,[5].choices[2].feedback[7],text,It shows that our users are fully in control.,这表明我们的用户完全掌控着一切。,YES
+04_Day3_Teens.json,[6].texts[0],text,"So, what have you got for me?",那么，你有什么发现？,YES
+04_Day3_Teens.json,[6].choices[0],text,I need more time.,我需要更多时间。,YES
+04_Day3_Teens.json,[6].choices[0].feedback[0],text,"Not much, I need more time.",没什么发现，我需要更多时间。,YES
+04_Day3_Teens.json,[6].choices[1],text,I'm ready to publish. The headline: « Teenagers are happy with TikTube's algorithm »,我准备好发表了。标题：《青少年对TikTube的算法很满意》,YES
+04_Day3_Teens.json,[7].texts[0],text,And what will you do with that time?,那你这段时间打算做什么？,YES
+04_Day3_Teens.json,[7].choices[0],text,Read what academics wrote on the issue.,阅读学者们关于这个问题的文章。,YES
+04_Day3_Teens.json,[7].choices[0].feedback[0],text,I'll read up what academics published.,我会阅读学者们发表的内容。,YES
+04_Day3_Teens.json,[7].choices[0].feedback[1],text,You have two more days.,你还有两天时间。,YES
+04_Day3_Teens.json,[7].choices[0].feedback[2],text,Not more.,不会更多了。,YES
+04_Day3_Teens.json,[7].choices[1],text,Ask Oti at TikTube for more info.,向TikTube的奥蒂询问更多信息。,YES
+04_Day3_Teens.json,[7].choices[1].feedback[0],text,"I'll ask Otmar, I feel that we're becoming friends.",我会问奥马尔，我觉得我们正在成为朋友。,YES
+04_Day3_Teens.json,[7].choices[1].feedback[1],text,My dear.,亲爱的。,YES
+04_Day3_Teens.json,[7].choices[1].feedback[2],text,All press officers pretend to be your friend.,所有新闻官都假装是你的朋友。,YES
+04_Day3_Teens.json,[7].choices[1].feedback[3],text,They are the opposite.,他们恰恰相反。,YES
+04_Day3_Teens.json,[7].choices[1].feedback[4],text,I can't give you more time.,我不能给你更多时间了。,YES
+04_Day3_Teens.json,[7].choices[1].feedback[5],text,Just drop the story.,放弃这个报道吧。,YES
+04_Day3_Teens.json,[8].texts[0],text,I'm ready to publish.,我准备好发表了。,YES
+04_Day3_Teens.json,[8].texts[1],text,The headline: <b>Teenagers are happy with TikTube's algorithm</b>.,标题：<b>青少年对TikTube的算法很满意</b>。,YES
+04_Day3_Teens.json,[8].texts[2],text,You have the front page.,你上了头版。,YES
+04_Day3_Teens.json,[8].texts[3],text,"<video width='320' height='320' autoplay><source src='images/endings/teens-happy-with-tiktube.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/teens-happy-with-tiktube.mp4' type='video/mp4'>好的，发表了！</video> ,YES
+04_Day3_Teens.json,[8].texts[4],text,"Wow, that's some poorly researched journalism.",哇，这真是一篇研究不足的新闻报道。,YES
+04_Day3_Teens.json,[8].texts[5],text,You pretty much did PR work.,你几乎是在做公关工作。,YES
+04_Day3_Teens.json,[8].texts[6],text,"Brilliant, I love your piece! 👏🏼👏🏼👏🏼",太棒了，我喜欢你的文章！👏🏼👏🏼👏🏼,YES
+04_Day3_Teens.json,[8].texts[7],text,We need more journalists like you.,我们需要更多像你这样的记者。,YES
+04_Day3_Teens.json,[8].choices[0],text,Game over,游戏结束,YES
+04_Day3_Teens.json,[9].choices[0],text,Game over,游戏结束,YES
+05_Day4_Leaker.json,[0].helper[0],text,[Sources|Sources].,[消息来源|Sources]。,YES
+05_Day4_Leaker.json,[0].texts[0],text,Hi there.,你好。,YES
+05_Day4_Leaker.json,[0].texts[1],text,I'm a former employee at TikTube.,我曾是TikTube的员工。,YES
+05_Day4_Leaker.json,[0].texts[2],text,That could be explosive.,这可能会引起轩然大波。,YES
+05_Day4_Leaker.json,[0].texts[3],text,But be careful to double-check.,但要小心，一定要反复核实。,YES
+05_Day4_Leaker.json,[0].texts[4],text,Some colleagues got caught with fake leaks in the past. [Check your inbox for more|Sources].,过去有些同事因为假爆料而被抓。[查看你的收件箱了解更多|Sources]。,YES
+05_Day4_Leaker.json,[0].texts[5],text,I have some documents that might interest you.,我有一些可能会让你感兴趣的文件。,YES
+05_Day4_Leaker.json,[0].texts[6],text,Wanna look at them?,你想看看吗？,YES
+05_Day4_Leaker.json,[0].choices[0],text,Please share.,请分享给我。,YES
+05_Day4_Leaker.json,[0].choices[0].feedback[0],text,"Yes, please!",好的，请分享！,YES
+05_Day4_Leaker.json,[0].choices[1],text,Can you prove who you are?,你能证明你是谁吗？,YES
+05_Day4_Leaker.json,[0].choices[1].feedback[0],text,Can you prove who you say you are?,你能证明你说的是真的吗？,YES
+05_Day4_Leaker.json,[0].choices[1].feedback[1],text,Here's a screenshot of my e-mail inbox at TikTube.,这是我在TikTube的邮箱收件箱截图。,YES
+05_Day4_Leaker.json,[0].choices[1].feedback[2],text,<img src='images/email-inbox.png' style='max-width:100%' width=500 height=auto alt='An image of an e-mail inbox'/>,<img src='images/email-inbox.png' style='max-width:100%' width=500 height=auto alt='邮箱收件箱截图'/>,YES
+05_Day4_Leaker.json,[0].choices[1].feedback[3],text,Anyone could fake this.,任何人都可以伪造这个。,YES
+05_Day4_Leaker.json,[0].choices[2],text,Not interested. That would be against the law on trade secrets.,不感兴趣。这违反商业秘密法。,YES
+05_Day4_Leaker.json,[0].choices[2].feedback[0],text,"Thanks, but I'll pass.",谢谢，但我不感兴趣。,YES
+05_Day4_Leaker.json,[0].choices[2].feedback[1],text,I'm afraid the law on trade secrets prevents me from accepting.,恐怕商业秘密法阻止我接受。,YES
+05_Day4_Leaker.json,[1].choices[0],text,I know.,我知道。,YES
+05_Day4_Leaker.json,[1].choices[0].feedback[0],text,"I know, I'll double-check.",我知道，我会反复核实的。,YES
+05_Day4_Leaker.json,[2].texts[0],text,I was in the ethics team at TikTube.,我曾在TikTube的道德团队工作。,YES
+05_Day4_Leaker.json,[2].texts[1],text,We did research on our impact on mental health.,我们研究了我们对心理健康的影响。,YES
+05_Day4_Leaker.json,[2].texts[2],text,The team was disbanded in early 2023.,该团队于2023年初被解散。,YES
+05_Day4_Leaker.json,[2].texts[3],text,Here are some slides from an internal presentation I made last year.,这是我去年做的内部演示的一些幻灯片。,YES
+05_Day4_Leaker.json,[2].texts[4],text,<img src='images/leaker-slide1.png' style='max-width:100%' width=480 height=auto alt='A slide with text: survey from users show negative effect on mental health.'/>,<img src='images/leaker-slide1.png' style='max-width:100%' width=480 height=auto alt='幻灯片内容：用户调查显示对心理健康的负面影响。'/>,YES
+05_Day4_Leaker.json,[2].texts[5],text,<img src='images/leaker-slide2.png' style='max-width:100%' width=480 height=auto alt='A slide with text: Teens notably sadder after using the app.'/>,<img src='images/leaker-slide2.png' style='max-width:100%' width=480 height=auto alt='幻灯片内容：青少年使用该应用后明显更悲伤。'/>,YES
+05_Day4_Leaker.json,[2].choices[0],text,Thanks.,谢谢。,YES
+05_Day4_Leaker.json,[2].choices[0].feedback[0],text,"Wow, that's heavy.",哇，这很严重。,YES
+05_Day4_Leaker.json,[2].choices[0].feedback[1],text,Thanks.,谢谢。,YES
+05_Day4_Leaker.json,[2].choices[1],text,Who can confirm that they're genuine?,谁能确认这些是真的？,YES
+05_Day4_Leaker.json,[2].choices[1].feedback[0],text,How can I confirm that they're not fake?,我怎么能确认这些不是假的？,YES
+05_Day4_Leaker.json,[2].choices[1].feedback[1],text,A former colleague will contact you soon.,一位前同事很快会联系你。,YES
+05_Day4_Leaker.json,[2].choices[1].feedback[2],text,Pssst...,嘘...,YES
+05_Day4_Leaker.json,[2].choices[1].feedback[3],text,I've been told to contact you.,有人让我联系你。,YES
+05_Day4_Leaker.json,[2].choices[1].feedback[4],text,What you saw appears genuine.,你看到的内容看起来是真的。,YES
+05_Day4_Leaker.json,[2].choices[1].feedback[5],text,You never talked to me.,你从来没和我谈过。,YES
+06_Day5_Academic.json,[0].texts[0],text,You've got yourself a nice scoop with this leak.,你通过这次爆料获得了一个不错的独家新闻。,YES
+06_Day5_Academic.json,[0].choices[0],text,Thanks,谢谢。,YES
+06_Day5_Academic.json,[0].choices[0].feedback[0],text,Thanks. Couldn't have done it without you.,谢谢。没有你我做不到。,YES
+06_Day5_Academic.json,[1].texts[0],text,You've got yourself a nice scoop with this leak.,你通过这次爆料获得了一个不错的独家新闻。,YES
+06_Day5_Academic.json,[1].texts[1],text,But you didn't double-check the info.,但你没有反复核实这些信息。,YES
+06_Day5_Academic.json,[1].texts[2],text,Publishing that would be very risky.,发表这样的内容会非常危险。,YES
+06_Day5_Academic.json,[1].choices[0],text,Really?,真的吗？,YES
+06_Day5_Academic.json,[1].choices[0].feedback[0],text,Really?,真的吗？,YES
+06_Day5_Academic.json,[1].choices[0].feedback[1],text,It looked legit to me.,对我来说看起来很合法。,YES
+06_Day5_Academic.json,[1].choices[0].feedback[2],text,Fake sources are a thing.,假消息来源是存在的。,YES
+06_Day5_Academic.json,[1].choices[0].feedback[3],text,You really should [read my emails|Sources].,你真的应该[阅读我的邮件|Sources]。,YES
+06_Day5_Academic.json,[2].texts[0],text,You still need to get some more context from academics working on algorithms.,你还需要从研究算法的学者那里获取更多背景信息。,YES
+06_Day5_Academic.json,[2].texts[1],text,Here are two specialists. Call one of them.,这里有两位专家。给其中一位打电话。,YES
+06_Day5_Academic.json,[2].choices[0],text,"Prof. Alois Manchego, head of the AI accountability lab",Alois Manchego教授，AI责任实验室负责人,YES
+06_Day5_Academic.json,[2].choices[1],text,"Hiltrud Brandt, PhD",Hiltrud Brandt博士,YES
+06_Day5_Academic.json,[3].texts[0],text,Hello. I'm professor Manchego.,你好。我是曼切戈教授。,YES
+06_Day5_Academic.json,[3].texts[1],text,I created the AI accountability lab.,我创建了AI问责实验室。,YES
+06_Day5_Academic.json,[3].texts[2],text,I've been called a leading authority in the field several times.,我多次被称为该领域的权威。,YES
+06_Day5_Academic.json,[3].choices[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+06_Day5_Academic.json,[3].choices[0].feedback[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+06_Day5_Academic.json,[3].choices[0].feedback[1],text,"As far as I know, there is only anecdotal evidence for this hypothesis.",据我所知，这个假设只有轶事证据。,YES
+06_Day5_Academic.json,[3].choices[0].feedback[2],text,My work tends to show that teens use TikTube to accomplish themselves.,我的研究倾向于表明青少年使用TikTube来实现自我。,YES
+06_Day5_Academic.json,[3].choices[0].feedback[3],text,I'll soon publish a major paper on teenage use of TikTube.,我即将发表一篇关于青少年使用TikTube的重要论文。,YES
+06_Day5_Academic.json,[3].choices[0].feedback[4],text,I'll add you to my mailing list.,我会把你加入我的邮件列表。,YES
+06_Day5_Academic.json,[3].choices[1],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+06_Day5_Academic.json,[3].choices[1].feedback[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+06_Day5_Academic.json,[3].choices[1].feedback[1],text,It's really complex.,这真的很复杂。,YES
+06_Day5_Academic.json,[3].choices[1].feedback[2],text,I've been given exclusive access to TikTube.,我获得了TikTube的独家访问权。,YES
+06_Day5_Academic.json,[3].choices[1].feedback[3],text,I can tell you that these are expert people.,我可以告诉你这些都是专家。,YES
+06_Day5_Academic.json,[3].choices[1].feedback[4],text,"So, how does it work?",那么，它是如何工作的？,YES
+06_Day5_Academic.json,[3].choices[1].feedback[5],text,TikTube automatically assess a user's interests.,TikTube自动评估用户的兴趣。,YES
+06_Day5_Academic.json,[3].choices[1].feedback[6],text,Then offers videos to match.,然后提供匹配的视频。,YES
+06_Day5_Academic.json,[4].choices[0],text,Thanks,谢谢,YES
+06_Day5_Academic.json,[4].choices[0].feedback[0],text,Thank you professor.,谢谢教授。,YES
+06_Day5_Academic.json,[4].choices[0].feedback[1],text,This is illuminating.,这很有启发性。,YES
+06_Day5_Academic.json,[4].choices[1],text,Who finances the AI accountability lab?,谁资助AI问责实验室？,YES
+06_Day5_Academic.json,[4].choices[1].feedback[0],text,Who finances the AI accountability lab?,谁资助AI问责实验室？,YES
+06_Day5_Academic.json,[4].choices[1].feedback[1],text,"We are funded by Google, Meta, Deutsche Bank and TikTube.",我们由Google、Meta、德意志银行和TikTube资助。,YES
+06_Day5_Academic.json,[4].choices[1].feedback[2],text,But we are 100% independent.,但我们是100%独立的。,YES
+06_Day5_Academic.json,[4].choices[1].feedback[3],text,These companies are interested in the work we do.,这些公司对我们所做的工作感兴趣。,YES
+06_Day5_Academic.json,[4].choices[1].feedback[4],text,And they recognize that I'm a leading authority in the field.,而且他们认识到我是该领域的权威。,YES
+06_Day5_Academic.json,[5].choices[0],text,Thanks,谢谢,YES
+06_Day5_Academic.json,[5].choices[0].feedback[0],text,Thank you professor.,谢谢教授。,YES
+06_Day5_Academic.json,[5].choices[0].feedback[1],text,This is illuminating.,这很有启发性。,YES
+06_Day5_Academic.json,[5].choices[0].feedback[2],text,I'll now excuse myself.,我现在要告辞了。,YES
+06_Day5_Academic.json,[5].choices[0].feedback[3],text,I have to give an interview to CNN.,我得接受CNN的采访。,YES
+06_Day5_Academic.json,[5].choices[1],text,Do these companies have a right of regard on your research?,这些公司对你的研究有发言权吗？,YES
+06_Day5_Academic.json,[5].choices[1].feedback[0],text,Do these companies have a right of regard on your research?,这些公司对你的研究有发言权吗？,YES
+06_Day5_Academic.json,[5].choices[1].feedback[1],text,Of course. I send them an advance copy of everything we publish.,当然。我会把我们发表的所有内容的预印本发给他们。,YES
+06_Day5_Academic.json,[5].choices[1].feedback[2],text,"He who pays must get something in return, is it not fair?",付钱的人必须得到一些回报，这不是公平的吗？,YES
+06_Day5_Academic.json,[5].choices[1].feedback[3],text,But it never happened that my work displeased them.,但我的工作从来没有让他们不满意过。,YES
+06_Day5_Academic.json,[5].choices[1].feedback[4],text,I'll now excuse myself.,我现在要告辞了。,YES
+06_Day5_Academic.json,[5].choices[1].feedback[5],text,I have to give an interview to CNN.,我得接受CNN的采访。,YES
+06_Day5_Academic.json,[6].texts[0],text,"Good morning, I'm Hiltrud Brandt.",早上好，我是希尔特鲁德·勃兰特。,YES
+06_Day5_Academic.json,[6].texts[1],text,I did a PhD on the social impact of automated systems.,我攻读了自动化系统社会影响的博士学位。,YES
+06_Day5_Academic.json,[6].texts[2],text,I'm now a post-doctoral researcher.,我现在是一名博士后研究员。,YES
+06_Day5_Academic.json,[6].choices[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+06_Day5_Academic.json,[6].choices[0].feedback[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+06_Day5_Academic.json,[6].choices[1],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+06_Day5_Academic.json,[6].choices[1].feedback[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+06_Day5_Academic.json,[7].texts[0],text,Asking the question in this way might not be helpful.,以这种方式提问可能没有帮助。,YES
+06_Day5_Academic.json,[7].texts[1],text,TikTube is actually made of many parts.,TikTube实际上由许多部分组成。,YES
+06_Day5_Academic.json,[7].texts[2],text,"There's a system to spot and block any pornography, for instance.",例如，有一个系统可以识别和屏蔽任何色情内容。,YES
+06_Day5_Academic.json,[7].texts[3],text,And another one to decide which ads to display.,还有一个系统来决定显示哪些广告。,YES
+06_Day5_Academic.json,[7].texts[4],text,And another one to recommend new accounts to follow.,还有一个系统来推荐要关注的新账户。,YES
+06_Day5_Academic.json,[7].texts[5],text,And another one to decide which videos to show to a given user?,还有一个系统来决定向特定用户显示哪些视频？,YES
+06_Day5_Academic.json,[7].texts[6],text,Exactly.,正是。,YES
+06_Day5_Academic.json,[7].choices[0],text,Which of these systems should I investigate?,我应该调查这些系统中的哪一个？,YES
+06_Day5_Academic.json,[7].choices[0].feedback[0],text,Which of these systems should I investigate?,我应该调查这些系统中的哪一个？,YES
+06_Day5_Academic.json,[7].choices[0].feedback[1],text,This is a question for you to answer.,这是一个需要你回答的问题。,YES
+06_Day5_Academic.json,[7].choices[1],text,Please go on.,请继续。,YES
+06_Day5_Academic.json,[7].choices[1].feedback[0],text,Please go on.,请继续。,YES
+06_Day5_Academic.json,[8].helper[0],text,[AlgorithmicAudits|AlgorithmicAudits].,[算法审计|算法审计]。,YES
+06_Day5_Academic.json,[8].texts[0],text,Not only are there many algorithms.,不仅有很多算法。,YES
+06_Day5_Academic.json,[8].texts[1],text,They constantly interact with humans.,它们不断与人类互动。,YES
+06_Day5_Academic.json,[8].texts[2],text,"Be they users, people who tag videos to train Machine Learning models, executives who decide to chase a new goal...",无论是用户、为训练机器学习模型而给视频打标签的人，还是决定追求新目标的高管...,YES
+06_Day5_Academic.json,[8].texts[3],text,It's impossible to give a precise description of how this system works.,不可能给出这个系统如何工作的精确描述。,YES
+06_Day5_Academic.json,[8].texts[4],text,"It's simply too vast, too complex.",它实在太庞大、太复杂了。,YES
+06_Day5_Academic.json,[8].texts[5],text,"So, we'll never know if TikTube makes teens sad?",那么，我们永远不会知道TikTube是否让青少年悲伤？,YES
+06_Day5_Academic.json,[8].texts[6],text,"Oh, of course we can find out.",哦，我们当然可以找到答案。,YES
+06_Day5_Academic.json,[8].texts[7],text,But you'll need to rephrase your question.,但你需要重新表述你的问题。,YES
+06_Day5_Academic.json,[8].texts[8],text,"For one thing, teens have many reasons to be sad.",首先，青少年有很多悲伤的理由。,YES
+06_Day5_Academic.json,[8].texts[9],text,"The climate catastrophe, the low wages...",气候灾难、低工资...,YES
+06_Day5_Academic.json,[8].choices[0],text,How does TikTube contribute to this?,TikTube对此有什么贡献？,YES
+06_Day5_Academic.json,[8].choices[0].feedback[0],text,You mean that TikTube doesn't compare?,你是说TikTube无法相比？,YES
+06_Day5_Academic.json,[8].choices[0].feedback[1],text,This would be hard to find out.,这很难查明。,YES
+06_Day5_Academic.json,[8].choices[0].feedback[2],text,You'd need to make a randomized controlled trial.,你需要做一个随机对照试验。,YES
+06_Day5_Academic.json,[8].choices[0].feedback[3],text,"One group would use TikTube, one wouldn't, and you'd compare their mental health outcome.",一组使用TikTube，另一组不使用，然后你比较他们的心理健康结果。,YES
+06_Day5_Academic.json,[8].choices[0].feedback[4],text,But – thank goodness – no serious ethical review board would accept such an experiment.,但是——谢天谢地——没有一个严肃的伦理审查委员会会接受这样的实验。,YES
+06_Day5_Academic.json,[8].choices[1],text,"So, how do I rephrase my question?",那么，我如何重新表述我的问题？,YES
+06_Day5_Academic.json,[8].choices[1].feedback[0],text,"So, what can I actually research?",那么，我实际上可以研究什么？,YES
+06_Day5_Academic.json,[8].choices[1].feedback[1],text,You could conduct a small-scale audit.,你可以进行一个小规模的审计。,YES
+06_Day5_Academic.json,[8].choices[1].feedback[2],text,"To check whether TikTube gives priority to sad content, for instance.",例如，检查TikTube是否优先考虑悲伤内容。,YES
+06_Day5_Academic.json,[8].choices[1].feedback[3],text,If you create an account that posts sad content...,如果你创建一个发布悲伤内容的账户...,YES
+06_Day5_Academic.json,[8].choices[1].feedback[4],text,And another one that doesn't...,还有一个不发布的...,YES
+06_Day5_Academic.json,[8].choices[1].feedback[5],text,And ask people to follow both and report when they see your posts...,并要求人们关注两者并在看到你的帖子时报告...,YES
+06_Day5_Academic.json,[8].choices[1].feedback[6],text,Then you would see how often sad content is shown.,然后你会看到悲伤内容被展示的频率。,YES
+06_Day5_Academic.json,[8].choices[1].feedback[7],text,Auditing algorithms is a complex thing. [I'll send you an email with more examples|AlgorithmicAudits].,审计算法是一件复杂的事情。[我会给你发一封邮件，附上更多例子|算法审计]。,YES
+06_Day5_Academic.json,[8].choices[1].feedback[8],text,"Thanks, I'll talk to my colleagues.",谢谢，我会和我的同事谈谈。,YES
+06_Day5_Academic.json,[9].texts[0],text,"So, what's your headline?",那么，你的标题是什么？,YES
+06_Day5_Academic.json,[9].choices[0],text,"« Despite concerns, TikTube is mostly good for teens »",« 尽管存在担忧，TikTube对青少年大多是有益的 »,YES
+06_Day5_Academic.json,[9].choices[0].feedback[0],text,"My story should be titled <b>Despite concerns, TikTube is mostly good for teens</b>.",我的报道标题应该是<b>尽管存在担忧，TikTube对青少年大多是有益的</b>。,YES
+06_Day5_Academic.json,[9].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[9].choices[0].feedback[2],text," <video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>OK, published!</video> ", <video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[9].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+06_Day5_Academic.json,[9].choices[0].feedback[4],text,Well done.,干得好。,YES
+06_Day5_Academic.json,[9].choices[0].feedback[5],text,But you should have put a picture of me on the front page.,但你应该在头版放一张我的照片。,YES
+06_Day5_Academic.json,[9].choices[0].feedback[6],text,"Not for my ego, but to give more weight to your piece.",不是为了我的自尊心，而是为了让你的文章更有分量。,YES
+06_Day5_Academic.json,[9].choices[0].feedback[7],text,"You know that Manchego's research is financed by TikTube, right?",你知道曼切戈的研究是由TikTube资助的，对吧？,YES
+06_Day5_Academic.json,[9].choices[1],text,I need more time.,我需要更多时间。,YES
+06_Day5_Academic.json,[9].choices[1].feedback[0],text,"I'm afraid I need more time, boss.",恐怕我需要更多时间，老板。,YES
+06_Day5_Academic.json,[9].choices[1].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+06_Day5_Academic.json,[9].choices[1].feedback[2],text,Not a spa.,不是水疗中心。,YES
+06_Day5_Academic.json,[9].choices[1].feedback[3],text,The algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+06_Day5_Academic.json,[9].choices[1].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+06_Day5_Academic.json,[10].texts[0],text,"So, what's your headline?",那么，你的标题是什么？,YES
+06_Day5_Academic.json,[10].choices[0],text,"« Despite concerns, TikTube is mostly good for teens »",« 尽管存在担忧，TikTube对青少年大多是有益的 »,YES
+06_Day5_Academic.json,[10].choices[0].feedback[0],text,"My story should be titled <b>Despite concerns, TikTube is mostly good for teens</b>.",我的报道标题应该是<b>尽管存在担忧，TikTube对青少年大多是有益的</b>。,YES
+06_Day5_Academic.json,[10].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[10].choices[0].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[10].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+06_Day5_Academic.json,[10].choices[0].feedback[4],text,Well done.,干得好。,YES
+06_Day5_Academic.json,[10].choices[0].feedback[5],text,But you should have put a picture of me on the front page.,但你应该在头版放一张我的照片。,YES
+06_Day5_Academic.json,[10].choices[0].feedback[6],text,"Not for my ego, but to give more weight to your piece.",不是为了我的自尊心，而是为了让你的文章更有分量。,YES
+06_Day5_Academic.json,[10].choices[0].feedback[7],text,"You know that Manchego's research is financed by TikTube, right?",你知道曼切戈的研究是由TikTube资助的，对吧？,YES
+06_Day5_Academic.json,[10].choices[1],text,« Corruption rampant in algorithmic research »,« 算法研究中腐败猖獗 »,YES
+06_Day5_Academic.json,[10].choices[1].feedback[0],text,My story should be titled <b>Corruption is rampant in algorithmic research</b>.,我的报道标题应该是<b>算法研究中腐败猖獗</b>。,YES
+06_Day5_Academic.json,[10].choices[1].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[10].choices[1].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/corruption-rampant.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/corruption-rampant.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[10].choices[1].feedback[3],text,Tricky choice. Corruption is not a light word around here.,棘手的选择。腐败在这里不是一个轻松的词。,YES
+06_Day5_Academic.json,[10].choices[1].feedback[4],text,"Finally, a newspaper calling things by their name!",终于，一家报纸说出了事情的真相！,YES
+06_Day5_Academic.json,[10].choices[1].feedback[5],text,Our contributions to research are entirely driven by philantropic goals. 👼,我们对研究的贡献完全是出于慈善目标。👼,YES
+06_Day5_Academic.json,[10].choices[1].feedback[6],text,This is slander. I'll see you in court.,这是诽谤。我们法庭见。,YES
+06_Day5_Academic.json,[10].choices[2],text,I need more time.,我需要更多时间。,YES
+06_Day5_Academic.json,[10].choices[2].feedback[0],text,"I'm afraid I need more time, boss.",恐怕我需要更多时间，老板。,YES
+06_Day5_Academic.json,[10].choices[2].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+06_Day5_Academic.json,[10].choices[2].feedback[2],text,Not a spa.,不是水疗中心。,YES
+06_Day5_Academic.json,[10].choices[2].feedback[3],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+06_Day5_Academic.json,[10].choices[2].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+06_Day5_Academic.json,[11].texts[0],text,Are you ready to publish?,你准备好发表了吗？,YES
+06_Day5_Academic.json,[11].choices[0],text,Yes,是的,YES
+06_Day5_Academic.json,[11].choices[1],text,I need more time.,我需要更多时间。,YES
+06_Day5_Academic.json,[12].texts[0],text,"I'd need more time, boss.",我需要更多时间，老板。,YES
+06_Day5_Academic.json,[12].texts[1],text,I'd like to conduct an experiment.,我想进行一个实验。,YES
+06_Day5_Academic.json,[12].texts[2],text,To check whether TikTube prioritizes sad content.,检查TikTube是否优先考虑悲伤内容。,YES
+06_Day5_Academic.json,[12].texts[3],text,OK.,好的。,YES
+06_Day5_Academic.json,[12].texts[4],text,But this is ONLY because your colleague Lisbet Swango speaks highly of you.,但这只是因为你的同事莉斯贝特·斯旺戈对你评价很高。,YES
+06_Day5_Academic.json,[12].choices[0],text,"Thank you, boss",谢谢老板,YES
+06_Day5_Academic.json,[12].choices[0].feedback[0],text,"Thank you, boss.",谢谢老板。,YES
+06_Day5_Academic.json,[13].texts[0],text,How much time would you need?,你需要多少时间？,YES
+06_Day5_Academic.json,[13].choices[0],text,One day,一天,YES
+06_Day5_Academic.json,[13].choices[0].feedback[0],text,"Just one day, boss.",就一天，老板。,YES
+06_Day5_Academic.json,[13].choices[0].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+06_Day5_Academic.json,[13].choices[0].feedback[2],text,Not a spa.,不是水疗中心。,YES
+06_Day5_Academic.json,[13].choices[0].feedback[3],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+06_Day5_Academic.json,[13].choices[0].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+06_Day5_Academic.json,[13].choices[1],text,Three days,三天,YES
+06_Day5_Academic.json,[13].choices[1].feedback[0],text,"Just three day, boss.",就三天，老板。,YES
+06_Day5_Academic.json,[13].choices[1].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+06_Day5_Academic.json,[13].choices[1].feedback[2],text,Not a spa.,不是水疗中心。,YES
+06_Day5_Academic.json,[13].choices[1].feedback[3],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+06_Day5_Academic.json,[13].choices[1].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+06_Day5_Academic.json,[14].texts[0],text,And what's your headline?,那么，你的标题是什么？,YES
+06_Day5_Academic.json,[14].choices[0],text,« TikTube is too complex to understand »,« TikTube太复杂了，无法理解 »,YES
+06_Day5_Academic.json,[14].choices[0].feedback[0],text,My story should be titled <b>TikTube is too complex to understand</b>.,我的报道标题应该是<b>TikTube太复杂了，无法理解</b>。,YES
+06_Day5_Academic.json,[14].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[14].choices[0].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[14].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+06_Day5_Academic.json,[14].choices[0].feedback[4],text,I'll always be happy to help you understand more.,我会一直很乐意帮助你理解更多。,YES
+06_Day5_Academic.json,[14].choices[0].feedback[5],text,No.,不。,YES
+06_Day5_Academic.json,[14].choices[0].feedback[6],text,That wasn't my point AT ALL.,那根本不是我的意思。,YES
+06_Day5_Academic.json,[14].choices[0].feedback[7],text,I meant that we should ask precise questions.,我的意思是我们应该问精确的问题。,YES
+06_Day5_Academic.json,[14].choices[0].feedback[8],text,Not that we should stop asking.,不是说我们应该停止提问。,YES
+06_Day5_Academic.json,[14].choices[1],text,« Internal documents reveal that TikTube harms teens »,« 内部文件显示TikTube伤害青少年 »,YES
+06_Day5_Academic.json,[14].choices[1].feedback[0],text,My story should be titled <b>Internal documents reveal that TikTube harms teens</b>.,我的报道标题应该是<b>内部文件显示TikTube伤害青少年</b>。,YES
+06_Day5_Academic.json,[14].choices[1].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[14].choices[1].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-leak.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-leak.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[14].choices[1].feedback[3],text,Nicely done.,做得很好。,YES
+06_Day5_Academic.json,[14].choices[1].feedback[4],text,Interesting story.,有趣的报道。,YES
+06_Day5_Academic.json,[14].choices[1].feedback[5],text,Stupid claim. 🤮,愚蠢的说法。🤮,YES
+06_Day5_Academic.json,[14].choices[1].feedback[6],text,"In the slide you used for your article, ALL GROUPS say that TikTube makes them feel better about themselves.",在你用于文章的幻灯片中，所有群体都说TikTube让他们自我感觉更好。,YES
+06_Day5_Academic.json,[14].choices[1].feedback[7],text,You distorted the facts. 🤥,你歪曲了事实。🤥,YES
+06_Day5_Academic.json,[15].texts[0],text,And what's your headline?,那么，你的标题是什么？,YES
+06_Day5_Academic.json,[15].choices[0],text,« TikTube is too complex to understand »,« TikTube太复杂了，无法理解 »,YES
+06_Day5_Academic.json,[15].choices[0].feedback[0],text,My story should be titled <b>TikTube is too complex to understand</b>.,我的报道标题应该是<b>TikTube太复杂了，无法理解</b>。,YES
+06_Day5_Academic.json,[15].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[15].choices[0].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[15].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+06_Day5_Academic.json,[15].choices[0].feedback[4],text,I'll always be happy to help you understand more.,我会一直很乐意帮助你理解更多。,YES
+06_Day5_Academic.json,[15].choices[0].feedback[5],text,No.,不。,YES
+06_Day5_Academic.json,[15].choices[0].feedback[6],text,That wasn't my point AT ALL.,那根本不是我的意思。,YES
+06_Day5_Academic.json,[15].choices[0].feedback[7],text,I meant that we should ask precise questions.,我的意思是我们应该问精确的问题。,YES
+06_Day5_Academic.json,[15].choices[0].feedback[8],text,Not that we should stop asking.,不是说我们应该停止提问。,YES
+06_Day5_Academic.json,[15].choices[1],text,« Large platforms are so complex they should be regulated »,« 大型平台如此复杂，应该受到监管 »,YES
+06_Day5_Academic.json,[15].choices[1].feedback[0],text,My story should be titled <b>Large platforms are so complex they should be regulated</b>.,我的报道标题应该是<b>大型平台如此复杂，应该受到监管</b>。,YES
+06_Day5_Academic.json,[15].choices[1].feedback[1],text,You have the front page.,你上头版了。,YES
+06_Day5_Academic.json,[15].choices[1].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/large-platforms-regulation.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/large-platforms-regulation.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+06_Day5_Academic.json,[15].choices[1].feedback[3],text,"According to the Digital Services Act, large platforms are already regulated.",根据《数字服务法》，大型平台已经受到监管。,YES
+06_Day5_Academic.json,[15].choices[1].feedback[4],text,Interesting story.,有趣的报道。,YES
+06_Day5_Academic.json,[15].choices[1].feedback[5],text,Nice story 👍🏼,不错的报道 👍🏼,YES
+06_Day5_Academic.json,[15].choices[1].feedback[6],text,TikTube is strongly in favor of sound regulation.,TikTube强烈支持合理的监管。,YES
+06_Day5_Academic.json,[16].choices[0],text,Game over,游戏结束,YES
+07_Day6_Experiment.json,[0].texts[0],text,Well done.,干得好。,YES
+07_Day6_Experiment.json,[0].texts[1],text,The editor-in-chief is rarely so generous.,主编很少这么慷慨。,YES
+07_Day6_Experiment.json,[0].texts[2],text,It's all because of you.,这都是因为你。,YES
+07_Day6_Experiment.json,[0].texts[3],text,😊,😊,YES
+07_Day6_Experiment.json,[0].texts[4],text,"To conduct your audit of TikTube, get in touch with Ant1G4F4m.",要进行你的TikTube审计，请联系Ant1G4F4m。,YES
+07_Day6_Experiment.json,[0].texts[5],text,How to pronounce her name?,她的名字怎么发音？,YES
+07_Day6_Experiment.json,[0].texts[6],text,That's not the point.,这不是重点。,YES
+07_Day6_Experiment.json,[0].texts[7],text,She's a brilliant computer developer.,她是一位出色的计算机开发者。,YES
+07_Day6_Experiment.json,[0].choices[0],text,Thanks.,谢谢。,YES
+07_Day6_Experiment.json,[0].choices[0].feedback[0],text,"Thanks, will do.",谢谢，我会的。,YES
+07_Day6_Experiment.json,[1].texts[0],text,I'll get started now.,我现在就开始。,YES
+07_Day6_Experiment.json,[1].texts[1],text,And get back to you in a few days.,几天后回来找你。,YES
+07_Day6_Experiment.json,[1].choices[0],text,Looking forward.,期待。,YES
+07_Day6_Experiment.json,[1].choices[0].feedback[0],text,"Thanks, looking forward.",谢谢，期待着。,YES
+07_Day6_Experiment.json,[2].texts[0],text,Hello again 👋🏼,你好 👋🏼,YES
+07_Day6_Experiment.json,[2].texts[1],text,I've seen that you have a project going on.,我看到你有一个项目在进行中。,YES
+07_Day6_Experiment.json,[2].texts[2],text,That's great! 👍🏼 We love external researchers.,太棒了！👍🏼 我们喜欢外部研究人员。,YES
+07_Day6_Experiment.json,[2].texts[3],text,Thanks!,谢谢！,YES
+07_Day6_Experiment.json,[2].texts[4],text,But this particular project of yours is going against our Terms of Service.,但你的这个特定项目违反了我们的服务条款。,YES
+07_Day6_Experiment.json,[2].texts[5],text,Our lawyers will be happy to support you to make it compliant. 🫱🏼,我们的律师会很乐意支持你使其合规。🫱🏼,YES
+07_Day6_Experiment.json,[2].texts[6],text,But you'll need to shut down your project first.,但你需要先关闭你的项目。,YES
+07_Day6_Experiment.json,[2].choices[0],text,Sure.,好的。,YES
+07_Day6_Experiment.json,[2].choices[0].feedback[0],text,"Oh, I apologize.",哦，我道歉。,YES
+07_Day6_Experiment.json,[2].choices[0].feedback[1],text,No harm done! 😊,没有造成伤害！😊,YES
+07_Day6_Experiment.json,[2].choices[0].feedback[2],text,We'll soon be in touch to help you.,我们很快会联系你帮助你。,YES
+07_Day6_Experiment.json,[2].choices[1],text,No way.,没门。,YES
+07_Day6_Experiment.json,[2].choices[1].feedback[0],text,I guess you'll have to review your Terms of Service.,我想你得审查一下你的服务条款了。,YES
+07_Day6_Experiment.json,[2].choices[1].feedback[1],text,Because I'm keeping my project on.,因为我要继续我的项目。,YES
+07_Day6_Experiment.json,[2].choices[1].feedback[2],text,You could land in trouble.,你可能会惹上麻烦。,YES
+07_Day6_Experiment.json,[2].choices[1].feedback[3],text,Your bluff does not work on me.,你的虚张声势对我不起作用。,YES
+07_Day6_Experiment.json,[3].texts[0],text,Here are the results.,这是结果。,YES
+07_Day6_Experiment.json,[3].texts[1],text,It's really exciting.,这真的很令人兴奋。,YES
+07_Day6_Experiment.json,[3].texts[2],text,The odds of seeing a video that shows sad content over the odds of seeing any video from our test accounts is 3.2!,看到展示悲伤内容的视频的几率与看到我们测试账户的任何视频的几率之比是3.2！,YES
+07_Day6_Experiment.json,[3].texts[3],text,Could you repeat in plain English please?,你能用简单的英语重复一遍吗？,YES
+07_Day6_Experiment.json,[3].texts[4],text,"Based on our data, TikTube does prioritize sad content, a lot.",根据我们的数据，TikTube确实优先考虑悲伤内容，非常优先。,YES
+07_Day6_Experiment.json,[3].texts[5],text,"Of course, we did it with bots, and the behavior of real users could be different.",当然，我们是用机器人做的，真实用户的行为可能不同。,YES
+07_Day6_Experiment.json,[3].texts[6],text,It's still solid evidence that something fishy is going on.,这仍然是有可疑事情发生的确凿证据。,YES
+07_Day6_Experiment.json,[3].texts[7],text,So.,那么。,YES
+07_Day6_Experiment.json,[3].texts[8],text,How's that audit going?,那个审计进行得怎么样？,YES
+07_Day6_Experiment.json,[3].texts[9],text,The story will soon be ready.,报道很快就会准备好了。,YES
+07_Day6_Experiment.json,[3].texts[10],text,The headline should be <b>New evidence that TikTube prioritizes sad content</b>.,标题应该是<b>TikTube优先考虑悲伤内容的新证据</b>。,YES
+07_Day6_Experiment.json,[3].texts[11],text,You have the front page.,你上头版了。,YES
+07_Day6_Experiment.json,[3].texts[12],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+07_Day6_Experiment.json,[3].texts[13],text,"Very nice piece, well done.",非常好的文章，干得好。,YES
+07_Day6_Experiment.json,[3].texts[14],text,Interesting findings.,有趣的发现。,YES
+07_Day6_Experiment.json,[3].texts[15],text,I'll cite you in my next paper.,我会在我的下一篇论文中引用你。,YES
+07_Day6_Experiment.json,[3].texts[16],text,I just read your story.,我刚读了你的报道。,YES
+07_Day6_Experiment.json,[3].texts[17],text,Would you be interested in giving a workshop at ECAT?,你有兴趣在ECAT举办一个研讨会吗？,YES
+07_Day6_Experiment.json,[3].texts[18],text,We strongly dispute your findings.,我们强烈质疑你的发现。,YES
+07_Day6_Experiment.json,[3].choices[0],text,Game over,游戏结束,YES
+07_Day6_Experiment.json,[4].texts[0],text,Why are you staring at your screen like that?,你为什么那样盯着你的屏幕？,YES
+07_Day6_Experiment.json,[4].texts[1],text,I'm waiting for an email from TikTube.,我在等TikTube的邮件。,YES
+07_Day6_Experiment.json,[4].texts[2],text,They promised they'd help me if I stopped my audit.,他们承诺如果我停止审计，他们会帮助我。,YES
+07_Day6_Experiment.json,[4].texts[3],text,You trusted them?,你信任他们？,YES
+07_Day6_Experiment.json,[4].texts[4],text,Seriously?,真的吗？,YES
+07_Day6_Experiment.json,[4].texts[5],text,Did I make a mistake?,我犯了一个错误吗？,YES
+07_Day6_Experiment.json,[4].texts[6],text,So.,那么。,YES
+07_Day6_Experiment.json,[4].texts[7],text,How's that audit going?,那个审计进行得怎么样？,YES
+07_Day6_Experiment.json,[4].texts[8],text,Well...,嗯...,YES
+07_Day6_Experiment.json,[4].texts[9],text,Can I start over?,我可以重新开始吗？,YES
+07_Day6_Experiment.json,[4].texts[10],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+07_Day6_Experiment.json,[4].texts[11],text,Not a preschool.,不是幼儿园。,YES
+07_Day6_Experiment.json,[4].texts[12],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+07_Day6_Experiment.json,[4].texts[13],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+07_Day6_Experiment.json,[4].choices[0],text,Game over,游戏结束,YES
+98_endings.json,endings[0],text,"<h2>You lost!</h2>Cracking TikTube's algorithm is impossible, but journalists can investigate much more thoroughly than you did this time. Try again!",<h2>你输了！</h2>破解TikTube的算法是不可能的，但记者可以比你这次更彻底地调查。再试一次！,YES
+98_endings.json,endings[1],text,"<h2>Congratulations</h2>You did not crack TikTube's algorithm, but now you know that it makes no sense to talk of <i>cracking</i> an algorithm.<br/><br/>You did, however, bring new facts to the public, which will help users and decision-makers better understand how large platforms work.",<h2>恭喜</h2>你没有破解TikTube的算法，但现在你知道谈论<i>破解</i>算法是没有意义的。<br/><br/>然而，你向公众提供了新的事实，这将帮助用户和决策者更好地理解大型平台的运作方式。,YES
+99_explainers.json,explainers.ECAT,title,Subject: The European Center for Algorithmic Transparency,主题：欧洲算法透明度中心,YES
+99_explainers.json,explainers.ECAT,body,"<p>Hello colleague,</p><p>As I told you, here's a short helper about ECAT.</p><p>ECAT opened in April 2023 in Sevilla, Spain. It should grow to 30 people by 2024. They shall support European regulators in their investigations of automated systems.</p><p>AlgorithmWatch wrote an explainer about it: <a target='_blank' href='https://algorithmwatch.org/en/dsa-explained/'>https://algorithmwatch.org/en/dsa-explained</a>.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，同事，</p><p>如我所说，这里有关于ECAT的简短说明。</p><p>ECAT于2023年4月在西班牙塞维利亚成立。到2024年，它的团队应扩大到30人。他们将支持欧洲监管机构对自动化系统的调查。</p><p>AlgorithmWatch写了一篇关于它的解释文章：<a target='_blank' href='https://algorithmwatch.org/en/dsa-explained/'>https://algorithmwatch.org/en/dsa-explained</a>。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+99_explainers.json,explainers.revolvingDoor,title,Subject: Revolving doors,主题：旋转门,YES
+99_explainers.json,explainers.revolvingDoor,body,"<p>Hi there,</p><p>Large tech companies have a thing European journalists don't: money. They hired lots of former journalists to carry out their lobbying. They will sweet-talk you into believing everything they say.</p><p>Stay alert, and don't fall for their tricks. Every piece of information you get from them must be verified, or at least veryfiable. Pay attention when they use the conditional tense, or say that their algorithm <i>might</i>, or <i>may</i>, or <i>could</i> do a certain thing. We need certainty.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，</p><p>大型科技公司拥有欧洲记者所没有的东西：金钱。他们雇佣了许多前记者来进行游说活动。他们会甜言蜜语地让你相信他们所说的一切。</p><p>保持警惕，不要落入他们的圈套。你从他们那里获得的每一条信息都必须经过验证，或者至少是可验证的。注意他们使用条件时态的情况，或者当他们说他们的算法<i>可能</i>、<i>也许</i>或<i>能够</i>做某件事时。我们需要确定性。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+99_explainers.json,explainers.AlgorithmicImaginaries,title,Subject: Algorithmic imaginaries,主题：算法想象,YES
+99_explainers.json,explainers.AlgorithmicImaginaries,body,"<p>Hi colleague,</p><p>People who use or are subjected to automated systems don't have access to the black boxes anymore than you do. But they have plenty of experience.</p><p>Sometimes, they do manage to pull out actions based on it, like when TikTokers managed to <a href='https://archive.is/SsGxu' target='_blank'>sink a far-right event in 2020</a> by fake-registering then not showing up.</p><p>But most of the time, this hands-on knowledge is fleeting. One YouTuber thought he'd cracked the TikTok algorithm, for instance, only to later realize that <a href='https://r.algorithmwatch.org/nl3/12S3npamH6ovXuqgdZQczg' target='_blank'>he had not</a>.</p><p>This is what academics call <b>algorithmic imaginaries</b>: What people think about an automated system. Even if the beliefs of users are not based in fact, these beliefs exist and must be taken into account in your reporting.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，同事，</p><p>使用或受自动化系统影响的人们并不比你更能接触到黑盒。但他们有丰富的经验。</p><p>有时，他们凭借这种经验取得了重大成就，比如2020年TikTok用户通过虚假注册然后不出现的方式<a href='https://archive.is/SsGxu' target='_blank'>搞砸了一个极右翼活动</a>。</p><p>但大多数时候，这种实践知识是短暂的。例如，一位YouTuber认为他已经破解了TikTok的算法，后来才意识到<a href='https://r.algorithmwatch.org/nl3/12S3npamH6ovXuqgdZQczg' target='_blank'>他并没有成功</a>。</p><p>这就是学者们所说的<b>算法想象</b>：人们对自动化系统的看法。即使用户的信念不是基于事实，这些信念仍然存在，并且必须在你的报道中得到考虑。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+99_explainers.json,explainers.Sources,title,Subject: Double-check your sources,主题：核实你的消息来源,YES
+99_explainers.json,explainers.Sources,body,"<p>Hi colleague,</p><p>In this trade, you cannot blindly trust people.</p><p> Whenever a person shares a fact with you, you need to double-check it, by asking someone or finding a document that confirms the initial statement.</p><p>The risk of being lied to is not hypothetical. In October 2022, <i>The Wire</i> published an explosive revelation about Meta... based on fake screenshots. <a href='https://www.theverge.com/2022/10/26/23425377/the-wire-subject-deception-member-team-meta-india' target='_blank'>They had to retract the story</a>.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，同事，</p><p>在这个行业，你不能盲目相信人。</p><p>每当有人与你分享事实时，你需要通过询问他人或找到确认初始陈述的文档来双重检查。</p><p>被欺骗的风险是真实存在的。2022年10月，<i>The Wire</i>发表了一篇关于Meta的爆炸性揭露...基于虚假截图。<a href='https://www.theverge.com/2022/10/26/23425377/the-wire-subject-deception-member-team-meta-india' target='_blank'>他们不得不撤回这个故事</a>。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+99_explainers.json,explainers.AlgorithmicAudits,title,Subject: Auditing an automated system,主题：审计自动化系统,YES
+99_explainers.json,explainers.AlgorithmicAudits,body,"<p>Dear journalist,</p><p>I enjoyed talking to you earlier.</p><p>Auding an automated system is actually much more than running computer code. You need to understand how the system works in relation with the people who operate it, and the people who use it.</p><p>Academics call these kinds of investigation 'mixed-methods', which are a combination of qualitative and quantitative techniques.</p><p>AlgorithmWatch wrote a good piece on the topic: <a href='https://algorithmwatch.org/en/researchers-audit-recommender-systems/' target='_blank'>How researchers are upping their game to audit recommender systems</a>.</p><p>Good luck with your investigation,</p><p>Dr. Brandt</p>",<p>亲爱的记者，</p><p>我很高兴之前与你交谈。</p><p>审计自动化系统实际上不仅仅是运行计算机代码。你需要了解系统如何与操作它的人和使用它的人相关联。</p><p>学者们称这种调查为'混合方法'，它结合了定性和定量技术。</p><p>AlgorithmWatch写了一篇关于这个主题的好文章：<a href='https://algorithmwatch.org/en/researchers-audit-recommender-systems/' target='_blank'>研究人员如何改进他们的推荐系统审计方法</a>。</p><p>祝你调查顺利，</p><p>布兰特博士</p>,YES
+game.json,vars.sources_contacted,label,Sources contacted,已联系的消息源,YES
+game.json,vars.time_left,label,Time left,剩余时间,YES
+game.json,characters.editor,name,Jeannette Wehunt,珍妮特·韦亨特,YES
+game.json,characters.editor,title,Editor-in-chief,主编,YES
+game.json,characters.colleague,name,Lisbet Swango,莉斯贝特·斯旺戈,YES
+game.json,characters.colleague,title,Senior reporter,资深记者,YES
+game.json,characters.ECATspox,name,Émeline Bonfils,埃梅琳·邦菲尔斯,YES
+game.json,characters.ECATspox,title,ECAT spokesperson,ECAT发言人,YES
+game.json,characters.tt-spox,name,Otmar Kadlec,奥马尔·卡德莱克,YES
+game.json,characters.tt-spox,title,TikTube press officer,TikTube新闻官,YES
+game.json,characters.nephew,name,Noah,诺亚,YES
+game.json,characters.nephew,title,Your nephew,你的侄子,YES
+game.json,characters.teen1,name,Jean,让,YES
+game.json,characters.teen1,title,Student at T.G. high school,T.G.高中学生,YES
+game.json,characters.teen2,name,Camille,卡米尔,YES
+game.json,characters.teen2,title,Student at T.G. high school,T.G.高中学生,YES
+game.json,characters.teen3,name,Mo,莫,YES
+game.json,characters.teen3,title,Student at T.G. high school,T.G.高中学生,YES
+game.json,characters.leaker,name,Jane Doe,简·多伊,YES
+game.json,characters.leaker,title,Former TikTube employee,前TikTube员工,YES
+game.json,characters.leaker-colleague,name,Dany Mohren,丹尼·莫伦,YES
+game.json,characters.leaker-colleague,title,TikTube employee,TikTube员工,YES
+game.json,characters.manchego,name,Alois Manchego,阿洛伊斯·曼切戈,YES
+game.json,characters.manchego,title,"Professor, head of the AI accountability lab",教授，AI问责实验室主任,YES
+game.json,characters.brandt,name,Hiltrud Brandt,希尔特鲁德·勃兰特,YES
+game.json,characters.brandt,title,Anthropologist,人类学家,YES
+game.json,characters.dev,name,Ant1G4F4m,Ant1G4F4m,YES
+game.json,characters.dev,title,Computer developer,计算机开发者,YES
+game.json,characters.you,name,You,你,YES
+game.json,characters.you,title,Reporter,记者,YES
+game.json,years.10,title,An assignment,一项任务,YES
+game.json,years.11,title,Day 1: ECAT,第1天：ECAT,YES
+game.json,years.12,title,"Day 2, 9am",第2天，上午9点,YES
+game.json,years.13,title,Day 2: TikTube,第2天：TikTube,YES
+game.json,years.14,title,"Day 2, 4pm",第2天，下午4点,YES
+game.json,years.15,title,"Day 3, 9am",第3天，上午9点,YES
+game.json,years.16,title,Day 3: Asking users,第3天：询问用户,YES
+game.json,years.17,title,"Day 3, 4pm",第3天，下午4点,YES
+game.json,years.18,title,Day 4: A surprise,第4天：一个惊喜,YES
+game.json,years.19,title,"Day 5, 9am",第5天，上午9点,YES
+game.json,years.20,title,Day 5: On campus,第5天：在校园,YES
+game.json,years.21,title,"Day 5, 4pm",第5天，下午4点,YES
+game.json,years.22,title,"Day 6, 9am",第6天，上午9点,YES
+game.json,years.23,title,Day 6: The experiment,第6天：实验,YES
+game.json,years.24,title,Day 9: Problems,第9天：问题,YES
+game.json,years.25,title,Day 12,第12天,YES
+game.json,steps[0].texts[0],text,"Hi there, welcome to the newsroom!",你好，欢迎来到新闻编辑部！,YES
+game.json,steps[0].texts[1],text,I hear you're the new algorithmic accountability reporter.,我听说你是新来的算法问责记者。,YES
+game.json,steps[0].texts[2],text,Whatever that means.,不管那是什么意思。,YES
+game.json,steps[0].texts[3],text,I've got a tip for you.,我有个线索给你。,YES
+game.json,steps[0].texts[4],text,Ever heard of TikTube?,你听说过TikTube吗？,YES
+game.json,steps[0].choices[0],text,Of course.,当然。,YES
+game.json,steps[0].choices[0].feedback[0],text,"Of course, it's the social app all teenagers are on.",当然，那是所有青少年都在用的社交应用。,YES
+game.json,steps[0].choices[0].feedback[1],text,You're not as clueless as I thought.,你不像我想象的那么无知。,YES
+game.json,steps[0].choices[1],text,What's that?,那是什么？,YES
+game.json,steps[0].choices[1].feedback[0],text,I'm afraid I haven't.,恐怕我没有听说过。,YES
+game.json,steps[0].choices[1].feedback[1],text,TikTube is the social media platform all teenagers are on.,TikTube是所有青少年都在用的社交媒体平台。,YES
+game.json,steps[0].choices[1].feedback[2],text,Everyone in this newsroom knows that.,这个编辑部里的每个人都知道这一点。,YES
+game.json,steps[1].texts[0],text,I've heard that TikTube's algorithm is making teenagers sad.,我听说TikTube的算法让青少年感到悲伤。,YES
+game.json,steps[1].texts[1],text,Find out if that's true.,查明这是否属实。,YES
+game.json,steps[1].choices[0],text,"Sure, boss.",好的，老板。,YES
+game.json,steps[1].choices[0].feedback[0],text,"Thank you, I'll do my best.",谢谢，我会尽力而为。,YES
+game.json,steps[1].choices[0].feedback[1],text,You have 2 days.,你有两天时间。,YES
+game.json,steps[1].choices[0].feedback[2],text,"Because you're new, I'm pairing you with our senior reporter on Artificial Intelligence.",因为你是新人，我会让你和我们的人工智能资深记者搭档。,YES
+game.json,steps[2].helper[0],text,[ECAT|ECAT].,[ECAT|ECAT].,YES
+game.json,steps[2].texts[0],text,Hello colleague.,你好，同事。,YES
+game.json,steps[2].texts[1],text,"The editor-in-chief is tough, but she's fair...",主编很严厉，但她很公平...,YES
+game.json,steps[2].texts[2],text,"To people who give her good stories, at least.",至少对那些给她好故事的人是这样。,YES
+game.json,steps[2].texts[3],text,You should start by asking the European Center for Algorithmic Transparency.,你应该先咨询欧洲算法透明度中心。,YES
+game.json,steps[2].texts[4],text,The European center for what?,欧洲什么中心？,YES
+game.json,steps[2].texts[5],text,"Wait, let me write you an e-mail.",等等，让我给你写封邮件。,YES
+game.json,steps[2].texts[6],text,That's nice of you.,你真好。,YES
+game.json,steps[2].texts[7],text,It'll be faster for me.,这样对我来说更快。,YES
+game.json,steps[2].texts[8],text,You might want to [check your inbox|ECAT] before you call.,你在打电话前可能想先[查看收件箱|ECAT]。,YES
+game.json,steps[2].choices[0],text,Thanks,谢谢,YES
+game.json,steps[2].choices[0].feedback[0],text,"Thanks, I'll read it attentively.",谢谢，我会仔细阅读的。,YES
+game.json,steps[2].choices[0].feedback[1],text,"In the meantime, I'll tell some people about your investigation.",同时，我会告诉一些人关于你的调查。,YES
+game.json,steps[2].choices[0].feedback[2],text,Maybe someone will come forward with information.,也许有人会站出来提供信息。,YES
+game.json,steps[3].texts[0],text,"Hello, what can I do for you?",你好，我能为您做什么？,YES
+game.json,steps[3].choices[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+game.json,steps[3].choices[0].feedback[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+game.json,steps[3].choices[1],text,Does TikTube's algorithm make teenagers sad?,TikTube的算法会让青少年感到悲伤吗？,YES
+game.json,steps[3].choices[1].feedback[0],text,Does TikTube's algorithm make teenagers sad?,TikTube的算法会让青少年感到悲伤吗？,YES
+game.json,steps[4].texts[0],text,"According to the Digital Services Act, ECAT is committed to shedding light on algorithms that impact European citizens.",根据《数字服务法案》，ECAT致力于揭示影响欧洲公民的算法。,YES
+game.json,steps[4].texts[1],text,We are building a team of many specialists for this task.,我们正在为此任务组建一个由多位专家组成的团队。,YES
+game.json,steps[4].texts[2],text,But I can't comment on specific cases.,但我不能对具体案例发表评论。,YES
+game.json,steps[4].texts[3],text,"However, you can ask TikTube for data access.",不过，您可以向TikTube申请数据访问权限。,YES
+game.json,steps[4].choices[0],text,You didn't answer my question.,您没有回答我的问题。,YES
+game.json,steps[4].choices[0].feedback[0],text,You didn't answer my question.,您没有回答我的问题。,YES
+game.json,steps[4].choices[0].feedback[1],text,"According to the Regulation 1049/2001, you can make a request for more information.",根据1049/2001号条例，您可以请求更多信息。,YES
+game.json,steps[4].choices[0].feedback[2],text,Thanks for contacting ECAT.,感谢您联系ECAT。,YES
+game.json,steps[4].choices[0].feedback[3],text,We wish you good luck in your reporting.,我们祝您在报道中好运。,YES
+game.json,steps[4].choices[1],text,How can I ask for access?,我如何申请访问权限？,YES
+game.json,steps[4].choices[1].feedback[0],text,How can I ask for access?,我如何申请访问权限？,YES
+game.json,steps[4].choices[1].feedback[1],text,"According to the Digital Services Act, you simply need to team up with a researcher at a university.",根据《数字服务法案》，您只需与大学的研究人员合作即可。,YES
+game.json,steps[4].choices[1].feedback[2],text,Then make a request to your national Digital Services Coordinator.,然后向您国家的数字服务协调员提出请求。,YES
+game.json,steps[4].choices[1].feedback[3],text,"They will forward it to the Irish Digital Services Coordinator, because TikTube is based in Ireland.",他们会将其转发给爱尔兰数字服务协调员，因为TikTube的总部在爱尔兰。,YES
+game.json,steps[4].choices[1].feedback[4],text,"If the Irish agree, you'll be able to request the data from TikTube.",如果爱尔兰方面同意，您将能够向TikTube请求数据。,YES
+game.json,steps[4].choices[1].feedback[5],text,Thanks for contacting ECAT.,感谢您联系ECAT。,YES
+game.json,steps[4].choices[1].feedback[6],text,We wish you good luck in your reporting.,我们祝您在报道中好运。,YES
+game.json,steps[5].texts[0],text,How did it go at ECAT?,你在ECAT的情况怎么样？,YES
+game.json,steps[5].choices[0],text,They have no clue.,他们一无所知。,YES
+game.json,steps[5].choices[0].feedback[0],text,ECAT has no clue about TikTube.,ECAT对TikTube一无所知。,YES
+game.json,steps[5].choices[0].feedback[1],text,"Well, at least you tried.",好吧，至少你尝试了。,YES
+game.json,steps[5].choices[1],text,I couldn't get their spokesperson to talk.,我无法让他们的发言人说话。,YES
+game.json,steps[5].choices[1].feedback[0],text,"I asked questions, but got nothing.",我问了问题，但什么也没得到。,YES
+game.json,steps[5].choices[1].feedback[1],text,Stonewalling is the actual job of many spokespersons.,回避问题是许多发言人的实际工作。,YES
+game.json,steps[5].choices[1].feedback[2],text,Don't let them wear you down.,不要让他们让你气馁。,YES
+game.json,steps[6].texts[0],text,How did it go at ECAT?,你在ECAT的情况怎么样？,YES
+game.json,steps[6].choices[0],text,They have no clue.,他们一无所知。,YES
+game.json,steps[6].choices[0].feedback[0],text,I'm afraid ECAT has no clue about TikTube.,恐怕ECAT对TikTube一无所知。,YES
+game.json,steps[6].choices[0].feedback[1],text,"Well, at least you tried.",好吧，至少你尝试了。,YES
+game.json,steps[6].choices[1],text,We should do a request for data access.,我们应该申请数据访问权限。,YES
+game.json,steps[6].choices[1].feedback[0],text,We should try to make a request for data access.,我们应该尝试申请数据访问权限。,YES
+game.json,steps[6].choices[1].feedback[1],text,That mechanism will only start in mid-2024.,那个机制要到2024年中期才会启动。,YES
+game.json,steps[6].choices[1].feedback[2],text,And I highly doubt the boss will wait that long.,而且我非常怀疑老板会等那么久。,YES
+game.json,steps[6].choices[1].feedback[3],text,"What can I do, then?",那我该怎么办？,YES
+game.json,steps[7].helper[0],text,[revolvingDoor|revolvingDoor].,[revolvingDoor|revolvingDoor].,YES
+game.json,steps[7].texts[0],text,You should try to contact TikTube directly.,你应该直接联系TikTube。,YES
+game.json,steps[7].texts[1],text,Be careful about their press officer.,小心他们的新闻官。,YES
+game.json,steps[7].texts[2],text,"He's a former journalist, I know him well.",他是前记者，我很了解他。,YES
+game.json,steps[7].texts[3],text,"Compared to him, Émeline Bonfils at ECAT gives scoops.",与他相比，ECAT的埃梅琳·邦菲尔斯会提供独家新闻。,YES
+game.json,steps[7].texts[4],text,"I sent you an email with some tips, [check your inbox|revolvingDoor].",我给你发了一封带有一些提示的邮件，[查看你的收件箱|revolvingDoor]。,YES
+game.json,steps[7].choices[0],text,Thanks,谢谢,YES
+game.json,steps[7].choices[0].feedback[0],text,"Thanks, your help is precious.",谢谢，你的帮助很宝贵。,YES
+game.json,steps[8].texts[0],text,Hi there! 👋🏼,你好！👋🏼,YES
+game.json,steps[8].texts[1],text,I'm Otmar.,我是奥马尔。,YES
+game.json,steps[8].texts[2],text,Call me Oti.,叫我奥蒂。,YES
+game.json,steps[8].texts[3],text,I'm a good friend of your colleague Lisbet's!,我是你同事莉斯贝特的好朋友！,YES
+game.json,steps[8].texts[4],text,We used to work together.,我们曾经一起工作。,YES
+game.json,steps[8].choices[0],text,I'm trying to figure out how TikTube's algorithm works.,我正在试图弄清楚TikTube的算法是如何工作的。,YES
+game.json,steps[8].choices[0].feedback[0],text,I'm trying to figure out how TikTube's algorithm works.,我正在试图弄清楚TikTube的算法是如何工作的。,YES
+game.json,steps[8].choices[0].feedback[1],text,Can you help me?,你能帮我吗？,YES
+game.json,steps[8].choices[0].feedback[2],text,Of course!,当然！,YES
+game.json,steps[8].choices[0].feedback[3],text,Our feed is personalized for each user.,我们的信息流是为每个用户个性化的。,YES
+game.json,steps[8].choices[0].feedback[4],text,The recommendations depend on a number of factors.,推荐取决于多个因素。,YES
+game.json,steps[8].choices[0].feedback[5],text,"For instance, the content the user liked or commented on.",例如，用户喜欢或评论过的内容。,YES
+game.json,steps[8].choices[0].feedback[6],text,"Or language preference, country setting, and device type.",或者语言偏好、国家设置和设备类型。,YES
+game.json,steps[8].choices[1],text,Does TikTube impact the mental health of its users?,TikTube会影响其用户的心理健康吗？,YES
+game.json,steps[8].choices[1].feedback[0],text,Some people say TikTube is making teenagers sad.,有人说TikTube让青少年感到悲伤。,YES
+game.json,steps[8].choices[1].feedback[1],text,Does TikTube impact the mental health of its users?,TikTube会影响其用户的心理健康吗？,YES
+game.json,steps[8].choices[1].feedback[2],text,TikTube lets users create authentic content and entertain audiences far and wide.,TikTube让用户创建真实的内容并娱乐广泛的受众。,YES
+game.json,steps[8].choices[1].feedback[3],text,"When we come across content that may not be appropriate for the general public, we do our best to remove it from our recommendation system.",当我们遇到可能不适合公众的内容时，我们会尽力将其从我们的推荐系统中移除。,YES
+game.json,steps[9].choices[0],text,Thanks!,谢谢！,YES
+game.json,steps[9].choices[0].feedback[0],text,"Thanks Oti, that's helpful!",谢谢奥蒂，这很有帮助！,YES
+game.json,steps[9].choices[0].feedback[1],text,Anytime ☺️,随时可以 ☺️,YES
+game.json,steps[9].choices[0].feedback[2],text,And say hi to Lisbet for me!,代我向莉斯贝特问好！,YES
+game.json,steps[9].choices[1],text,Can you be more precise?,你能更精确一点吗？,YES
+game.json,steps[9].choices[1].feedback[0],text,Can you be more precise?,你能更精确一点吗？,YES
+game.json,steps[9].choices[1].feedback[1],text,"For instance, are recommendations <i>entirely</i> personalized?",例如，推荐是<i>完全</i>个性化的吗？,YES
+game.json,steps[9].choices[1].feedback[2],text,Or does the algorithm also use general parameters that apply to <i>everyone</i>?,或者算法是否也使用适用于<i>所有人</i>的通用参数？,YES
+game.json,steps[9].choices[1].feedback[3],text,TikTube’s recommendation system drops in diverse types of content along with those we already know you love.,TikTube的推荐系统会在你已经喜欢的内容中加入各种类型的内容。,YES
+game.json,steps[9].choices[1].feedback[4],text,That way you can enjoy your favorite videos and explore new topics.,这样你可以欣赏你喜欢的视频并探索新主题。,YES
+game.json,steps[9].choices[1].feedback[5],text,"Could this feature push too much depressing content, and make users sad?",这个功能会不会推送太多令人沮丧的内容，让用户感到悲伤？,YES
+game.json,steps[9].choices[1].feedback[6],text,"If a user sees something that's not to their liking, they can click on 'not interested' to indicate that it does not suit their taste or interest.",如果用户看到不喜欢的内容，他们可以点击'不感兴趣'来表明它不符合他们的口味或兴趣。,YES
+game.json,steps[9].choices[1].feedback[7],text,Thanks for your call ☺️,谢谢你的来电 ☺️,YES
+game.json,steps[9].choices[1].feedback[8],text,And say hi to Lisbet for me!,代我向莉斯贝特问好！,YES
+game.json,steps[10].choices[0],text,You haven't answered my question.,你没有回答我的问题。,YES
+game.json,steps[10].choices[0].feedback[0],text,You haven't answered my question.,你没有回答我的问题。,YES
+game.json,steps[10].choices[0].feedback[1],text,I'll be happy to answer any additional request you send me ☺️,我很乐意回答您发送给我的任何其他请求 ☺️,YES
+game.json,steps[10].choices[0].feedback[2],text,You have my number!,你有我的电话号码！,YES
+game.json,steps[10].choices[1],text,Have you conducted an audit of your algorithm?,你们对算法进行过审计吗？,YES
+game.json,steps[10].choices[1].feedback[0],text,Has TikTube conducted an audit of its algorithm?,TikTube对其算法进行过审计吗？,YES
+game.json,steps[10].choices[1].feedback[1],text,We collaborate regularly with researchers.,我们定期与研究人员合作。,YES
+game.json,steps[10].choices[1].feedback[2],text,Professor <b>Alois Manchego</b> will soon release a study which you will find interesting.,<b>Alois Manchego</b>教授即将发布一项你会感兴趣的研究。,YES
+game.json,steps[10].choices[1].feedback[3],text,Thanks for your interest ☺️,感谢您的关注 ☺️,YES
+game.json,steps[10].choices[1].feedback[4],text,And say hi to Lisbet for me!,代我向莉斯贝特问好！,YES
+game.json,steps[11].texts[0],text,"So, what have you got for me?",那么，你有什么给我的？,YES
+game.json,steps[11].texts[1],text,Are you ready to publish?,你准备好发表了吗？,YES
+game.json,steps[11].choices[0],text,I need more time.,我需要更多时间。,YES
+game.json,steps[11].choices[0].feedback[0],text,Not yet. I need more time.,还没有。我需要更多时间。,YES
+game.json,steps[11].choices[0].feedback[1],text,I'll give you one more day.,我再给你一天时间。,YES
+game.json,steps[11].choices[0].feedback[2],text,Now go get to work.,现在去工作吧。,YES
+game.json,steps[11].choices[1],text,Yes. The headline: « Details of TikTube's algorithm REVEALED »,是的。标题：« TikTube算法的详细信息揭晓 »,YES
+game.json,steps[11].choices[1].feedback[0],text,Yes.,是的。,YES
+game.json,steps[11].choices[1].feedback[1],text,I think the headline should be <b>Details of TikTube's algorithm REVEALED</b>.,我认为标题应该是<b>TikTube算法的详细信息揭晓</b>。,YES
+game.json,steps[11].choices[1].feedback[2],text,What's your source for the revelations?,你的爆料来源是什么？,YES
+game.json,steps[11].choices[1].feedback[3],text,"Oti... I mean Otmar Kadlec, TikTube's spokesperson.",奥蒂...我是说奥马尔·卡德莱克，TikTube的发言人。,YES
+game.json,steps[11].choices[1].feedback[4],text,Did you double-check what he said?,你核实过他说的话吗？,YES
+game.json,steps[11].choices[1].feedback[5],text,I'm afraid I haven't.,恐怕我没有。,YES
+game.json,steps[11].choices[1].feedback[6],text,🙄,🙄,YES
+game.json,steps[11].choices[1].feedback[7],text,"I give you one more day, now go back to work!",我再给你一天时间，现在回去工作！,YES
+game.json,steps[12].choices[0],text,Thank you boss.,谢谢老板。,YES
+game.json,steps[12].choices[0].feedback[0],text,"Thank you, boss.",谢谢老板。,YES
+game.json,steps[13].helper[0],text,[AlgorithmicImaginaries|AlgorithmicImaginaries].,[算法想象|AlgorithmicImaginaries]。,YES
+game.json,steps[13].texts[0],text,"Tell me, Lisbet, how do I check what Oti told me?",告诉我，莉丝贝特，我该如何验证奥蒂告诉我的事情？,YES
+game.json,steps[13].texts[1],text,You should ask people who use TikTube.,你应该去问问使用TikTube的人。,YES
+game.json,steps[13].texts[2],text,What do they know about the algorithm?,他们对算法了解多少？,YES
+game.json,steps[13].texts[3],text,"Nothing, and many things.",一无所知，却又知之甚多。,YES
+game.json,steps[13].texts[4],text,Can you be more precise?,你能说得更具体些吗？,YES
+game.json,steps[13].texts[5],text,"I wrote something about it a while ago, I'll send it to you over e-mail.",我之前写过一些关于这个的内容，我会通过邮件发给你。,YES
+game.json,steps[13].texts[6],text,Make sure to check [your inbox|AlgorithmicImaginaries].,记得查看[你的收件箱|AlgorithmicImaginaries]。,YES
+game.json,steps[13].texts[7],text,Do you know any teenagers?,你认识青少年吗？,YES
+game.json,steps[13].choices[0],text,My nephew.,我的侄子。,YES
+game.json,steps[13].choices[0].feedback[0],text,"Yes, I'll ask my nephew.",是的，我会去问我的侄子。,YES
+game.json,steps[13].choices[1],text,No.,不认识。,YES
+game.json,steps[13].choices[1].feedback[0],text,No.,不认识。,YES
+game.json,steps[13].choices[1].feedback[1],text,Then just go to a high school and ask around.,那你就去高中转转，到处问问。,YES
+game.json,steps[14].texts[0],text,What do you want?,你想干嘛？,YES
+game.json,steps[14].texts[1],text,Do you use TikTube?,你用TikTube吗？,YES
+game.json,steps[14].texts[2],text,Is water wet?,这不是废话吗？,YES
+game.json,steps[14].texts[3],text,I'll take that as a yes.,我就当你是说用了。,YES
+game.json,steps[14].texts[4],text,Does TikTube make you sad? People say it does.,TikTube会让你感到难过吗？人们都说会。,YES
+game.json,steps[14].texts[5],text,"Who says that? TikTube is just an app, it's funny.",谁这么说？TikTube就是个应用而已，很好玩的。,YES
+game.json,steps[14].texts[6],text,It's not making anyone sad.,它又不会让任何人难过。,YES
+game.json,steps[14].choices[0],text,It never shows you depressing videos?,它从来不给你推荐让人难过的视频吗？,YES
+game.json,steps[14].choices[0].feedback[0],text,It never shows you depressing videos?,它从来不给你推荐让人难过的视频吗？,YES
+game.json,steps[14].choices[0].feedback[1],text,Videos that you might not want to watch?,那些你可能不想看的视频？,YES
+game.json,steps[14].choices[0].feedback[2],text,Sometimes.,有时候会。,YES
+game.json,steps[14].choices[0].feedback[3],text,I just swipe them away.,我就直接划走。,YES
+game.json,steps[14].choices[1],text,Has TikTube ever surprised you?,TikTube有过让你意外的情况吗？,YES
+game.json,steps[14].choices[1].feedback[0],text,Does TikTube's algorithm ever surprise you?,TikTube的算法有过让你意外的情况吗？,YES
+game.json,steps[14].choices[1].feedback[1],text,What would be the point if it did not?,如果没有，那还有什么意思？,YES
+game.json,steps[14].choices[1].feedback[2],text,I thought journalists asked better questions.,我还以为记者会问更好的问题呢。,YES
+game.json,steps[15].choices[0],text,Thanks,谢谢,YES
+game.json,steps[15].choices[0].feedback[0],text,Well... thanks anyway.,嗯...不管怎样，谢谢你。,YES
+game.json,steps[15].choices[0].feedback[1],text,"I'll leave you alone now, you seem busy.",我现在不打扰你了，你看起来很忙。,YES
+game.json,steps[16].texts[0],text,Who's this?,这是谁？,YES
+game.json,steps[16].texts[1],text,Creeeepy...,好诡异...,YES
+game.json,steps[16].texts[2],text,What do you want?,你想干嘛？,YES
+game.json,steps[16].choices[0],text,Do you use TikTube?,你们用TikTube吗？,YES
+game.json,steps[16].choices[0].feedback[0],text,Does any of you use TikTube?,你们有人用TikTube吗？,YES
+game.json,steps[16].choices[0].feedback[1],text,Does fire burn?,这不是废话吗？,YES
+game.json,steps[16].choices[0].feedback[2],text,Is the sky blue?,这问题问得真傻。,YES
+game.json,steps[16].choices[0].feedback[3],text,"Ciao, bye.",再见，拜拜。,YES
+game.json,steps[16].choices[1],text,I'm a journalist researching TikTube.,我是一名记者，正在研究TikTube。,YES
+game.json,steps[16].choices[1].feedback[0],text,I'm a journalist researching TikTube.,我是一名记者，正在研究TikTube。,YES
+game.json,steps[16].choices[1].feedback[1],text,I'm trying to understand how the algorithm works.,我想了解算法是如何工作的。,YES
+game.json,steps[16].choices[1].feedback[2],text,What's your experience with it?,你们用它的体验如何？,YES
+game.json,steps[16].choices[1].feedback[3],text,TikTube is just a lot of fun.,TikTube就是很有趣而已。,YES
+game.json,steps[16].choices[1].feedback[4],text,Nothing more.,没别的了。,YES
+game.json,steps[16].choices[1].feedback[5],text,The algorithm is SO EASY to crack.,破解这个算法超级容易。,YES
+game.json,steps[16].choices[1].feedback[6],text,"Oh, really?",哦，真的吗？,YES
+game.json,steps[16].choices[1].feedback[7],text,I'm in this Telegram group.,我在一个Telegram群里。,YES
+game.json,steps[16].choices[1].feedback[8],text,We like each other's posts.,我们互相点赞彼此的帖子。,YES
+game.json,steps[16].choices[1].feedback[9],text,So the algorithm thinks we're viral and pushes our videos even more.,这样算法就会认为我们很火，然后更大力地推荐我们的视频。,YES
+game.json,steps[16].choices[1].feedback[10],text,🤓,🤓,YES
+game.json,steps[16].choices[1].feedback[11],text,Sometimes I feel the algorithm knows me too well.,有时候我觉得算法太了解我了。,YES
+game.json,steps[16].choices[1].feedback[12],text,It makes me uncomfortable.,这让我很不舒服。,YES
+game.json,steps[16].choices[1].feedback[13],text,Can you tell me more?,你能告诉我更多吗？,YES
+game.json,steps[16].choices[1].feedback[14],text,If you promise not to write my name.,如果你保证不写我的名字。,YES
+game.json,steps[16].choices[1].feedback[15],text,Sure.,当然。,YES
+game.json,steps[16].choices[1].feedback[16],text,I promise.,我保证。,YES
+game.json,steps[16].choices[1].feedback[17],text,It's like TikTube knows when I'm sad.,感觉TikTube知道我什么时候难过。,YES
+game.json,steps[16].choices[1].feedback[18],text,And then pushes videos that make me sadder.,然后它就给我推荐更让我难过的视频。,YES
+game.json,steps[16].choices[1].feedback[19],text,Even when I tell the app to stop.,就算我让应用停止推荐也没用。,YES
+game.json,steps[16].choices[1].feedback[20],text,It doesn't.,根本没用。,YES
+game.json,steps[17].texts[0],text,"So, what have you got for me?",那么，你有什么发现？,YES
+game.json,steps[17].choices[0],text,I need more time.,我需要更多时间。,YES
+game.json,steps[17].choices[0].feedback[0],text,"Not much, I need more time.",没什么发现，我需要更多时间。,YES
+game.json,steps[18].texts[0],text,"So, what have you got for me?",那么，你有什么发现？,YES
+game.json,steps[18].choices[0],text,I need more time.,我需要更多时间。,YES
+game.json,steps[18].choices[0].feedback[0],text,"Not much, I need more time.",没什么发现，我需要更多时间。,YES
+game.json,steps[18].choices[1],text,I'm ready to publish. The headline: « TikTube can harm teens »,我准备好发表了。标题：《TikTube可能伤害青少年》,YES
+game.json,steps[18].choices[1].feedback[0],text,I'm ready to publish.,我准备好发表了。,YES
+game.json,steps[18].choices[1].feedback[1],text,The headline: <b>TikTube can harm teens</b>.,标题：<b>TikTube可能伤害青少年</b>。,YES
+game.json,steps[18].choices[1].feedback[2],text,You have the front page.,你上了头版。,YES
+game.json,steps[18].choices[1].feedback[3],text," <video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-teens.mp4' type='video/mp4'>OK, published!</video> ", <video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-teens.mp4' type='video/mp4'>好的，发表了！</video> ,YES
+game.json,steps[18].choices[1].feedback[4],text,Just one source.,只有一个消息来源。,YES
+game.json,steps[18].choices[1].feedback[5],text,That's not very serious journalism.,这不是很严肃的新闻报道。,YES
+game.json,steps[18].choices[1].feedback[6],text,Your piece is ridiculous. 😑,你的文章太可笑了。😑,YES
+game.json,steps[18].choices[1].feedback[7],text,If that teen you mention contacted you on TikTube...,如果你提到的那个青少年是通过TikTube联系你的...,YES
+game.json,steps[18].choices[1].feedback[8],text,I'll find them. 😈,我会找到他们的。😈,YES
+game.json,steps[18].choices[2],text,I'm ready to publish. The headline: « Teens can crack TikTube's algorithm »,我准备好发表了。标题：《青少年可以破解TikTube的算法》,YES
+game.json,steps[18].choices[2].feedback[0],text,I'm ready to publish.,我准备好发表了。,YES
+game.json,steps[18].choices[2].feedback[1],text,The headline: <b>Teens can crack TikTube's algorithm</b>.,标题：<b>青少年可以破解TikTube的算法</b>。,YES
+game.json,steps[18].choices[2].feedback[2],text,You have the front page.,你上了头版。,YES
+game.json,steps[18].choices[2].feedback[3],text,"<video width='320' height='320' autoplay><source src='images/endings/teens-can-crack-tiktubes-algorithm.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/teens-can-crack-tiktubes-algorithm.mp4' type='video/mp4'>好的，发表了！</video> ,YES
+game.json,steps[18].choices[2].feedback[4],text,Just one source.,只有一个消息来源。,YES
+game.json,steps[18].choices[2].feedback[5],text,That's not very serious journalism.,这不是很严肃的新闻报道。,YES
+game.json,steps[18].choices[2].feedback[6],text,I like your piece a lot. 👏🏼,我很喜欢你的文章。👏🏼,YES
+game.json,steps[18].choices[2].feedback[7],text,It shows that our users are fully in control.,这表明我们的用户完全掌控着一切。,YES
+game.json,steps[19].texts[0],text,"So, what have you got for me?",那么，你有什么发现？,YES
+game.json,steps[19].choices[0],text,I need more time.,我需要更多时间。,YES
+game.json,steps[19].choices[0].feedback[0],text,"Not much, I need more time.",没什么发现，我需要更多时间。,YES
+game.json,steps[19].choices[1],text,I'm ready to publish. The headline: « Teenagers are happy with TikTube's algorithm »,我准备好发表了。标题：《青少年对TikTube的算法很满意》,YES
+game.json,steps[20].texts[0],text,And what will you do with that time?,那你这段时间打算做什么？,YES
+game.json,steps[20].choices[0],text,Read what academics wrote on the issue.,阅读学者们关于这个问题的文章。,YES
+game.json,steps[20].choices[0].feedback[0],text,I'll read up what academics published.,我会阅读学者们发表的内容。,YES
+game.json,steps[20].choices[0].feedback[1],text,You have two more days.,你还有两天时间。,YES
+game.json,steps[20].choices[0].feedback[2],text,Not more.,不会更多了。,YES
+game.json,steps[20].choices[1],text,Ask Oti at TikTube for more info.,向TikTube的奥蒂询问更多信息。,YES
+game.json,steps[20].choices[1].feedback[0],text,"I'll ask Otmar, I feel that we're becoming friends.",我会问奥马尔，我觉得我们正在成为朋友。,YES
+game.json,steps[20].choices[1].feedback[1],text,My dear.,亲爱的。,YES
+game.json,steps[20].choices[1].feedback[2],text,All press officers pretend to be your friend.,所有新闻官都假装是你的朋友。,YES
+game.json,steps[20].choices[1].feedback[3],text,They are the opposite.,他们恰恰相反。,YES
+game.json,steps[20].choices[1].feedback[4],text,I can't give you more time.,我不能给你更多时间了。,YES
+game.json,steps[20].choices[1].feedback[5],text,Just drop the story.,放弃这个报道吧。,YES
+game.json,steps[21].texts[0],text,I'm ready to publish.,我准备好发表了。,YES
+game.json,steps[21].texts[1],text,The headline: <b>Teenagers are happy with TikTube's algorithm</b>.,标题：<b>青少年对TikTube的算法很满意</b>。,YES
+game.json,steps[21].texts[2],text,You have the front page.,你上了头版。,YES
+game.json,steps[21].texts[3],text,"<video width='320' height='320' autoplay><source src='images/endings/teens-happy-with-tiktube.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/teens-happy-with-tiktube.mp4' type='video/mp4'>好的，发表了！</video> ,YES
+game.json,steps[21].texts[4],text,"Wow, that's some poorly researched journalism.",哇，这真是一篇研究不足的新闻报道。,YES
+game.json,steps[21].texts[5],text,You pretty much did PR work.,你几乎是在做公关工作。,YES
+game.json,steps[21].texts[6],text,"Brilliant, I love your piece! 👏🏼👏🏼👏🏼",太棒了，我喜欢你的文章！👏🏼👏🏼👏🏼,YES
+game.json,steps[21].texts[7],text,We need more journalists like you.,我们需要更多像你这样的记者。,YES
+game.json,steps[21].choices[0],text,Game over,游戏结束,YES
+game.json,steps[22].choices[0],text,Game over,游戏结束,YES
+game.json,steps[23].helper[0],text,[Sources|Sources].,[消息来源|Sources]。,YES
+game.json,steps[23].texts[0],text,Hi there.,你好。,YES
+game.json,steps[23].texts[1],text,I'm a former employee at TikTube.,我曾是TikTube的员工。,YES
+game.json,steps[23].texts[2],text,That could be explosive.,这可能会引起轩然大波。,YES
+game.json,steps[23].texts[3],text,But be careful to double-check.,但要小心，一定要反复核实。,YES
+game.json,steps[23].texts[4],text,Some colleagues got caught with fake leaks in the past. [Check your inbox for more|Sources].,过去有些同事因为假爆料而被抓。[查看你的收件箱了解更多|Sources]。,YES
+game.json,steps[23].texts[5],text,I have some documents that might interest you.,我有一些可能会让你感兴趣的文件。,YES
+game.json,steps[23].texts[6],text,Wanna look at them?,你想看看吗？,YES
+game.json,steps[23].choices[0],text,Please share.,请分享给我。,YES
+game.json,steps[23].choices[0].feedback[0],text,"Yes, please!",好的，请分享！,YES
+game.json,steps[23].choices[1],text,Can you prove who you are?,你能证明你是谁吗？,YES
+game.json,steps[23].choices[1].feedback[0],text,Can you prove who you say you are?,你能证明你说的是真的吗？,YES
+game.json,steps[23].choices[1].feedback[1],text,Here's a screenshot of my e-mail inbox at TikTube.,这是我在TikTube的邮箱收件箱截图。,YES
+game.json,steps[23].choices[1].feedback[2],text,<img src='images/email-inbox.png' style='max-width:100%' width=500 height=auto alt='An image of an e-mail inbox'/>,<img src='images/email-inbox.png' style='max-width:100%' width=500 height=auto alt='邮箱收件箱截图'/>,YES
+game.json,steps[23].choices[1].feedback[3],text,Anyone could fake this.,任何人都可以伪造这个。,YES
+game.json,steps[23].choices[2],text,Not interested. That would be against the law on trade secrets.,不感兴趣。这违反商业秘密法。,YES
+game.json,steps[23].choices[2].feedback[0],text,"Thanks, but I'll pass.",谢谢，但我不感兴趣。,YES
+game.json,steps[23].choices[2].feedback[1],text,I'm afraid the law on trade secrets prevents me from accepting.,恐怕商业秘密法阻止我接受。,YES
+game.json,steps[24].choices[0],text,I know.,我知道。,YES
+game.json,steps[24].choices[0].feedback[0],text,"I know, I'll double-check.",我知道，我会反复核实的。,YES
+game.json,steps[25].texts[0],text,I was in the ethics team at TikTube.,我曾在TikTube的道德团队工作。,YES
+game.json,steps[25].texts[1],text,We did research on our impact on mental health.,我们研究了我们对心理健康的影响。,YES
+game.json,steps[25].texts[2],text,The team was disbanded in early 2023.,该团队于2023年初被解散。,YES
+game.json,steps[25].texts[3],text,Here are some slides from an internal presentation I made last year.,这是我去年做的内部演示的一些幻灯片。,YES
+game.json,steps[25].texts[4],text,<img src='images/leaker-slide1.png' style='max-width:100%' width=480 height=auto alt='A slide with text: survey from users show negative effect on mental health.'/>,<img src='images/leaker-slide1.png' style='max-width:100%' width=480 height=auto alt='幻灯片内容：用户调查显示对心理健康的负面影响。'/>,YES
+game.json,steps[25].texts[5],text,<img src='images/leaker-slide2.png' style='max-width:100%' width=480 height=auto alt='A slide with text: Teens notably sadder after using the app.'/>,<img src='images/leaker-slide2.png' style='max-width:100%' width=480 height=auto alt='幻灯片内容：青少年使用该应用后明显更悲伤。'/>,YES
+game.json,steps[25].choices[0],text,Thanks.,谢谢。,YES
+game.json,steps[25].choices[0].feedback[0],text,"Wow, that's heavy.",哇，这很严重。,YES
+game.json,steps[25].choices[0].feedback[1],text,Thanks.,谢谢。,YES
+game.json,steps[25].choices[1],text,Who can confirm that they're genuine?,谁能确认这些是真的？,YES
+game.json,steps[25].choices[1].feedback[0],text,How can I confirm that they're not fake?,我怎么能确认这些不是假的？,YES
+game.json,steps[25].choices[1].feedback[1],text,A former colleague will contact you soon.,一位前同事很快会联系你。,YES
+game.json,steps[25].choices[1].feedback[2],text,Pssst...,嘘...,YES
+game.json,steps[25].choices[1].feedback[3],text,I've been told to contact you.,有人让我联系你。,YES
+game.json,steps[25].choices[1].feedback[4],text,What you saw appears genuine.,你看到的内容看起来是真的。,YES
+game.json,steps[25].choices[1].feedback[5],text,You never talked to me.,你从来没和我谈过。,YES
+game.json,steps[26].texts[0],text,You've got yourself a nice scoop with this leak.,你通过这次爆料获得了一个不错的独家新闻。,YES
+game.json,steps[26].choices[0],text,Thanks,谢谢。,YES
+game.json,steps[26].choices[0].feedback[0],text,Thanks. Couldn't have done it without you.,谢谢。没有你我做不到。,YES
+game.json,steps[27].texts[0],text,You've got yourself a nice scoop with this leak.,你通过这次爆料获得了一个不错的独家新闻。,YES
+game.json,steps[27].texts[1],text,But you didn't double-check the info.,但你没有反复核实这些信息。,YES
+game.json,steps[27].texts[2],text,Publishing that would be very risky.,发表这样的内容会非常危险。,YES
+game.json,steps[27].choices[0],text,Really?,真的吗？,YES
+game.json,steps[27].choices[0].feedback[0],text,Really?,真的吗？,YES
+game.json,steps[27].choices[0].feedback[1],text,It looked legit to me.,对我来说看起来很合法。,YES
+game.json,steps[27].choices[0].feedback[2],text,Fake sources are a thing.,假消息来源是存在的。,YES
+game.json,steps[27].choices[0].feedback[3],text,You really should [read my emails|Sources].,你真的应该[阅读我的邮件|Sources]。,YES
+game.json,steps[28].texts[0],text,You still need to get some more context from academics working on algorithms.,你还需要从研究算法的学者那里获取更多背景信息。,YES
+game.json,steps[28].texts[1],text,Here are two specialists. Call one of them.,这里有两位专家。给其中一位打电话。,YES
+game.json,steps[28].choices[0],text,"Prof. Alois Manchego, head of the AI accountability lab",Alois Manchego教授，AI责任实验室负责人,YES
+game.json,steps[28].choices[1],text,"Hiltrud Brandt, PhD",Hiltrud Brandt博士,YES
+game.json,steps[29].texts[0],text,Hello. I'm professor Manchego.,你好。我是曼切戈教授。,YES
+game.json,steps[29].texts[1],text,I created the AI accountability lab.,我创建了AI问责实验室。,YES
+game.json,steps[29].texts[2],text,I've been called a leading authority in the field several times.,我多次被称为该领域的权威。,YES
+game.json,steps[29].choices[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+game.json,steps[29].choices[0].feedback[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+game.json,steps[29].choices[0].feedback[1],text,"As far as I know, there is only anecdotal evidence for this hypothesis.",据我所知，这个假设只有轶事证据。,YES
+game.json,steps[29].choices[0].feedback[2],text,My work tends to show that teens use TikTube to accomplish themselves.,我的研究倾向于表明青少年使用TikTube来实现自我。,YES
+game.json,steps[29].choices[0].feedback[3],text,I'll soon publish a major paper on teenage use of TikTube.,我即将发表一篇关于青少年使用TikTube的重要论文。,YES
+game.json,steps[29].choices[0].feedback[4],text,I'll add you to my mailing list.,我会把你加入我的邮件列表。,YES
+game.json,steps[29].choices[1],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+game.json,steps[29].choices[1].feedback[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+game.json,steps[29].choices[1].feedback[1],text,It's really complex.,这真的很复杂。,YES
+game.json,steps[29].choices[1].feedback[2],text,I've been given exclusive access to TikTube.,我获得了TikTube的独家访问权。,YES
+game.json,steps[29].choices[1].feedback[3],text,I can tell you that these are expert people.,我可以告诉你这些都是专家。,YES
+game.json,steps[29].choices[1].feedback[4],text,"So, how does it work?",那么，它是如何工作的？,YES
+game.json,steps[29].choices[1].feedback[5],text,TikTube automatically assess a user's interests.,TikTube自动评估用户的兴趣。,YES
+game.json,steps[29].choices[1].feedback[6],text,Then offers videos to match.,然后提供匹配的视频。,YES
+game.json,steps[30].choices[0],text,Thanks,谢谢,YES
+game.json,steps[30].choices[0].feedback[0],text,Thank you professor.,谢谢教授。,YES
+game.json,steps[30].choices[0].feedback[1],text,This is illuminating.,这很有启发性。,YES
+game.json,steps[30].choices[1],text,Who finances the AI accountability lab?,谁资助AI问责实验室？,YES
+game.json,steps[30].choices[1].feedback[0],text,Who finances the AI accountability lab?,谁资助AI问责实验室？,YES
+game.json,steps[30].choices[1].feedback[1],text,"We are funded by Google, Meta, Deutsche Bank and TikTube.",我们由Google、Meta、德意志银行和TikTube资助。,YES
+game.json,steps[30].choices[1].feedback[2],text,But we are 100% independent.,但我们是100%独立的。,YES
+game.json,steps[30].choices[1].feedback[3],text,These companies are interested in the work we do.,这些公司对我们所做的工作感兴趣。,YES
+game.json,steps[30].choices[1].feedback[4],text,And they recognize that I'm a leading authority in the field.,而且他们认识到我是该领域的权威。,YES
+game.json,steps[31].choices[0],text,Thanks,谢谢,YES
+game.json,steps[31].choices[0].feedback[0],text,Thank you professor.,谢谢教授。,YES
+game.json,steps[31].choices[0].feedback[1],text,This is illuminating.,这很有启发性。,YES
+game.json,steps[31].choices[0].feedback[2],text,I'll now excuse myself.,我现在要告辞了。,YES
+game.json,steps[31].choices[0].feedback[3],text,I have to give an interview to CNN.,我得接受CNN的采访。,YES
+game.json,steps[31].choices[1],text,Do these companies have a right of regard on your research?,这些公司对你的研究有发言权吗？,YES
+game.json,steps[31].choices[1].feedback[0],text,Do these companies have a right of regard on your research?,这些公司对你的研究有发言权吗？,YES
+game.json,steps[31].choices[1].feedback[1],text,Of course. I send them an advance copy of everything we publish.,当然。我会把我们发表的所有内容的预印本发给他们。,YES
+game.json,steps[31].choices[1].feedback[2],text,"He who pays must get something in return, is it not fair?",付钱的人必须得到一些回报，这不是公平的吗？,YES
+game.json,steps[31].choices[1].feedback[3],text,But it never happened that my work displeased them.,但我的工作从来没有让他们不满意过。,YES
+game.json,steps[31].choices[1].feedback[4],text,I'll now excuse myself.,我现在要告辞了。,YES
+game.json,steps[31].choices[1].feedback[5],text,I have to give an interview to CNN.,我得接受CNN的采访。,YES
+game.json,steps[32].texts[0],text,"Good morning, I'm Hiltrud Brandt.",早上好，我是希尔特鲁德·勃兰特。,YES
+game.json,steps[32].texts[1],text,I did a PhD on the social impact of automated systems.,我攻读了自动化系统社会影响的博士学位。,YES
+game.json,steps[32].texts[2],text,I'm now a post-doctoral researcher.,我现在是一名博士后研究员。,YES
+game.json,steps[32].choices[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+game.json,steps[32].choices[0].feedback[0],text,Does TikTube make teens sad?,TikTube让青少年感到悲伤吗？,YES
+game.json,steps[32].choices[1],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+game.json,steps[32].choices[1].feedback[0],text,How does the TikTube algorithm work?,TikTube的算法是如何工作的？,YES
+game.json,steps[33].texts[0],text,Asking the question in this way might not be helpful.,以这种方式提问可能没有帮助。,YES
+game.json,steps[33].texts[1],text,TikTube is actually made of many parts.,TikTube实际上由许多部分组成。,YES
+game.json,steps[33].texts[2],text,"There's a system to spot and block any pornography, for instance.",例如，有一个系统可以识别和屏蔽任何色情内容。,YES
+game.json,steps[33].texts[3],text,And another one to decide which ads to display.,还有一个系统来决定显示哪些广告。,YES
+game.json,steps[33].texts[4],text,And another one to recommend new accounts to follow.,还有一个系统来推荐要关注的新账户。,YES
+game.json,steps[33].texts[5],text,And another one to decide which videos to show to a given user?,还有一个系统来决定向特定用户显示哪些视频？,YES
+game.json,steps[33].texts[6],text,Exactly.,正是。,YES
+game.json,steps[33].choices[0],text,Which of these systems should I investigate?,我应该调查这些系统中的哪一个？,YES
+game.json,steps[33].choices[0].feedback[0],text,Which of these systems should I investigate?,我应该调查这些系统中的哪一个？,YES
+game.json,steps[33].choices[0].feedback[1],text,This is a question for you to answer.,这是一个需要你回答的问题。,YES
+game.json,steps[33].choices[1],text,Please go on.,请继续。,YES
+game.json,steps[33].choices[1].feedback[0],text,Please go on.,请继续。,YES
+game.json,steps[34].helper[0],text,[AlgorithmicAudits|AlgorithmicAudits].,[算法审计|算法审计]。,YES
+game.json,steps[34].texts[0],text,Not only are there many algorithms.,不仅有很多算法。,YES
+game.json,steps[34].texts[1],text,They constantly interact with humans.,它们不断与人类互动。,YES
+game.json,steps[34].texts[2],text,"Be they users, people who tag videos to train Machine Learning models, executives who decide to chase a new goal...",无论是用户、为训练机器学习模型而给视频打标签的人，还是决定追求新目标的高管...,YES
+game.json,steps[34].texts[3],text,It's impossible to give a precise description of how this system works.,不可能给出这个系统如何工作的精确描述。,YES
+game.json,steps[34].texts[4],text,"It's simply too vast, too complex.",它实在太庞大、太复杂了。,YES
+game.json,steps[34].texts[5],text,"So, we'll never know if TikTube makes teens sad?",那么，我们永远不会知道TikTube是否让青少年悲伤？,YES
+game.json,steps[34].texts[6],text,"Oh, of course we can find out.",哦，我们当然可以找到答案。,YES
+game.json,steps[34].texts[7],text,But you'll need to rephrase your question.,但你需要重新表述你的问题。,YES
+game.json,steps[34].texts[8],text,"For one thing, teens have many reasons to be sad.",首先，青少年有很多悲伤的理由。,YES
+game.json,steps[34].texts[9],text,"The climate catastrophe, the low wages...",气候灾难、低工资...,YES
+game.json,steps[34].choices[0],text,How does TikTube contribute to this?,TikTube对此有什么贡献？,YES
+game.json,steps[34].choices[0].feedback[0],text,You mean that TikTube doesn't compare?,你是说TikTube无法相比？,YES
+game.json,steps[34].choices[0].feedback[1],text,This would be hard to find out.,这很难查明。,YES
+game.json,steps[34].choices[0].feedback[2],text,You'd need to make a randomized controlled trial.,你需要做一个随机对照试验。,YES
+game.json,steps[34].choices[0].feedback[3],text,"One group would use TikTube, one wouldn't, and you'd compare their mental health outcome.",一组使用TikTube，另一组不使用，然后你比较他们的心理健康结果。,YES
+game.json,steps[34].choices[0].feedback[4],text,But – thank goodness – no serious ethical review board would accept such an experiment.,但是——谢天谢地——没有一个严肃的伦理审查委员会会接受这样的实验。,YES
+game.json,steps[34].choices[1],text,"So, how do I rephrase my question?",那么，我如何重新表述我的问题？,YES
+game.json,steps[34].choices[1].feedback[0],text,"So, what can I actually research?",那么，我实际上可以研究什么？,YES
+game.json,steps[34].choices[1].feedback[1],text,You could conduct a small-scale audit.,你可以进行一个小规模的审计。,YES
+game.json,steps[34].choices[1].feedback[2],text,"To check whether TikTube gives priority to sad content, for instance.",例如，检查TikTube是否优先考虑悲伤内容。,YES
+game.json,steps[34].choices[1].feedback[3],text,If you create an account that posts sad content...,如果你创建一个发布悲伤内容的账户...,YES
+game.json,steps[34].choices[1].feedback[4],text,And another one that doesn't...,还有一个不发布的...,YES
+game.json,steps[34].choices[1].feedback[5],text,And ask people to follow both and report when they see your posts...,并要求人们关注两者并在看到你的帖子时报告...,YES
+game.json,steps[34].choices[1].feedback[6],text,Then you would see how often sad content is shown.,然后你会看到悲伤内容被展示的频率。,YES
+game.json,steps[34].choices[1].feedback[7],text,Auditing algorithms is a complex thing. [I'll send you an email with more examples|AlgorithmicAudits].,审计算法是一件复杂的事情。[我会给你发一封邮件，附上更多例子|算法审计]。,YES
+game.json,steps[34].choices[1].feedback[8],text,"Thanks, I'll talk to my colleagues.",谢谢，我会和我的同事谈谈。,YES
+game.json,steps[35].texts[0],text,"So, what's your headline?",那么，你的标题是什么？,YES
+game.json,steps[35].choices[0],text,"« Despite concerns, TikTube is mostly good for teens »",« 尽管存在担忧，TikTube对青少年大多是有益的 »,YES
+game.json,steps[35].choices[0].feedback[0],text,"My story should be titled <b>Despite concerns, TikTube is mostly good for teens</b>.",我的报道标题应该是<b>尽管存在担忧，TikTube对青少年大多是有益的</b>。,YES
+game.json,steps[35].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[35].choices[0].feedback[2],text," <video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>OK, published!</video> ", <video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[35].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+game.json,steps[35].choices[0].feedback[4],text,Well done.,干得好。,YES
+game.json,steps[35].choices[0].feedback[5],text,But you should have put a picture of me on the front page.,但你应该在头版放一张我的照片。,YES
+game.json,steps[35].choices[0].feedback[6],text,"Not for my ego, but to give more weight to your piece.",不是为了我的自尊心，而是为了让你的文章更有分量。,YES
+game.json,steps[35].choices[0].feedback[7],text,"You know that Manchego's research is financed by TikTube, right?",你知道曼切戈的研究是由TikTube资助的，对吧？,YES
+game.json,steps[35].choices[1],text,I need more time.,我需要更多时间。,YES
+game.json,steps[35].choices[1].feedback[0],text,"I'm afraid I need more time, boss.",恐怕我需要更多时间，老板。,YES
+game.json,steps[35].choices[1].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+game.json,steps[35].choices[1].feedback[2],text,Not a spa.,不是水疗中心。,YES
+game.json,steps[35].choices[1].feedback[3],text,The algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+game.json,steps[35].choices[1].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+game.json,steps[36].texts[0],text,"So, what's your headline?",那么，你的标题是什么？,YES
+game.json,steps[36].choices[0],text,"« Despite concerns, TikTube is mostly good for teens »",« 尽管存在担忧，TikTube对青少年大多是有益的 »,YES
+game.json,steps[36].choices[0].feedback[0],text,"My story should be titled <b>Despite concerns, TikTube is mostly good for teens</b>.",我的报道标题应该是<b>尽管存在担忧，TikTube对青少年大多是有益的</b>。,YES
+game.json,steps[36].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[36].choices[0].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-mostly-good.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[36].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+game.json,steps[36].choices[0].feedback[4],text,Well done.,干得好。,YES
+game.json,steps[36].choices[0].feedback[5],text,But you should have put a picture of me on the front page.,但你应该在头版放一张我的照片。,YES
+game.json,steps[36].choices[0].feedback[6],text,"Not for my ego, but to give more weight to your piece.",不是为了我的自尊心，而是为了让你的文章更有分量。,YES
+game.json,steps[36].choices[0].feedback[7],text,"You know that Manchego's research is financed by TikTube, right?",你知道曼切戈的研究是由TikTube资助的，对吧？,YES
+game.json,steps[36].choices[1],text,« Corruption rampant in algorithmic research »,« 算法研究中腐败猖獗 »,YES
+game.json,steps[36].choices[1].feedback[0],text,My story should be titled <b>Corruption is rampant in algorithmic research</b>.,我的报道标题应该是<b>算法研究中腐败猖獗</b>。,YES
+game.json,steps[36].choices[1].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[36].choices[1].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/corruption-rampant.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/corruption-rampant.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[36].choices[1].feedback[3],text,Tricky choice. Corruption is not a light word around here.,棘手的选择。腐败在这里不是一个轻松的词。,YES
+game.json,steps[36].choices[1].feedback[4],text,"Finally, a newspaper calling things by their name!",终于，一家报纸说出了事情的真相！,YES
+game.json,steps[36].choices[1].feedback[5],text,Our contributions to research are entirely driven by philantropic goals. 👼,我们对研究的贡献完全是出于慈善目标。👼,YES
+game.json,steps[36].choices[1].feedback[6],text,This is slander. I'll see you in court.,这是诽谤。我们法庭见。,YES
+game.json,steps[36].choices[2],text,I need more time.,我需要更多时间。,YES
+game.json,steps[36].choices[2].feedback[0],text,"I'm afraid I need more time, boss.",恐怕我需要更多时间，老板。,YES
+game.json,steps[36].choices[2].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+game.json,steps[36].choices[2].feedback[2],text,Not a spa.,不是水疗中心。,YES
+game.json,steps[36].choices[2].feedback[3],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+game.json,steps[36].choices[2].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+game.json,steps[37].texts[0],text,Are you ready to publish?,你准备好发表了吗？,YES
+game.json,steps[37].choices[0],text,Yes,是的,YES
+game.json,steps[37].choices[1],text,I need more time.,我需要更多时间。,YES
+game.json,steps[38].texts[0],text,"I'd need more time, boss.",我需要更多时间，老板。,YES
+game.json,steps[38].texts[1],text,I'd like to conduct an experiment.,我想进行一个实验。,YES
+game.json,steps[38].texts[2],text,To check whether TikTube prioritizes sad content.,检查TikTube是否优先考虑悲伤内容。,YES
+game.json,steps[38].texts[3],text,OK.,好的。,YES
+game.json,steps[38].texts[4],text,But this is ONLY because your colleague Lisbet Swango speaks highly of you.,但这只是因为你的同事莉斯贝特·斯旺戈对你评价很高。,YES
+game.json,steps[38].choices[0],text,"Thank you, boss",谢谢老板,YES
+game.json,steps[38].choices[0].feedback[0],text,"Thank you, boss.",谢谢老板。,YES
+game.json,steps[39].texts[0],text,How much time would you need?,你需要多少时间？,YES
+game.json,steps[39].choices[0],text,One day,一天,YES
+game.json,steps[39].choices[0].feedback[0],text,"Just one day, boss.",就一天，老板。,YES
+game.json,steps[39].choices[0].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+game.json,steps[39].choices[0].feedback[2],text,Not a spa.,不是水疗中心。,YES
+game.json,steps[39].choices[0].feedback[3],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+game.json,steps[39].choices[0].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+game.json,steps[39].choices[1],text,Three days,三天,YES
+game.json,steps[39].choices[1].feedback[0],text,"Just three day, boss.",就三天，老板。,YES
+game.json,steps[39].choices[1].feedback[1],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+game.json,steps[39].choices[1].feedback[2],text,Not a spa.,不是水疗中心。,YES
+game.json,steps[39].choices[1].feedback[3],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+game.json,steps[39].choices[1].feedback[4],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+game.json,steps[40].texts[0],text,And what's your headline?,那么，你的标题是什么？,YES
+game.json,steps[40].choices[0],text,« TikTube is too complex to understand »,« TikTube太复杂了，无法理解 »,YES
+game.json,steps[40].choices[0].feedback[0],text,My story should be titled <b>TikTube is too complex to understand</b>.,我的报道标题应该是<b>TikTube太复杂了，无法理解</b>。,YES
+game.json,steps[40].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[40].choices[0].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[40].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+game.json,steps[40].choices[0].feedback[4],text,I'll always be happy to help you understand more.,我会一直很乐意帮助你理解更多。,YES
+game.json,steps[40].choices[0].feedback[5],text,No.,不。,YES
+game.json,steps[40].choices[0].feedback[6],text,That wasn't my point AT ALL.,那根本不是我的意思。,YES
+game.json,steps[40].choices[0].feedback[7],text,I meant that we should ask precise questions.,我的意思是我们应该问精确的问题。,YES
+game.json,steps[40].choices[0].feedback[8],text,Not that we should stop asking.,不是说我们应该停止提问。,YES
+game.json,steps[40].choices[1],text,« Internal documents reveal that TikTube harms teens »,« 内部文件显示TikTube伤害青少年 »,YES
+game.json,steps[40].choices[1].feedback[0],text,My story should be titled <b>Internal documents reveal that TikTube harms teens</b>.,我的报道标题应该是<b>内部文件显示TikTube伤害青少年</b>。,YES
+game.json,steps[40].choices[1].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[40].choices[1].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-leak.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-harms-leak.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[40].choices[1].feedback[3],text,Nicely done.,做得很好。,YES
+game.json,steps[40].choices[1].feedback[4],text,Interesting story.,有趣的报道。,YES
+game.json,steps[40].choices[1].feedback[5],text,Stupid claim. 🤮,愚蠢的说法。🤮,YES
+game.json,steps[40].choices[1].feedback[6],text,"In the slide you used for your article, ALL GROUPS say that TikTube makes them feel better about themselves.",在你用于文章的幻灯片中，所有群体都说TikTube让他们自我感觉更好。,YES
+game.json,steps[40].choices[1].feedback[7],text,You distorted the facts. 🤥,你歪曲了事实。🤥,YES
+game.json,steps[41].texts[0],text,And what's your headline?,那么，你的标题是什么？,YES
+game.json,steps[41].choices[0],text,« TikTube is too complex to understand »,« TikTube太复杂了，无法理解 »,YES
+game.json,steps[41].choices[0].feedback[0],text,My story should be titled <b>TikTube is too complex to understand</b>.,我的报道标题应该是<b>TikTube太复杂了，无法理解</b>。,YES
+game.json,steps[41].choices[0].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[41].choices[0].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-too-complex.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[41].choices[0].feedback[3],text,Nice story! 👍🏼,不错的报道！👍🏼,YES
+game.json,steps[41].choices[0].feedback[4],text,I'll always be happy to help you understand more.,我会一直很乐意帮助你理解更多。,YES
+game.json,steps[41].choices[0].feedback[5],text,No.,不。,YES
+game.json,steps[41].choices[0].feedback[6],text,That wasn't my point AT ALL.,那根本不是我的意思。,YES
+game.json,steps[41].choices[0].feedback[7],text,I meant that we should ask precise questions.,我的意思是我们应该问精确的问题。,YES
+game.json,steps[41].choices[0].feedback[8],text,Not that we should stop asking.,不是说我们应该停止提问。,YES
+game.json,steps[41].choices[1],text,« Large platforms are so complex they should be regulated »,« 大型平台如此复杂，应该受到监管 »,YES
+game.json,steps[41].choices[1].feedback[0],text,My story should be titled <b>Large platforms are so complex they should be regulated</b>.,我的报道标题应该是<b>大型平台如此复杂，应该受到监管</b>。,YES
+game.json,steps[41].choices[1].feedback[1],text,You have the front page.,你上头版了。,YES
+game.json,steps[41].choices[1].feedback[2],text,"<video width='320' height='320' autoplay><source src='images/endings/large-platforms-regulation.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/large-platforms-regulation.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[41].choices[1].feedback[3],text,"According to the Digital Services Act, large platforms are already regulated.",根据《数字服务法》，大型平台已经受到监管。,YES
+game.json,steps[41].choices[1].feedback[4],text,Interesting story.,有趣的报道。,YES
+game.json,steps[41].choices[1].feedback[5],text,Nice story 👍🏼,不错的报道 👍🏼,YES
+game.json,steps[41].choices[1].feedback[6],text,TikTube is strongly in favor of sound regulation.,TikTube强烈支持合理的监管。,YES
+game.json,steps[42].choices[0],text,Game over,游戏结束,YES
+game.json,steps[43].texts[0],text,Well done.,干得好。,YES
+game.json,steps[43].texts[1],text,The editor-in-chief is rarely so generous.,主编很少这么慷慨。,YES
+game.json,steps[43].texts[2],text,It's all because of you.,这都是因为你。,YES
+game.json,steps[43].texts[3],text,😊,😊,YES
+game.json,steps[43].texts[4],text,"To conduct your audit of TikTube, get in touch with Ant1G4F4m.",要进行你的TikTube审计，请联系Ant1G4F4m。,YES
+game.json,steps[43].texts[5],text,How to pronounce her name?,她的名字怎么发音？,YES
+game.json,steps[43].texts[6],text,That's not the point.,这不是重点。,YES
+game.json,steps[43].texts[7],text,She's a brilliant computer developer.,她是一位出色的计算机开发者。,YES
+game.json,steps[43].choices[0],text,Thanks.,谢谢。,YES
+game.json,steps[43].choices[0].feedback[0],text,"Thanks, will do.",谢谢，我会的。,YES
+game.json,steps[44].texts[0],text,I'll get started now.,我现在就开始。,YES
+game.json,steps[44].texts[1],text,And get back to you in a few days.,几天后回来找你。,YES
+game.json,steps[44].choices[0],text,Looking forward.,期待。,YES
+game.json,steps[44].choices[0].feedback[0],text,"Thanks, looking forward.",谢谢，期待着。,YES
+game.json,steps[45].texts[0],text,Hello again 👋🏼,你好 👋🏼,YES
+game.json,steps[45].texts[1],text,I've seen that you have a project going on.,我看到你有一个项目在进行中。,YES
+game.json,steps[45].texts[2],text,That's great! 👍🏼 We love external researchers.,太棒了！👍🏼 我们喜欢外部研究人员。,YES
+game.json,steps[45].texts[3],text,Thanks!,谢谢！,YES
+game.json,steps[45].texts[4],text,But this particular project of yours is going against our Terms of Service.,但你的这个特定项目违反了我们的服务条款。,YES
+game.json,steps[45].texts[5],text,Our lawyers will be happy to support you to make it compliant. 🫱🏼,我们的律师会很乐意支持你使其合规。🫱🏼,YES
+game.json,steps[45].texts[6],text,But you'll need to shut down your project first.,但你需要先关闭你的项目。,YES
+game.json,steps[45].choices[0],text,Sure.,好的。,YES
+game.json,steps[45].choices[0].feedback[0],text,"Oh, I apologize.",哦，我道歉。,YES
+game.json,steps[45].choices[0].feedback[1],text,No harm done! 😊,没有造成伤害！😊,YES
+game.json,steps[45].choices[0].feedback[2],text,We'll soon be in touch to help you.,我们很快会联系你帮助你。,YES
+game.json,steps[45].choices[1],text,No way.,没门。,YES
+game.json,steps[45].choices[1].feedback[0],text,I guess you'll have to review your Terms of Service.,我想你得审查一下你的服务条款了。,YES
+game.json,steps[45].choices[1].feedback[1],text,Because I'm keeping my project on.,因为我要继续我的项目。,YES
+game.json,steps[45].choices[1].feedback[2],text,You could land in trouble.,你可能会惹上麻烦。,YES
+game.json,steps[45].choices[1].feedback[3],text,Your bluff does not work on me.,你的虚张声势对我不起作用。,YES
+game.json,steps[46].texts[0],text,Here are the results.,这是结果。,YES
+game.json,steps[46].texts[1],text,It's really exciting.,这真的很令人兴奋。,YES
+game.json,steps[46].texts[2],text,The odds of seeing a video that shows sad content over the odds of seeing any video from our test accounts is 3.2!,看到展示悲伤内容的视频的几率与看到我们测试账户的任何视频的几率之比是3.2！,YES
+game.json,steps[46].texts[3],text,Could you repeat in plain English please?,你能用简单的英语重复一遍吗？,YES
+game.json,steps[46].texts[4],text,"Based on our data, TikTube does prioritize sad content, a lot.",根据我们的数据，TikTube确实优先考虑悲伤内容，非常优先。,YES
+game.json,steps[46].texts[5],text,"Of course, we did it with bots, and the behavior of real users could be different.",当然，我们是用机器人做的，真实用户的行为可能不同。,YES
+game.json,steps[46].texts[6],text,It's still solid evidence that something fishy is going on.,这仍然是有可疑事情发生的确凿证据。,YES
+game.json,steps[46].texts[7],text,So.,那么。,YES
+game.json,steps[46].texts[8],text,How's that audit going?,那个审计进行得怎么样？,YES
+game.json,steps[46].texts[9],text,The story will soon be ready.,报道很快就会准备好了。,YES
+game.json,steps[46].texts[10],text,The headline should be <b>New evidence that TikTube prioritizes sad content</b>.,标题应该是<b>TikTube优先考虑悲伤内容的新证据</b>。,YES
+game.json,steps[46].texts[11],text,You have the front page.,你上头版了。,YES
+game.json,steps[46].texts[12],text,"<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content.mp4' type='video/mp4'>OK, published!</video> ",<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content.mp4' type='video/mp4'>好的，已发布！</video> ,YES
+game.json,steps[46].texts[13],text,"Very nice piece, well done.",非常好的文章，干得好。,YES
+game.json,steps[46].texts[14],text,Interesting findings.,有趣的发现。,YES
+game.json,steps[46].texts[15],text,I'll cite you in my next paper.,我会在我的下一篇论文中引用你。,YES
+game.json,steps[46].texts[16],text,I just read your story.,我刚读了你的报道。,YES
+game.json,steps[46].texts[17],text,Would you be interested in giving a workshop at ECAT?,你有兴趣在ECAT举办一个研讨会吗？,YES
+game.json,steps[46].texts[18],text,We strongly dispute your findings.,我们强烈质疑你的发现。,YES
+game.json,steps[46].choices[0],text,Game over,游戏结束,YES
+game.json,steps[47].texts[0],text,Why are you staring at your screen like that?,你为什么那样盯着你的屏幕？,YES
+game.json,steps[47].texts[1],text,I'm waiting for an email from TikTube.,我在等TikTube的邮件。,YES
+game.json,steps[47].texts[2],text,They promised they'd help me if I stopped my audit.,他们承诺如果我停止审计，他们会帮助我。,YES
+game.json,steps[47].texts[3],text,You trusted them?,你信任他们？,YES
+game.json,steps[47].texts[4],text,Seriously?,真的吗？,YES
+game.json,steps[47].texts[5],text,Did I make a mistake?,我犯了一个错误吗？,YES
+game.json,steps[47].texts[6],text,So.,那么。,YES
+game.json,steps[47].texts[7],text,How's that audit going?,那个审计进行得怎么样？,YES
+game.json,steps[47].texts[8],text,Well...,嗯...,YES
+game.json,steps[47].texts[9],text,Can I start over?,我可以重新开始吗？,YES
+game.json,steps[47].texts[10],text,"Listen, I'm running a newsroom.",听着，我在经营一个新闻编辑部。,YES
+game.json,steps[47].texts[11],text,Not a preschool.,不是幼儿园。,YES
+game.json,steps[47].texts[12],text,This algorithmic accountability beat is too hard for you.,算法问责这条线对你来说太难了。,YES
+game.json,steps[47].texts[13],text,"From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.",从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。,YES
+game.json,steps[47].choices[0],text,Game over,游戏结束,YES
+game.json,endings[0],text,"<h2>You lost!</h2>Cracking TikTube's algorithm is impossible, but journalists can investigate much more thoroughly than you did this time. Try again!",<h2>你输了！</h2>破解TikTube的算法是不可能的，但记者可以比你这次更彻底地调查。再试一次！,YES
+game.json,endings[1],text,"<h2>Congratulations</h2>You did not crack TikTube's algorithm, but now you know that it makes no sense to talk of <i>cracking</i> an algorithm.<br/><br/>You did, however, bring new facts to the public, which will help users and decision-makers better understand how large platforms work.",<h2>恭喜</h2>你没有破解TikTube的算法，但现在你知道谈论<i>破解</i>算法是没有意义的。<br/><br/>然而，你向公众提供了新的事实，这将帮助用户和决策者更好地理解大型平台的运作方式。,YES
+game.json,explainers.ECAT,title,Subject: The European Center for Algorithmic Transparency,主题：欧洲算法透明度中心,YES
+game.json,explainers.ECAT,body,"<p>Hello colleague,</p><p>As I told you, here's a short helper about ECAT.</p><p>ECAT opened in April 2023 in Sevilla, Spain. It should grow to 30 people by 2024. They shall support European regulators in their investigations of automated systems.</p><p>AlgorithmWatch wrote an explainer about it: <a target='_blank' href='https://algorithmwatch.org/en/dsa-explained/'>https://algorithmwatch.org/en/dsa-explained</a>.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，同事，</p><p>如我所说，这里有关于ECAT的简短说明。</p><p>ECAT于2023年4月在西班牙塞维利亚成立。到2024年，它的团队应扩大到30人。他们将支持欧洲监管机构对自动化系统的调查。</p><p>AlgorithmWatch写了一篇关于它的解释文章：<a target='_blank' href='https://algorithmwatch.org/en/dsa-explained/'>https://algorithmwatch.org/en/dsa-explained</a>。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+game.json,explainers.revolvingDoor,title,Subject: Revolving doors,主题：旋转门,YES
+game.json,explainers.revolvingDoor,body,"<p>Hi there,</p><p>Large tech companies have a thing European journalists don't: money. They hired lots of former journalists to carry out their lobbying. They will sweet-talk you into believing everything they say.</p><p>Stay alert, and don't fall for their tricks. Every piece of information you get from them must be verified, or at least veryfiable. Pay attention when they use the conditional tense, or say that their algorithm <i>might</i>, or <i>may</i>, or <i>could</i> do a certain thing. We need certainty.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，</p><p>大型科技公司拥有欧洲记者所没有的东西：金钱。他们雇佣了许多前记者来进行游说活动。他们会甜言蜜语地让你相信他们所说的一切。</p><p>保持警惕，不要落入他们的圈套。你从他们那里获得的每一条信息都必须经过验证，或者至少是可验证的。注意他们使用条件时态的情况，或者当他们说他们的算法<i>可能</i>、<i>也许</i>或<i>能够</i>做某件事时。我们需要确定性。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+game.json,explainers.AlgorithmicImaginaries,title,Subject: Algorithmic imaginaries,主题：算法想象,YES
+game.json,explainers.AlgorithmicImaginaries,body,"<p>Hi colleague,</p><p>People who use or are subjected to automated systems don't have access to the black boxes anymore than you do. But they have plenty of experience.</p><p>Sometimes, they do manage to pull out actions based on it, like when TikTokers managed to <a href='https://archive.is/SsGxu' target='_blank'>sink a far-right event in 2020</a> by fake-registering then not showing up.</p><p>But most of the time, this hands-on knowledge is fleeting. One YouTuber thought he'd cracked the TikTok algorithm, for instance, only to later realize that <a href='https://r.algorithmwatch.org/nl3/12S3npamH6ovXuqgdZQczg' target='_blank'>he had not</a>.</p><p>This is what academics call <b>algorithmic imaginaries</b>: What people think about an automated system. Even if the beliefs of users are not based in fact, these beliefs exist and must be taken into account in your reporting.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，同事，</p><p>使用或受自动化系统影响的人们并不比你更能接触到黑盒。但他们有丰富的经验。</p><p>有时，他们凭借这种经验取得了重大成就，比如2020年TikTok用户通过虚假注册然后不出现的方式<a href='https://archive.is/SsGxu' target='_blank'>搞砸了一个极右翼活动</a>。</p><p>但大多数时候，这种实践知识是短暂的。例如，一位YouTuber认为他已经破解了TikTok的算法，后来才意识到<a href='https://r.algorithmwatch.org/nl3/12S3npamH6ovXuqgdZQczg' target='_blank'>他并没有成功</a>。</p><p>这就是学者们所说的<b>算法想象</b>：人们对自动化系统的看法。即使用户的信念不是基于事实，这些信念仍然存在，并且必须在你的报道中得到考虑。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+game.json,explainers.Sources,title,Subject: Double-check your sources,主题：核实你的消息来源,YES
+game.json,explainers.Sources,body,"<p>Hi colleague,</p><p>In this trade, you cannot blindly trust people.</p><p> Whenever a person shares a fact with you, you need to double-check it, by asking someone or finding a document that confirms the initial statement.</p><p>The risk of being lied to is not hypothetical. In October 2022, <i>The Wire</i> published an explosive revelation about Meta... based on fake screenshots. <a href='https://www.theverge.com/2022/10/26/23425377/the-wire-subject-deception-member-team-meta-india' target='_blank'>They had to retract the story</a>.</p><p>Cheers,</p><p>Lisbet</p>",<p>你好，同事，</p><p>在这个行业，你不能盲目相信人。</p><p>每当有人与你分享事实时，你需要通过询问他人或找到确认初始陈述的文档来双重检查。</p><p>被欺骗的风险是真实存在的。2022年10月，<i>The Wire</i>发表了一篇关于Meta的爆炸性揭露...基于虚假截图。<a href='https://www.theverge.com/2022/10/26/23425377/the-wire-subject-deception-member-team-meta-india' target='_blank'>他们不得不撤回这个故事</a>。</p><p>祝好，</p><p>莉斯贝特</p>,YES
+game.json,explainers.AlgorithmicAudits,title,Subject: Auditing an automated system,主题：审计自动化系统,YES
+game.json,explainers.AlgorithmicAudits,body,"<p>Dear journalist,</p><p>I enjoyed talking to you earlier.</p><p>Auding an automated system is actually much more than running computer code. You need to understand how the system works in relation with the people who operate it, and the people who use it.</p><p>Academics call these kinds of investigation 'mixed-methods', which are a combination of qualitative and quantitative techniques.</p><p>AlgorithmWatch wrote a good piece on the topic: <a href='https://algorithmwatch.org/en/researchers-audit-recommender-systems/' target='_blank'>How researchers are upping their game to audit recommender systems</a>.</p><p>Good luck with your investigation,</p><p>Dr. Brandt</p>",<p>亲爱的记者，</p><p>我很高兴之前与你交谈。</p><p>审计自动化系统实际上不仅仅是运行计算机代码。你需要了解系统如何与操作它的人和使用它的人相关联。</p><p>学者们称这种调查为'混合方法'，它结合了定性和定量技术。</p><p>AlgorithmWatch写了一篇关于这个主题的好文章：<a href='https://algorithmwatch.org/en/researchers-audit-recommender-systems/' target='_blank'>研究人员如何改进他们的推荐系统审计方法</a>。</p><p>祝你调查顺利，</p><p>布兰特博士</p>,YES

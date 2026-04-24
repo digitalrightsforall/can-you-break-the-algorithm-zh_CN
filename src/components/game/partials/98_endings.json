@@ -1,0 +1,26 @@
+{
+"endings": [
+  {
+    "condition": {
+      "var": "game_over_final",
+      "min": 1
+    },
+    "text@en":"<h2>You lost!</h2>Cracking TikTube's algorithm is impossible, but journalists can investigate much more thoroughly than you did this time. Try again!",
+    "text@es": "<h2>¡Perdiste!</h2>Descifrar el algoritmo de TIkTube es casi imposible, pero los periodistas pueden investigar mucho más a fondo de lo que has hecho ahora. ¡Prueba otra vez!",
+    "text@de": "<h2>Du hast verloren.</h2>Es ist unmöglich, den TikTube-Algorithmus zu knacken, aber Journalist*innen sollten bei ihrer Recherche deutlich gründlicher vorgehen, als du es getan hast. Versuch es noch einmal!",
+    "text@zh": "<h2>你输了！</h2>破解TikTube的算法是不可能的，但记者可以比你这次更彻底地调查。再试一次！"
+
+  },
+  {
+    "condition": {
+      "var": "game_over_win",
+      "min": 1
+    },
+    "text@en":"<h2>Congratulations</h2>You did not crack TikTube's algorithm, but now you know that it makes no sense to talk of <i>cracking</i> an algorithm.<br/><br/>You did, however, bring new facts to the public, which will help users and decision-makers better understand how large platforms work.",
+    "text@es": "<h2> Felicitaciones </h2> No rompiste el algoritmo de TikTube, pero ahora sabes que no tiene sentido hablar de <i> descifrar </i> un algoritmo. <br/> <br/>, sin embargo, trajiste nuevos hechos al público, lo que ayudará a los usuarios y a los tomadores de decisiones a comprender mejor cómo funcionan las grandes plataformas.",
+    "text@de": "<h2>Glückwunsch!</h2>Du hast zwar den TikTube-Algorithmus nicht geknackt, aber jetzt weißt du, wie sinnlos die Behauptung ist, einen Algorithmus <i>geknackt</i> zu haben.<br/><br/>Es ist dir außerdem gelungen, neue Fakten ans Licht zu bringen. Nutzer*innen und Entscheidungsträger*innen können dadurch besser verstehen, wie große Plattformen funktionieren.",
+    "text@zh": "<h2>恭喜</h2>你没有破解TikTube的算法，但现在你知道谈论<i>破解</i>算法是没有意义的。<br/><br/>然而，你向公众提供了新的事实，这将帮助用户和决策者更好地理解大型平台的运作方式。"
+
+  }
+]
+}

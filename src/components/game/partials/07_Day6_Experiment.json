@@ -1,0 +1,612 @@
+{
+  "year": 22,
+  "texts": [
+    {
+      "character": "colleague",
+      "text@en": "Well done.", "text@zh": "干得好。",
+      "text@es": "Bien hecho.",
+      "text@de": "Wow."
+    },
+    {
+      "character": "colleague",
+      "text@en": "The editor-in-chief is rarely so generous.", "text@zh": "主编很少这么慷慨。",
+      "text@es": "La editora jefa rara vez es tan generosa.",
+      "text@de": "Die Chefin zeigt sich selten so großzügig."
+    },
+    {
+      "character": "you",
+      "text@en": "It's all because of you.", "text@zh": "这都是因为你。",
+      "text@es": "Todo es por tí.",
+      "text@de": "Du hast bei ihr wirklich ein Stein im Brett."
+    },
+    {
+      "character": "colleague",
+      "text@en": "😊", "text@zh": "😊",
+      "text@es": "😊",
+      "text@de": "😊"
+    },
+    {
+      "character": "colleague",
+      "text@en": "To conduct your audit of TikTube, get in touch with Ant1G4F4m.", "text@zh": "要进行你的TikTube审计，请联系Ant1G4F4m。",
+      "text@es": "Para realizar su auditoría de TikTube, póngase en contacto con Ant1g4f4m.",
+      "text@de": "Für dein TikTube-Experiment solltest du dich mit Ant1G4F4m kurzschließen."
+    },
+    {
+      "character": "you",
+      "text@en": "How to pronounce her name?", "text@zh": "她的名字怎么发音？", "text@zh": "她的名字怎么发音？", "text@zh": "她的名字怎么发音？", "text@zh": "她的名字怎么发音？",
+      "text@es": "¿Cómo se pronuncia su nombre?",
+      "text@de": "Wie wird der Name ausgesprochen?"
+    },
+    {
+      "character": "colleague",
+      "text@en": "That's not the point.", "text@zh": "这不是重点。",
+      "text@es": "Esa no es la cuestión.",
+      "text@de": "Egal."
+    },
+    {
+      "character": "colleague",
+      "text@en": "She's a brilliant computer developer.", "text@zh": "她是一位出色的计算机开发者。",
+      "text@es": "Es una programadora informática brillantes.",
+      "text@de": "Sie ist eine geniale Entwicklerin, darauf kommt es an."
+    }
+  ],
+  "choices":[
+    {
+      "text@en" : "Thanks.",
+      "text@es": "Gracias.",
+      "text@de": "Danke.",
+      "text@zh": "谢谢。",
+      "var_changes" : {
+        "time_left" : -4,
+        "sources_contacted": 1
+      },
+      "feedback" : [
+        {
+          "character": "you",
+          "text@en": "Thanks, will do.", "text@zh": "谢谢，我会的。",
+          "text@es": "Gracias, lo haré.",
+          "text@de": "Danke, ich melde mich bei ihr."
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 23,
+  "texts": [
+    {
+      "character": "dev",
+      "text@en": "Hello, what can I do for you?", "text@zh": "你好，我能为你做什么？", "text@zh": "你好，我能为你做什么？", "text@zh": "你好，我能为你做什么？", "text@zh": "你好，我能为你做什么？",
+      "text@es": "Hola, ¿qué puedo hacer por ti?",
+      "text@de": "Hallo, worum geht's?"
+    },
+    {
+      "character": "you",
+      "text@en": "I'd like to carry out an audit of TikTube.", "text@zh": "我想对TikTube进行一次审计。",
+      "text@es": "Me gustaría llevar a cabo una auditoría de TikTube.",
+      "text@de": "Ich will ein kleines Experiment mit TikTube durchführen."
+    },
+    {
+      "character": "you",
+      "text@en": "To know whether sad content is prioritized in the newsfeed.", "text@zh": "了解悲伤内容是否在新闻推送中被优先考虑。",
+      "text@es": "Para saber si se le da prioridad al contenido triste en el <i>feed</i>.",
+      "text@de": "Ich will rausfinden, ob es im Newsfeed deprimierende Inhalte priorisiert."
+    },
+    {
+      "character": "dev",
+      "text@en": "And how shall we do this?", "text@zh": "那我们怎么做呢？", "text@zh": "那我们怎么做呢？", "text@zh": "那我们怎么做呢？", "text@zh": "那我们怎么做呢？",
+      "text@es": "¿Y cómo lo haremos ?",
+      "text@de": "Und wie soll das ablaufen?"
+    },
+    {
+      "character": "you",
+      "text@en": "We set up two TikTube accounts.", "text@zh": "我们建立两个TikTube账户。",
+      "text@es": "Creamos dos cuentas de TikTube.",
+      "text@de": "Wir erstellen zwei Konten."
+    },
+    {
+      "character": "you",
+      "text@en": "One posts happy content, the other sad content.", "text@zh": "一个发布快乐内容，另一个发布悲伤内容。",
+      "text@es": "En una publicamos contenido optimista, en el otro contenido triste.",
+      "text@de": "Auf einem posten wir fröhliche Inhalte, auf dem anderen deprimierende."
+    },
+    {
+      "character": "you",
+      "text@en": "Lots of users follow both.", "text@zh": "很多用户关注两者。",
+      "text@es": "Hacemos que muchos usuarios sigan a ambas.",
+      "text@de": "Wir suchen uns einige Nutzer*innen, die beiden folgen."
+    },
+    {
+      "character": "you",
+      "text@en": "And we check whether they see more posts from the happy or from the sad account.", "text@zh": "然后我们检查他们看到快乐账户或悲伤账户的帖子更多。",
+      "text@es": "Y verificamos si ven más publicaciones de la cuenta optimista o de la cuenta triste.",
+      "text@de": "Und dann sollen sie uns sagen, ob ihnen mehr fröhliche oder mehr deprimierende Posts angezeigt werden."
+    },
+    {
+      "character": "dev",
+      "text@en": "These <i>'lots of users'</i>, are they real people or bots?", "text@zh": "这些<i>"很多用户"</i>，他们是真人还是机器人？", "text@zh": "这些<i>"很多用户"</i>，他们是真人还是机器人？", "text@zh": "这些<i>"很多用户"</i>，他们是真人还是机器人？", "text@zh": "这些<i>"很多用户"</i>，他们是真人还是机器人？",
+      "text@es": "Estos <i> 'muchos usuarios' </i>, ¿son personas o bots reales?",
+      "text@de": "Sollen <i>„einige Nutzer*innen“</i> reale Menschen oder Bots sein?"
+    }
+  ],
+  "choices" : [
+    {
+      "text@en": "Real people", "text@zh": "真人",
+      "text@es": "Gente real",
+      "text@de": "Reale Menschen.",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Real users.", "text@zh": "真实用户。",
+          "text@es": "Usuarios reales.",
+          "text@de": "Reale Nutzer*innen."
+        },
+        {
+          "character": "dev",
+          "text@en": "OK, I assume you have months ahead of you?", "text@zh": "好的，我想你有几个月的时间？", "text@zh": "好的，我想你有几个月的时间？", "text@zh": "好的，我想你有几个月的时间？", "text@zh": "好的，我想你有几个月的时间？",
+          "text@es": "Vale, supongo que cuentas con varios meses, ¿no?",
+          "text@de": "Dafür hast du hoffentlich ein paar Monate Zeit."
+        },
+        {
+          "character": "dev",
+          "text@en": "Convincing people to participate is hard.", "text@zh": "说服人们参与是很难的。",
+          "text@es": "Convencer a personas para que participen es muy difícil.",
+          "text@de": "Teilnehmer*innen für sowas zu finden ist nicht so einfach."
+        },
+        {
+          "character": "you",
+          "text@en": "I have five days.", "text@zh": "我有五天时间。",
+          "text@es": "Tengo cinco días.",
+          "text@de": "Ich habe fünf Tage."
+        },
+        {
+          "character": "dev",
+          "text@en": "I'll create some bots, then.", "text@zh": "那我会创建一些机器人。",
+          "text@es": "Crearé algunos bots, entonces.",
+          "text@de": "Dann erstell ich mal ein paar Bots."
+        },
+        {
+          "character": "dev",
+          "text@en": "But they might get blocked by TikTube.", "text@zh": "但它们可能会被TikTube屏蔽。",
+          "text@es": "Pero TikTube podría bloquearlos.",
+          "text@de": "TikTube könnte sie aber erkennen und blocken."
+        }
+      ]
+    },
+    {
+      "text@en": "Bots", "text@zh": "机器人",
+      "text@es": "Bots",
+      "text@de": "Bots.",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Bots.", "text@zh": "机器人。",
+          "text@es": "Bots",
+          "text@de": "Bots."
+        },
+        {
+          "character": "dev",
+          "text@en": "OK, but keep in mind that TikTube might detect them and block us.", "text@zh": "好的，但请记住，TikTube可能会检测到它们并屏蔽我们。",
+          "text@es": "Ok, pero ten en cuenta que TikTube podría detectarlos y bloquearnos.",
+          "text@de": "Ok, aber denk dran, dass TikTube sie erkennen und uns blocken könnte."
+        }
+      ]
+    },
+    {
+      "text@en": "What?", "text@zh": "什么？", "text@zh": "什么？", "text@zh": "什么？", "text@zh": "什么？",
+      "text@es": "¿Qué?",
+      "text@de": "Was?",
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "I haven't thought of that.", "text@zh": "我没有想到这一点。",
+          "text@es": "No lo había pensado.",
+          "text@de": "Daran hab ich nicht gedacht."
+        },
+        {
+          "character": "dev",
+          "text@en": "I'd rather go with bots, it's much faster.", "text@zh": "我宁愿用机器人，这样快得多。",
+          "text@es": "Prefiero hacerlo con bots, es mucho más rápido.",
+          "text@de": "Bots wären mir lieber, das geht schneller."
+        },
+        {
+          "character": "dev",
+          "text@en": "But TikTube might block us.", "text@zh": "但TikTube可能会屏蔽我们。",
+          "text@es": "Pero TikTube podría bloquearnos.",
+          "text@de": "TikTube könnte uns deswegen aber blocken."
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 23,
+  "texts": [
+    {
+      "character": "dev",
+      "text@en": "I'll get started now.", "text@zh": "我现在就开始。",
+      "text@es": "Empezaré ahora.",
+      "text@de": "Ich fang gleich damit an."
+    },
+    {
+      "character": "dev",
+      "text@en": "And get back to you in a few days.", "text@zh": "几天后回来找你。",
+      "text@es": "Y te contactaré en unos días.",
+      "text@de": "Und melde mich bald bei dir."
+    }
+  ],
+  "choices": [
+    {
+      "text@en" : "Looking forward.",
+      "text@es": "Me quedo pendiente de tu respuesta.",
+      "text@de": "Das freut mich.",
+      "text@zh": "期待。",
+      "var_changes": {
+        "time_left" : -4
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Thanks, looking forward.", "text@zh": "谢谢，期待着。",
+          "text@es": "Gracias, quedo a la espera de tu respuesta.",
+          "text@de": "Danke, das freut mich."
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 24,
+  "texts": [
+    {
+      "character": "tt-spox",
+      "text@en": "Hello again 👋🏼", "text@zh": "你好 👋🏼",
+      "text@es": "Hola de nuevo 👋🏼",
+      "text@de": "Hallo nochmal 👋🏼"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "I've seen that you have a project going on.", "text@zh": "我看到你有一个项目在进行中。",
+      "text@es": "He visto que tienes un proyecto en marcha.",
+      "text@de": "Ich habe mitbekommen, dass du an einem Forschungsprojekt arbeitest."
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "That's great! 👍🏼 We love external researchers.", "text@zh": "太棒了！👍🏼 我们喜欢外部研究人员。",
+      "text@es": "¡Genial! 👍🏼 Nos encantan los investigadores externos.",
+      "text@de": "Das unterstützen wir! 👍🏼 Wir wissen, wie wichtig externe Forschung ist."
+    },
+    {
+      "character": "you",
+      "text@en": "Thanks!", "text@zh": "谢谢！",
+      "text@es": "¡Gracias!",
+      "text@de": "Danke!"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "But this particular project of yours is going against our Terms of Service.", "text@zh": "但你的这个特定项目违反了我们的服务条款。",
+      "text@es": "Pero este proyecto tuyo en particular va en contra de nuestros Términos de servicio.",
+      "text@de": "Allerdings verstößt dieses Projekt leider gegen unsere Geschäftsbedingungen."
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "Our lawyers will be happy to support you to make it compliant. 🫱🏼", "text@zh": "我们的律师会很乐意支持你使其合规。🫱🏼",
+      "text@es": "Nuestros abogados estarán encantados de ayudarte para que cumpla la normativa. 🫱🏼",
+      "text@de": "Falls du Hilfe dabei brauchst, dein Projekt unseren AGB entsprechend anzupassen, kannst du dich gerne an unsere Rechtsabteilung wenden. 🫱🏼"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "But you'll need to shut down your project first.", "text@zh": "但你需要先关闭你的项目。",
+      "text@es": "Pero primero debes cerrarlo.",
+      "text@de": "Allerdings müssen wir dich darum bitten, dein Projekt unverzüglich abzubrechen."
+    }
+  ],
+  "choices": [
+    {
+      "text@en" : "Sure.",
+      "text@es": "Claro",
+      "text@de": "Kein Problem.",
+      "text@zh": "好的。",
+      "var_changes" : {
+        "stopped_experiment": 1,
+        "time_left" : -4
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "Oh, I apologize.", "text@zh": "哦，我道歉。",
+          "text@es": "Oh, Lo siento.",
+          "text@de": "Oh, ich bitte um Entschuldigung."
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "No harm done! 😊", "text@zh": "没有造成伤害！😊",
+          "text@es": "¡Ningún problema! 😊",
+          "text@de": "Überhaupt kein Problem! 😊"
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "We'll soon be in touch to help you.", "text@zh": "我们很快会联系你帮助你。",
+          "text@es": "Pronto nos pondremos en contacto para ayudarlte",
+          "text@de": "Wir werden uns bald bei dir melden, um dich zu unterstützen."
+        }
+      ]
+    },
+    {
+      "text@en" : "No way.",
+      "text@es": "De ninguna manera.",
+      "text@de": "Nicht nötig.",
+      "text@zh": "没门。",
+      "var_changes": {
+        "time_left" : -4,
+        "continued_experiment": 1
+      },
+      "feedback": [
+        {
+          "character": "you",
+          "text@en": "I guess you'll have to review your Terms of Service.", "text@zh": "我想你得审查一下你的服务条款了。",
+          "text@es": "Supongo que tendrán que revisar sus Términos y Condiciones.",
+          "text@de": "Ihr solltet euch eure Geschäftsbedigungen einmal genauer ansehen."
+        },
+        {
+          "character": "you",
+          "text@en": "Because I'm keeping my project on.", "text@zh": "因为我要继续我的项目。",
+          "text@es": "Porque mantengo mi proyecto en marcha.",
+          "text@de": "Ich werde nämlich mein Projekt definitiv nicht abbrechen."
+        },
+        {
+          "character": "tt-spox",
+          "text@en": "You could land in trouble.", "text@zh": "你可能会惹上麻烦。",
+          "text@es": "Podrías meterte en problemas.",
+          "text@de": "Das könnte dich in Schwierigkeiten bringen."
+        },
+        {
+          "character": "you",
+          "text@en": "Your bluff does not work on me.", "text@zh": "你的虚张声势对我不起作用。",
+          "text@es": "Tu amenaza no funciona conmigo.",
+          "text@de": "Ich lasse mich nicht so leicht einschüchtern."
+        }
+      ]
+    }
+  ]
+},
+{
+  "year": 25,
+  "conditions": [
+    {
+      "var": "continued_experiment",
+      "min": 1
+    }
+  ],
+  "texts": [
+    {
+      "character": "dev",
+      "text@en": "Here are the results.", "text@zh": "这是结果。",
+      "text@es": "Aquí están los resultados.",
+      "text@de": "Zumal ich schon Ergebnisse habe."
+    },
+    {
+      "character": "dev",
+      "text@en": "It's really exciting.", "text@zh": "这真的很令人兴奋。",
+      "text@es": "Es realmente emocionante.",
+      "text@de": "Die sind wirklich interessant."
+    },
+    {
+      "character": "dev",
+      "text@en": "The odds of seeing a video that shows sad content over the odds of seeing any video from our test accounts is 3.2!", "text@zh": "看到展示悲伤内容的视频的几率与看到我们测试账户的任何视频的几率之比是3.2！",
+      "text@es": "¡Las probabilidades de ver un vídeo con contenido triste frente a las de ver cualquier vídeo de nuestras cuentas es de 3.2!",
+      "text@de": "Die Wahrscheinlichkeit, ein Video mit deprimierenden Inhalten angezeigt zu bekommen, steht der Wahrscheinlichkeit gegenüber, ein fröhliches zu sehen, in einem Verhältnis von 3,2 zu eins!"
+    },
+    {
+      "character": "you",
+      "text@en": "Could you repeat in plain English please?", "text@zh": "你能用简单的英语重复一遍吗？", "text@zh": "你能用简单的英语重复一遍吗？", "text@zh": "你能用简单的英语重复一遍吗？", "text@zh": "你能用简单的英语重复一遍吗？",
+      "text@es": "¿Puedes repetir en castellano, por favor?",
+      "text@de": "Was soll das heißen?"
+    },
+    {
+      "character": "dev",
+      "text@en": "Based on our data, TikTube does prioritize sad content, a lot.", "text@zh": "根据我们的数据，TikTube确实优先考虑悲伤内容，非常优先。",
+      "text@es": "Según nuestros datos, TikTube prioriza mucho contenido triste, mucho.",
+      "text@de": "Unsere Daten legen nahe, dass TikTube eindeutig deprimierende Inhalte priorisiert."
+    },
+    {
+      "character": "dev",
+      "text@en": "Of course, we did it with bots, and the behavior of real users could be different.", "text@zh": "当然，我们是用机器人做的，真实用户的行为可能不同。",
+      "text@es": "Por supuesto, lo hicimos con bots, y el comportamiento de los usuarios reales podría ser diferente.",
+      "text@de": "Da wir Bots einsetzen mussten, können wir natürlich nicht sagen, dass es bei realen Nutzer*innen zwangsläufig genauso ist."
+    },
+    {
+      "character": "dev",
+      "text@en": "It's still solid evidence that something fishy is going on.", "text@zh": "这仍然是有可疑事情发生的确凿证据。",
+      "text@es": "Aun así es una evidencia sólida de que hay algo sospechoso.",
+      "text@de": "Aber die Beweislage lässt doch darauf schließen, dass hier irgendwas nicht stimmt."
+    },
+    {
+      "character": "editor",
+      "text@en": "So.", "text@zh": "那么。",
+      "text@es": "Entonces.",
+      "text@de": "Nun denn."
+    },
+    {
+      "character": "editor",
+      "text@en": "How's that audit going?", "text@zh": "那个审计进行得怎么样？", "text@zh": "那个审计进行得怎么样？", "text@zh": "那个审计进行得怎么样？", "text@zh": "那个审计进行得怎么样？",
+      "text@es": "¿Cómo va esa auditoría?",
+      "text@de": "Hat das Experiment irgendetwas gebracht?"
+    },
+    {
+      "character": "you",
+      "text@en": "The story will soon be ready.", "text@zh": "报道很快就会准备好了。",
+      "text@es": "Pronto estará lista.",
+      "text@de": "Die Story ist so gut wie fertig."
+    },
+    {
+      "character": "you",
+      "text@en": "The headline should be <b>New evidence that TikTube prioritizes sad content</b>.", "text@zh": "标题应该是<b>TikTube优先考虑悲伤内容的新证据</b>。",
+      "text@es": "El titular es <b>Nuevas evidencias de que TikTube prioriza el contenido triste</b>.",
+      "text@de": "Die Story sollte den Titel haben: <b>Neue Erkenntnisse: TikTube pusht deprimierende Inhalte</b>."
+    },
+    {
+      "character": "editor",
+      "text@en": "You have the front page.", "text@zh": "你上头版了。",
+      "text@es": "Tienes la página principal.",
+      "text@de": "Damit bekommst du Seite eins."
+    },
+    {
+      "character": "editor",
+      "text@en": "<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content.mp4' type='video/mp4'>OK, published!</video> ", "text@zh": "<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content.mp4' type='video/mp4'>好的，已发布！</video> ",
+      "text@es": "<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content-es.mp4' type='video/mp4'>Ok, publicado!</video>",
+      "text@de": "<video width='320' height='320' autoplay><source src='images/endings/tiktube-prio-sad-content-de.mp4' type='video/mp4'>Ok, die Story ist draußen!</video>"
+    },
+    {
+      "character": "colleague",
+      "text@en": "Very nice piece, well done.", "text@zh": "非常好的文章，干得好。",
+      "text@es": "Muy buena historia, bien hecho.",
+      "text@de": "Sehr schöner Beitrag. Gut gemacht."
+    },
+    {
+      "character": "brandt",
+      "text@en": "Interesting findings.", "text@zh": "有趣的发现。",
+      "text@es": "Qué hallazgo tan interesante.",
+      "text@de": "Interessante Ergebnisse."
+    },
+    {
+      "character": "brandt",
+      "text@en": "I'll cite you in my next paper.", "text@zh": "我会在我的下一篇论文中引用你。",
+      "text@es": "Te citaré en mi próximo artículo.",
+      "text@de": "Ich werde Sie in meinem nächsten Paper zitieren."
+    },
+    {
+      "character": "ECATspox",
+      "text@en": "I just read your story.", "text@zh": "我刚读了你的报道。",
+      "text@es": "Acabo de leer tu historia.",
+      "text@de": "Ich habe gerade Ihren Beitrag gelesen."
+    },
+    {
+      "character": "ECATspox",
+      "text@en": "Would you be interested in giving a workshop at ECAT?", "text@zh": "你有兴趣在ECAT举办一个研讨会吗？", "text@zh": "你有兴趣在ECAT举办一个研讨会吗？", "text@zh": "你有兴趣在ECAT举办一个研讨会吗？", "text@zh": "你有兴趣在ECAT举办一个研讨会吗？",
+      "text@es": "¿Estarías interesada en dar un taller en ECAT?",
+      "text@de": "Wären Sie interessiert daran, einen Workshop im Europäischen Zentrum für algorithmische Transparenz zu geben?"
+    },
+    {
+      "character": "tt-spox",
+      "text@en": "We strongly dispute your findings.", "text@zh": "我们强烈质疑你的发现。",
+      "text@es": "Disputamos seriamente sus hallazgos.",
+      "text@de": "Ihre Ergebnisse sind bei uns höchst umstritten."
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "Game over", "text@zh": "游戏结束",
+      "text@es": "Fin del juego",
+      "text@de": "Game over",
+      "var_changes": {
+        "game_over_win": 1
+      }
+    }
+  ]
+},
+{
+  "year": 25,
+  "conditions": [
+    {
+      "var": "stopped_experiment",
+      "min": 1
+    }
+  ],
+  "texts": [
+    {
+      "character": "colleague",
+      "text@en": "Why are you staring at your screen like that?", "text@zh": "你为什么那样盯着你的屏幕？", "text@zh": "你为什么那样盯着你的屏幕？", "text@zh": "你为什么那样盯着你的屏幕？", "text@zh": "你为什么那样盯着你的屏幕？",
+      "text@es": "¿Por qué estás mirando tu pantalla así?",
+      "text@de": "Warum schaust du immer wieder so erwartungsvoll auf deinen Bildschirm?"
+    },
+    {
+      "character": "you",
+      "text@en": "I'm waiting for an email from TikTube.", "text@zh": "我在等TikTube的邮件。",
+      "text@es": "Estoy a la espera de un correo de TikTube.",
+      "text@de": "TikTube wollte sich bei mir melden."
+    },
+    {
+      "character": "you",
+      "text@en": "They promised they'd help me if I stopped my audit.", "text@zh": "他们承诺如果我停止审计，他们会帮助我。",
+      "text@es": "Prometieron ayudar si paraba la auditoría.",
+      "text@de": "Das haben sie mir versprochen, wenn ich das Experiment abbrechen würde."
+    },
+    {
+      "character": "colleague",
+      "text@en": "You trusted them?", "text@zh": "你信任他们？", "text@zh": "你信任他们？", "text@zh": "你信任他们？", "text@zh": "你信任他们？",
+      "text@es": "¿Te fías de ellos?",
+      "text@de": "Du hast ihnen geglaubt?"
+    },
+    {
+      "character": "colleague",
+      "text@en": "Seriously?", "text@zh": "真的吗？", "text@zh": "真的吗？", "text@zh": "真的吗？", "text@zh": "真的吗？",
+      "text@es": "¿En serio?",
+      "text@de": "Ist das dein Ernst?"
+    },
+    {
+      "character": "you",
+      "text@en": "Did I make a mistake?", "text@zh": "我犯了一个错误吗？", "text@zh": "我犯了一个错误吗？", "text@zh": "我犯了一个错误吗？", "text@zh": "我犯了一个错误吗？",
+      "text@es": "¿He cometido un error?",
+      "text@de": "War das ein Fehler?"
+    },
+    {
+      "character": "editor",
+      "text@en": "So.", "text@zh": "那么。",
+      "text@es": "Entonces.",
+      "text@de": "Nun denn."
+    },
+    {
+      "character": "editor",
+      "text@en": "How's that audit going?", "text@zh": "那个审计进行得怎么样？", "text@zh": "那个审计进行得怎么样？", "text@zh": "那个审计进行得怎么样？", "text@zh": "那个审计进行得怎么样？",
+      "text@es": "¿Cómo va esa auditoría?",
+      "text@de": "Hat das Experiment irgendetwas gebracht?"
+    },
+    {
+      "character": "you",
+      "text@en": "Well...", "text@zh": "嗯...",
+      "text@es": "Bien...",
+      "text@de": "Na ja..."
+    },
+    {
+      "character": "you",
+      "text@en": "Can I start over?", "text@zh": "我可以重新开始吗？", "text@zh": "我可以重新开始吗？", "text@zh": "我可以重新开始吗？", "text@zh": "我可以重新开始吗？",
+      "text@es": "¿Puedo comenzar de nuevo?",
+      "text@de": "Kann ich nochmal von vorne anfangen?"
+    },
+    {
+      "character": "editor",
+      "text@en": "Listen, I'm running a newsroom.", "text@zh": "听着，我在经营一个新闻编辑部。",
+      "text@es": "Escucha, dirijo una redacción.",
+      "text@de": "Hör mal zu, ich muss hier eine Redaktion am Laufen halten."
+    },
+    {
+      "character": "editor",
+      "text@en": "Not a preschool.", "text@zh": "不是幼儿园。",
+      "text@es": "No una guardería.",
+      "text@de": "Das ist kein Freizeitbetrieb."
+    },
+    {
+      "character": "editor",
+      "text@en": "This algorithmic accountability beat is too hard for you.", "text@zh": "算法问责这条线对你来说太难了。",
+      "text@es": "El ritmo que exige este tipo de reporterismo es demasiado para ti.",
+      "text@de": "Ich habe den Eindruck, dass das Thema zu schwer für dich ist."
+    },
+    {
+      "character": "editor",
+      "text@en": "From now on, you'll do post-editing on texts that have been automatically generated by ChatGPT.", "text@zh": "从现在开始，你将对ChatGPT自动生成的文本进行后期编辑。",
+      "text@es": "De ahora en adelante, te ocuparás de la edición de los textos generados por ChatGPT.",
+      "text@de": "Von daher kannst du ab sofort Texte bearbeiten, die ChatGPT dir automatisch auswirft."
+    }
+  ],
+  "choices": [
+    {
+      "text@en": "Game over", "text@zh": "游戏结束",
+      "text@es": "Fin del juego",
+      "text@de": "Game over",
+      "var_changes": {
+        "game_over_final": 1
+      }
+    }
+  ]
+}
